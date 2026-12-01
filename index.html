@@ -182,7 +182,7 @@
 /* Fondos sutiles del catálogo */
 #catalogo{position:relative;isolation:isolate}
 #catalogo::before{content:"";position:absolute;inset:0;z-index:-1;pointer-events:none;opacity:0}
-#catalogo::before{opacity:.10;background:url("data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 width=%22240%22 height=%22240%22%3E%3Cfilter id=%22n%22%3E%3CfeTurbulence type=%22fractalNoise%22 baseFrequency=%22.85%22 numOctaves=%223%22 stitchTiles=%22stitch%22/%3E%3CfeColorMatrix values=%220 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 1.2 -.45%22/%3E%3C/filter%3E%3Crect width=%22240%22 height=%22240%22 filter=%22url%28%23n%29%22/%3E%3C/svg%3E") 0 0/240px 240px repeat}
+#catalogo::before{opacity:.10;background:url("fotos/papel.png") 0 0/240px 240px repeat}
 
 .pmodels{grid-template-columns:repeat(4,1fr);gap:10px}
 .pmodel{background:var(--surface);border:1px solid var(--line);padding:0;text-align:left;cursor:pointer;display:flex;flex-direction:column;min-width:0;color:var(--ink);font:inherit}
@@ -191,6 +191,17 @@
 .pmodel strong{display:block;color:var(--ink);font-size:13.5px;font-weight:600}
 .pmodel[aria-pressed="true"]{border-color:var(--accent);box-shadow:0 0 0 1px var(--accent)}
 @media (max-width:640px){.pmodels{grid-template-columns:1fr 1fr!important}}
+
+/* Desplazamiento y apariciones suaves */
+html{-webkit-text-size-adjust:100%}
+.card .img img{transition:opacity .5s ease}
+.js-anim .card .img img:not(.ok){opacity:0}
+@media (prefers-reduced-motion:no-preference){
+  html{scroll-behavior:smooth}
+  .js-anim .reveal{opacity:0;transform:translateY(22px);transition:opacity .8s cubic-bezier(.2,.7,.2,1),transform .8s cubic-bezier(.2,.7,.2,1);transition-delay:var(--d,0s)}
+  .js-anim .reveal.in{opacity:1;transform:none}
+}
+section[id],footer[id]{scroll-margin-top:72px}
 
 *{box-sizing:border-box}
 body{background:var(--paper);color:var(--ink);font-family:var(--body);font-size:15px;line-height:1.55;margin:0}
@@ -584,11 +595,12 @@ function renderFilters(){
   $("#brandSel").onchange=e=>{brand=e.target.value;renderGrid()};
 }
 const stockLabel={ok:"Disponible",low:"Últimas unidades",out:"Agotado"};
+const thumb=u=>/^fotos\/catalogo\/[^/]+$/.test(u)?u.replace("fotos/catalogo/","fotos/catalogo/min/"):u;
 function renderGrid(){
   const list=P.filter(p=>(cat==="Todos"||p.cat===cat)&&(brand==="Todas"||p.brand===brand));
   $("#grid").innerHTML=list.length?list.map(p=>`
    <article class="card">
-     <a class="img card-link" href="#producto-${p.id}" aria-label="Ver detalles de ${p.brand} ${p.name}">${p.photos&&p.photos.length?`<img src="${p.photos[0]}" alt="">`:art(p)}<span class="stock ${p.stock}">${stockLabel[p.stock]}</span><span class="peek">Ver detalles</span></a>
+     <a class="img card-link" href="#producto-${p.id}" aria-label="Ver detalles de ${p.brand} ${p.name}">${p.photos&&p.photos.length?`<img src="${thumb(p.photos[0])}" data-full="${p.photos[0]}" onload="this.classList.add('ok')" onerror="this.onerror=null;this.src=this.dataset.full" loading="lazy" decoding="async" width="600" height="600" alt="">`:art(p)}<span class="stock ${p.stock}">${stockLabel[p.stock]}</span><span class="peek">Ver detalles</span></a>
      <div class="body">
        <div class="brand">${p.brand==="Escritorio"?"Artículo de escritorio":p.brand}</div><h3><a class="card-link" href="#producto-${p.id}">${p.name}</a></h3>
        <div class="meta">${p.cat==="Escritorio"?"":p.cat==="Repuesto"?(p.fit||"Repuesto de tinta"):p.cat}</div>
@@ -677,7 +689,7 @@ document.addEventListener("keydown",e=>{if(e.key==="Escape")closeCart()});
 
 document.querySelectorAll("[data-goto]").forEach(a=>a.addEventListener("click",()=>{cat=a.dataset.goto;brand="Todas";renderFilters();renderGrid()}));
 document.getElementById("brandStrip").innerHTML=BRANDS.map(b=>b.logo?`<span class="brand-logo" role="img" aria-label="${b.name}" style="--src:url('${b.logo}')"></span>`:`<span>${b.name}</span>`).join("");
-if(STORE_PHOTO){const f=document.getElementById("storeFrame");f.classList.add("has-photo");f.querySelector("svg").outerHTML=`<img src="${STORE_PHOTO}" alt="Nuestra tienda Plumas y Bolígrafos en Mall del Sol, Guayaquil">`;f.querySelector(".tag").textContent="Nuestra tienda · Mall del Sol";}
+if(STORE_PHOTO){const f=document.getElementById("storeFrame");f.classList.add("has-photo");f.querySelector("svg").outerHTML=`<img src="${STORE_PHOTO}" loading="lazy" decoding="async" alt="Nuestra tienda Plumas y Bolígrafos en Mall del Sol, Guayaquil">`;f.querySelector(".tag").textContent="Nuestra tienda · Mall del Sol";}
 function quoteMsg(){const v=id=>document.getElementById(id).value;const d=v("q-date");
   return `Hola, quiero cotizar bolígrafos publicitarios:\n\n• Modelo: ${v("q-model")}\n• Cantidad: ${v("q-qty")} unidades\n• Marcado: ${v("q-print")}\n• Empresa: ${v("q-co")||"-"}\n• Fecha de entrega: ${d?d.split("-").reverse().join("/"):"por definir"}\n\nLes envío el logo por aquí.`}
 const qb=document.getElementById("quoteBtn");const qUpd=()=>qb.href=wa(quoteMsg());
@@ -714,7 +726,7 @@ function renderPD(p){
   const ask=wa(`Hola, me interesa ${p.brand==="Escritorio"?"":p.brand+" "}${p.name}${p.price==null?"":" ("+money(p.price)+")"}. ${out?"¿Pueden verificar su disponibilidad?":"¿Me pueden dar más información?"}`);
   $("#pd").innerHTML=`
    <div class="pd-gal"><div class="pd-main">${main}</div>
-     ${photos&&photos.length>1?`<div class="pd-thumbs">${photos.map((u,i)=>`<button data-i="${i}" aria-pressed="${i===pdPhoto}" aria-label="Foto ${i+1}"><img src="${u}" alt=""></button>`).join("")}</div>`:""}
+     ${photos&&photos.length>1?`<div class="pd-thumbs">${photos.map((u,i)=>`<button data-i="${i}" aria-pressed="${i===pdPhoto}" aria-label="Foto ${i+1}"><img src="${thumb(u)}" data-full="${u}" onerror="this.onerror=null;this.src=this.dataset.full" decoding="async" alt=""></button>`).join("")}</div>`:""}
    </div>
    <div class="pd-info">
      <button class="x" id="pdClose" aria-label="Cerrar">✕</button>
@@ -740,6 +752,21 @@ window.addEventListener("hashchange",routePD);
 $("#pdScrim").onclick=closePD;
 document.addEventListener("keydown",e=>{if(e.key==="Escape"&&!$("#pd").hidden)closePD()});
 document.querySelectorAll(".pmodel").forEach(b=>b.onclick=()=>{const sel=document.getElementById("q-model");sel.value=b.dataset.m;document.querySelectorAll(".pmodel").forEach(x=>x.setAttribute("aria-pressed",x===b));sel.dispatchEvent(new Event("change"));document.getElementById("quoteForm").scrollIntoView({behavior:"smooth",block:"nearest"})});
+(function(){
+  if(!("IntersectionObserver" in window))return;
+  document.documentElement.classList.add("js-anim");
+  const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add("in");io.unobserve(e.target)}}),{rootMargin:"0px 0px -8% 0px",threshold:.08});
+  window.revealAll=function(){
+    document.querySelectorAll("section .wrap > *:not(.grid), footer .wrap > *, #grid > *").forEach((el,i)=>{
+      if(el.classList.contains("reveal"))return;
+      el.classList.add("reveal");
+      if(el.parentElement.id==="grid")el.style.setProperty("--d",(i%4)*.07+"s");
+      io.observe(el);
+    });
+  };
+  const _rg=renderGrid;renderGrid=function(){_rg.apply(this,arguments);revealAll()};
+  revealAll();
+})();
 fetch("data/productos.json",{cache:"no-cache"}).then(r=>r.json()).then(d=>{P=(d.productos||[]).filter(p=>p.visible!==false);cart=cart.filter(i=>P.some(p=>p.id===i.id));renderFilters();renderGrid();renderCart();routePD();}).catch(()=>{renderFilters();renderGrid();renderCart();});
 </script>
 
