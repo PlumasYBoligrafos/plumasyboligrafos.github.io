@@ -576,6 +576,8 @@ function save(){try{localStorage.setItem("pyb-cart",JSON.stringify({cart,order})
 
 const $=s=>document.querySelector(s);
 const money=n=>"$"+n.toFixed(2);
+const plink=p=>new URL(`p/${p.id}.html`,location.href.split('#')[0]).href;
+const pname=p=>p.brand==="Escritorio"?p.name:`${p.brand} ${p.name}`;
 const wa=t=>`https://wa.me/${WHATSAPP}?text=${encodeURIComponent(t)}`;
 
 // enlaces generales
@@ -606,8 +608,8 @@ function renderGrid(){
        <div class="meta">${p.cat==="Escritorio"?"":p.cat==="Repuesto"?(p.fit||"Repuesto de tinta"):p.cat}</div>
        ${p.engr?`<div class="engr">✎ Grabado de cortesía</div>`:""}
        <div class="row"><span class="price${p.price==null?" ask-price":""}">${p.price==null?"Precio a consultar":money(p.price)}</span>
-       ${p.price==null?`<a class="add ask" href="${wa(`Hola, me interesa ${p.name}. ¿Cuál es su precio?`)}" target="_blank" rel="noopener">Consultar precio</a>`:p.stock==="out"
-         ?`<a class="add ask" href="${wa(`Hola, me interesa ${p.brand} ${p.name}. ¿Pueden verificar su disponibilidad?`)}" target="_blank" rel="noopener">Consultar disponibilidad</a>`
+       ${p.price==null?`<a class="add ask" href="${wa(`Hola, me interesa ${pname(p)}. ¿Cuál es su precio?\n${plink(p)}`)}" target="_blank" rel="noopener">Consultar precio</a>`:p.stock==="out"
+         ?`<a class="add ask" href="${wa(`Hola, me interesa ${pname(p)}. ¿Pueden verificar su disponibilidad?\n${plink(p)}`)}" target="_blank" rel="noopener">Consultar disponibilidad</a>`
          :`<button class="add" data-id="${p.id}">Agregar</button>`}
        </div>
      </div>
@@ -630,7 +632,7 @@ function message(){
   const t=totals();
   let m=`Hola Plumas y Bolígrafos, quiero hacer este pedido:\n\n`;
   cart.forEach(i=>{const p=P.find(x=>x.id===i.id);
-    m+=`• ${i.qty} x ${p.brand} ${p.name} (${money(p.price)} c/u)`;
+    m+=`• ${i.qty} x ${pname(p)} (${money(p.price)} c/u)\n   Foto: ${plink(p)}`;
     if(i.wantEngrave)m+=`\n   Grabado: "${i.engrave||"por definir"}"`;
     m+="\n"});
   m+=`\nSubtotal: ${money(t.sub)}`;
@@ -723,7 +725,7 @@ function renderPD(p){
   const photos=p.photos&&p.photos.length?p.photos:null;
   const main=photos?`<img src="${photos[pdPhoto]}" alt="${p.brand} ${p.name}, foto ${pdPhoto+1}">`:art(p);
   const out=p.stock==="out";
-  const ask=wa(`Hola, me interesa ${p.brand==="Escritorio"?"":p.brand+" "}${p.name}${p.price==null?"":" ("+money(p.price)+")"}. ${out?"¿Pueden verificar su disponibilidad?":"¿Me pueden dar más información?"}`);
+  const ask=wa(`Hola, me interesa ${p.brand==="Escritorio"?"":p.brand+" "}${p.name}${p.price==null?"":" ("+money(p.price)+")"}. ${out?"¿Pueden verificar su disponibilidad?":"¿Me pueden dar más información?"}\n${plink(p)}`);
   $("#pd").innerHTML=`
    <div class="pd-gal"><div class="pd-main">${main}</div>
      ${photos&&photos.length>1?`<div class="pd-thumbs">${photos.map((u,i)=>`<button data-i="${i}" aria-pressed="${i===pdPhoto}" aria-label="Foto ${i+1}"><img src="${thumb(u)}" data-full="${u}" onerror="this.onerror=null;this.src=this.dataset.full" decoding="async" alt=""></button>`).join("")}</div>`:""}
