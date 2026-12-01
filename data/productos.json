@@ -1,0 +1,439 @@
+{
+  "productos": [
+    {
+      "id": 1,
+      "brand": "Parker",
+      "name": "Sonnet Laca Negra",
+      "cat": "Pluma fuente",
+      "price": 185,
+      "stock": "ok",
+      "c": "#14161a",
+      "t": "#c9a64a",
+      "k": "fountain",
+      "engr": true
+    },
+    {
+      "id": 2,
+      "brand": "Parker",
+      "name": "Jotter Acero",
+      "cat": "Bolígrafo",
+      "price": 32,
+      "stock": "ok",
+      "c": "#9aa0a8",
+      "t": "#e4e6ea",
+      "k": "ball",
+      "engr": true
+    },
+    {
+      "id": 3,
+      "brand": "Cross",
+      "name": "Century II Cromo",
+      "cat": "Bolígrafo",
+      "price": 78,
+      "stock": "low",
+      "c": "#b8bcc2",
+      "t": "#eef0f2",
+      "k": "ball",
+      "engr": true
+    },
+    {
+      "id": 4,
+      "brand": "Cross",
+      "name": "Townsend Azul",
+      "cat": "Roller",
+      "price": 145,
+      "stock": "ok",
+      "c": "#1f3a8a",
+      "t": "#d9dce2",
+      "k": "roller",
+      "engr": true
+    },
+    {
+      "id": 6,
+      "brand": "Waterman",
+      "name": "Hémisphère Mate",
+      "cat": "Pluma fuente",
+      "price": 120,
+      "stock": "ok",
+      "c": "#2a2c31",
+      "t": "#d1d4d9",
+      "k": "fountain",
+      "engr": true
+    },
+    {
+      "id": 7,
+      "brand": "Sheaffer",
+      "name": "100 Burdeos",
+      "cat": "Pluma fuente",
+      "price": 68,
+      "stock": "out",
+      "c": "#6b1f2a",
+      "t": "#d1d4d9",
+      "k": "fountain",
+      "engr": true
+    },
+    {
+      "id": 8,
+      "brand": "Pelikan",
+      "name": "Classic M200",
+      "cat": "Pluma fuente",
+      "price": 160,
+      "stock": "ok",
+      "c": "#1d5e3b",
+      "t": "#c9a64a",
+      "k": "fountain",
+      "engr": true
+    },
+    {
+      "id": 9,
+      "brand": "Cartier",
+      "name": "Santos de Cartier",
+      "cat": "Bolígrafo",
+      "price": 240,
+      "stock": "out",
+      "c": "#c9b27a",
+      "t": "#f1e7c8",
+      "k": "ball",
+      "engr": true
+    },
+    {
+      "id": 10,
+      "brand": "X-Pen",
+      "name": "Ejecutivo Grafito",
+      "cat": "Bolígrafo",
+      "price": 30,
+      "stock": "ok",
+      "c": "#3b3e45",
+      "t": "#c9a64a",
+      "k": "ball",
+      "engr": true
+    },
+    {
+      "id": 11,
+      "brand": "Inoxcrom",
+      "name": "Wall Street Plata",
+      "cat": "Roller",
+      "price": 38,
+      "stock": "ok",
+      "c": "#a7adb5",
+      "t": "#5d6068",
+      "k": "roller",
+      "engr": true
+    },
+    {
+      "id": 16,
+      "brand": "Parker",
+      "name": "Quink cartuchos azul ×5",
+      "cat": "Repuesto",
+      "price": 6,
+      "stock": "ok",
+      "k": "cart",
+      "c": "#1f3a8a",
+      "fit": "Para plumas fuente Parker"
+    },
+    {
+      "id": 17,
+      "brand": "Parker",
+      "name": "Repuesto Quinkflow negro M",
+      "cat": "Repuesto",
+      "price": 9,
+      "stock": "ok",
+      "k": "refill",
+      "c": "#14161a",
+      "fit": "Para bolígrafos Parker"
+    },
+    {
+      "id": 18,
+      "brand": "Cross",
+      "name": "Repuesto bolígrafo negro M",
+      "cat": "Repuesto",
+      "price": 9,
+      "stock": "low",
+      "k": "refill",
+      "c": "#14161a",
+      "fit": "Para bolígrafos Cross"
+    },
+    {
+      "id": 19,
+      "brand": "Waterman",
+      "name": "Frasco de tinta azul 50 ml",
+      "cat": "Repuesto",
+      "price": 16,
+      "stock": "ok",
+      "k": "bottle",
+      "c": "#1f3a8a",
+      "fit": "Para plumas fuente"
+    },
+    {
+      "id": 20,
+      "brand": "Montblanc",
+      "name": "Repuesto roller negro M",
+      "cat": "Repuesto",
+      "price": 14,
+      "stock": "ok",
+      "k": "refill",
+      "c": "#14161a",
+      "fit": "Para rollers Montblanc"
+    },
+    {
+      "id": 50,
+      "brand": "Montblanc",
+      "name": "StarWalker",
+      "cat": "Bolígrafo",
+      "price": 600,
+      "stock": "ok",
+      "c": "#14161a",
+      "t": "#c9a64a",
+      "k": "ball",
+      "engr": true,
+      "photos": [
+        "fotos/catalogo/montblanc-starwalker-1.jpg",
+        "fotos/catalogo/montblanc-starwalker-2.jpg",
+        "fotos/catalogo/montblanc-starwalker-3.jpg"
+      ],
+      "desc": "Bolígrafo Montblanc StarWalker en resina negra, con el emblema Montblanc flotando en la cúpula transparente del capuchón. Moderno, liviano y con el sello de la casa alemana."
+    },
+    {
+      "id": 51,
+      "brand": "Montblanc",
+      "name": "Meisterstück pluma fuente",
+      "cat": "Pluma fuente",
+      "price": null,
+      "stock": "ok",
+      "c": "#14161a",
+      "t": "#c9a64a",
+      "k": "fountain",
+      "engr": true,
+      "photos": [
+        "fotos/catalogo/montblanc-meisterstuck-pluma-fuente-1.jpg",
+        "fotos/catalogo/montblanc-meisterstuck-pluma-fuente-2.jpg",
+        "fotos/catalogo/montblanc-meisterstuck-pluma-fuente-3.jpg"
+      ],
+      "desc": "La pluma fuente más emblemática de Montblanc: resina negra preciosa, anillos dorados y plumín de oro. Un clásico para firmar y para regalar."
+    },
+    {
+      "id": 52,
+      "brand": "Montblanc",
+      "name": "Meisterstück roller",
+      "cat": "Roller",
+      "price": null,
+      "stock": "ok",
+      "c": "#14161a",
+      "t": "#c9a64a",
+      "k": "roller",
+      "engr": true,
+      "photos": [
+        "fotos/catalogo/montblanc-meisterstuck-roller-1.jpg",
+        "fotos/catalogo/montblanc-meisterstuck-roller-2.jpg",
+        "fotos/catalogo/montblanc-meisterstuck-roller-3.jpg"
+      ],
+      "desc": "Roller Meisterstück en resina negra con detalles dorados. La escritura fluida del roller con el diseño clásico de Montblanc."
+    },
+    {
+      "id": 53,
+      "brand": "Tombow",
+      "name": "Roller aluminio gris",
+      "cat": "Roller",
+      "price": 80,
+      "stock": "ok",
+      "c": "#a7adb5",
+      "t": "#14161a",
+      "k": "roller",
+      "engr": true,
+      "photos": [
+        "fotos/catalogo/tombow-roller-aluminio-gris-1.jpg",
+        "fotos/catalogo/tombow-roller-aluminio-gris-2.jpg"
+      ],
+      "desc": "Roller japonés Tombow con cuerpo de aluminio gris y agarre negro. Diseño minimalista, liviano y cómodo para escribir todos los días."
+    },
+    {
+      "id": 30,
+      "brand": "Escritorio",
+      "name": "Trilogía de elefantes",
+      "cat": "Escritorio",
+      "price": 35,
+      "stock": "ok",
+      "k": "statue",
+      "photos": [
+        "fotos/catalogo/trilogia-elefantes-1.jpg",
+        "fotos/catalogo/trilogia-elefantes-2.jpg",
+        "fotos/catalogo/trilogia-elefantes-3.jpg"
+      ],
+      "desc": "Juego de tres elefantes decorativos en tonos arena con detalles dorados y plateados. Según la tradición traen buena suerte, y lucen muy bien en una repisa o escritorio."
+    },
+    {
+      "id": 31,
+      "brand": "Escritorio",
+      "name": "Volkswagen escarabajo rosado a escala",
+      "cat": "Escritorio",
+      "price": 40,
+      "stock": "ok",
+      "k": "statue",
+      "photos": [
+        "fotos/catalogo/volkswagen-escarabajo-rosado-1.jpg",
+        "fotos/catalogo/volkswagen-escarabajo-rosado-2.jpg",
+        "fotos/catalogo/volkswagen-escarabajo-rosado-3.jpg"
+      ],
+      "desc": "Auto de colección a escala, con puertas y capó que se abren. Un regalo distinto para quien ama los clásicos."
+    },
+    {
+      "id": 32,
+      "brand": "Escritorio",
+      "name": "Vaquero a caballo",
+      "cat": "Escritorio",
+      "price": 80,
+      "stock": "low",
+      "k": "statue",
+      "photos": [
+        "fotos/catalogo/vaquero-a-caballo-1.jpg"
+      ],
+      "desc": "Escultura de poliresina plateada de un vaquero sobre un caballo encabritado, de 37 cm. Una pieza con presencia para la oficina."
+    },
+    {
+      "id": 33,
+      "brand": "Escritorio",
+      "name": "Péndulo equilibrista",
+      "cat": "Escritorio",
+      "price": 40,
+      "stock": "ok",
+      "k": "statue",
+      "photos": [
+        "fotos/catalogo/pendulo-equilibrista-1.jpg",
+        "fotos/catalogo/pendulo-equilibrista-2.jpg",
+        "fotos/catalogo/pendulo-equilibrista-3.jpg"
+      ],
+      "desc": "Figura metálica que se balancea en equilibrio sobre su base. Relaja la mente y le da movimiento al escritorio."
+    },
+    {
+      "id": 34,
+      "brand": "Escritorio",
+      "name": "Péndulo de Newton en arco",
+      "cat": "Escritorio",
+      "price": null,
+      "stock": "ok",
+      "k": "statue",
+      "photos": [
+        "fotos/catalogo/pendulo-de-newton-arco-1.jpg",
+        "fotos/catalogo/pendulo-de-newton-arco-2.jpg",
+        "fotos/catalogo/pendulo-de-newton-arco-3.jpg"
+      ],
+      "desc": "Clásico péndulo de Newton con arcos cromados y base de madera. Las esferas transmiten el movimiento una y otra vez."
+    },
+    {
+      "id": 35,
+      "brand": "Escritorio",
+      "name": "Reloj esqueleto con base de mármol",
+      "cat": "Escritorio",
+      "price": null,
+      "stock": "ok",
+      "k": "statue",
+      "photos": [
+        "fotos/catalogo/reloj-esqueleto-marmol-1.jpg",
+        "fotos/catalogo/reloj-esqueleto-marmol-2.jpg",
+        "fotos/catalogo/reloj-esqueleto-marmol-3.jpg"
+      ],
+      "desc": "Reloj de mesa con el mecanismo a la vista, acabado dorado y base de mármol blanco. Elegante para un escritorio ejecutivo."
+    },
+    {
+      "id": 36,
+      "brand": "Escritorio",
+      "name": "Estatua hombre sobre cubo",
+      "cat": "Escritorio",
+      "price": null,
+      "stock": "ok",
+      "k": "statue",
+      "photos": [
+        "fotos/catalogo/estatua-hombre-sobre-cubo-1.jpg",
+        "fotos/catalogo/estatua-hombre-sobre-cubo-2.jpg",
+        "fotos/catalogo/estatua-hombre-sobre-cubo-3.jpg"
+      ],
+      "desc": "Escultura dorada de una figura con los brazos abiertos sobre un cubo negro. Simboliza equilibrio y logro."
+    },
+    {
+      "id": 37,
+      "brand": "Escritorio",
+      "name": "Ciclistas sobre roca",
+      "cat": "Escritorio",
+      "price": 30,
+      "stock": "ok",
+      "k": "statue",
+      "photos": [
+        "fotos/catalogo/ciclistas-sobre-roca-1.jpg",
+        "fotos/catalogo/ciclistas-sobre-roca-2.jpg",
+        "fotos/catalogo/ciclistas-sobre-roca-3.jpg"
+      ],
+      "desc": "Dos ciclistas dorados subiendo una roca. Un buen regalo para deportistas y para celebrar metas."
+    },
+    {
+      "id": 38,
+      "brand": "Escritorio",
+      "name": "León geométrico plateado",
+      "cat": "Escritorio",
+      "price": 80,
+      "stock": "ok",
+      "k": "statue",
+      "photos": [
+        "fotos/catalogo/leon-geometrico-plateado-1.jpg",
+        "fotos/catalogo/leon-geometrico-plateado-2.jpg",
+        "fotos/catalogo/leon-geometrico-plateado-3.jpg"
+      ],
+      "desc": "León sentado de diseño geométrico en acabado plateado. Moderno y con carácter."
+    },
+    {
+      "id": 39,
+      "brand": "Escritorio",
+      "name": "Manos: paz, ok y like",
+      "cat": "Escritorio",
+      "price": null,
+      "stock": "ok",
+      "k": "statue",
+      "photos": [
+        "fotos/catalogo/manos-paz-ok-like-1.jpg",
+        "fotos/catalogo/manos-paz-ok-like-2.jpg",
+        "fotos/catalogo/manos-paz-ok-like-3.jpg"
+      ],
+      "desc": "Juego de tres manos plateadas sobre bases negras, con los gestos de paz, ok y like."
+    },
+    {
+      "id": 40,
+      "brand": "Escritorio",
+      "name": "Caballo acrílico mediano",
+      "cat": "Escritorio",
+      "price": 50,
+      "stock": "ok",
+      "k": "statue",
+      "photos": [
+        "fotos/catalogo/caballo-de-cristal-1.jpg",
+        "fotos/catalogo/caballo-de-cristal-2.jpg",
+        "fotos/catalogo/caballo-de-cristal-3.jpg"
+      ],
+      "desc": "Caballo encabritado en acrílico transparente con detalles esmerilados. Brilla con la luz."
+    },
+    {
+      "id": 41,
+      "brand": "Escritorio",
+      "name": "Set ejecutivo: bolígrafo, llavero y tarjetero",
+      "cat": "Escritorio",
+      "price": 50,
+      "stock": "ok",
+      "k": "statue",
+      "photos": [
+        "fotos/catalogo/set-ejecutivo-boligrafo-llavero-tarjetero-1.jpg"
+      ],
+      "desc": "Estuche de regalo con bolígrafo metálico, llavero y tarjetero. Listo para regalar."
+    },
+    {
+      "id": 42,
+      "brand": "Escritorio",
+      "name": "Agenda con bolígrafo",
+      "cat": "Escritorio",
+      "price": null,
+      "stock": "ok",
+      "k": "statue",
+      "photos": [
+        "fotos/catalogo/agenda-con-boligrafo-1.jpg"
+      ],
+      "desc": "Agenda de tapa dura con hojas rayadas y bolígrafo incluido."
+    }
+  ]
+}

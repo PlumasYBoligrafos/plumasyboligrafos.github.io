@@ -1,0 +1,56 @@
+# Panel de administración de Plumas y Bolígrafos (Sveltia CMS)
+backend:
+  name: github
+  repo: jcspinilla/plumasyboligrafos
+  branch: main
+  commit_messages:
+    update: "Actualizar {{slug}} desde el panel"
+    uploadMedia: "Subir foto {{path}}"
+
+locale: es
+media_folder: fotos/catalogo
+public_folder: fotos/catalogo
+
+collections:
+  - name: catalogo
+    label: Catálogo
+    files:
+      - name: productos
+        label: Productos
+        file: data/productos.json
+        format: json
+        fields:
+          - name: productos
+            label: Productos
+            label_singular: producto
+            widget: list
+            summary: "{{fields.name}} · {{fields.brand}} · ${{fields.price}}"
+            fields:
+              - {name: id, label: "Número interno (no repetir)", widget: number, value_type: int}
+              - {name: name, label: "Nombre", widget: string}
+              - {name: brand, label: "Marca (escriba Escritorio para artículos de escritorio)", widget: string}
+              - name: cat
+                label: Categoría
+                widget: select
+                options: ["Pluma fuente", "Roller", "Bolígrafo", "Repuesto", "Escritorio"]
+              - {name: price, label: "Precio con IVA (vacío = Precio a consultar)", widget: number, value_type: float, required: false}
+              - name: stock
+                label: Disponibilidad
+                widget: select
+                default: ok
+                options:
+                  - {label: "Disponible", value: ok}
+                  - {label: "Últimas unidades", value: low}
+                  - {label: "Agotado", value: out}
+              - {name: visible, label: "Mostrar en la web", widget: boolean, default: true, required: false}
+              - {name: engr, label: "Se puede grabar", widget: boolean, default: true, required: false}
+              - name: photos
+                label: Fotos (la primera es la principal)
+                widget: list
+                required: false
+                field: {name: foto, label: Foto, widget: image}
+              - {name: desc, label: "Descripción", widget: text, required: false}
+              - {name: fit, label: "Ideal para (opcional)", widget: string, required: false}
+              - {name: k, label: "Dibujo si no hay foto (no tocar)", widget: hidden, required: false}
+              - {name: c, label: "Color del dibujo (no tocar)", widget: hidden, required: false}
+              - {name: t, label: "Color de detalle (no tocar)", widget: hidden, required: false}
