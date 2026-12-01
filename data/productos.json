@@ -354,7 +354,7 @@
       "brand": "Escritorio",
       "name": "Ciclistas sobre roca",
       "cat": "Escritorio",
-      "price": 30,
+      "price": null,
       "stock": "ok",
       "k": "statue",
       "photos": [
@@ -412,15 +412,15 @@
     {
       "id": 41,
       "brand": "Escritorio",
-      "name": "Set ejecutivo: bolígrafo, llavero y tarjetero",
+      "name": "Set ejecutivo: navaja, llavero y tarjetero",
       "cat": "Escritorio",
-      "price": 50,
+      "price": 45,
       "stock": "ok",
       "k": "statue",
       "photos": [
         "fotos/catalogo/set-ejecutivo-boligrafo-llavero-tarjetero-1.jpg"
       ],
-      "desc": "Estuche de regalo con bolígrafo metálico, llavero y tarjetero. Listo para regalar."
+      "desc": "Estuche de regalo con navaja metálica, llavero y tarjetero. Listo para regalar."
     },
     {
       "id": 42,
@@ -434,6 +434,297 @@
         "fotos/catalogo/agenda-con-boligrafo-1.jpg"
       ],
       "desc": "Agenda de tapa dura con hojas rayadas y bolígrafo incluido."
+    },
+    {
+      "id": 60,
+      "brand": "Escritorio",
+      "name": "Torre de Cantón metálica",
+      "cat": "Escritorio",
+      "price": 25,
+      "stock": "ok",
+      "k": "statue",
+      "photos": [
+        "fotos/catalogo/torre-de-canton-metalica-1.jpg",
+        "fotos/catalogo/torre-de-canton-metalica-2.jpg",
+        "fotos/catalogo/torre-de-canton-metalica-3.jpg"
+      ],
+      "desc": "Réplica metálica de la Torre de Cantón, con su silueta torcida característica. Un detalle moderno para el escritorio o la repisa."
+    },
+    {
+      "id": 61,
+      "brand": "Escritorio",
+      "name": "Pareja bailando",
+      "cat": "Escritorio",
+      "price": 45,
+      "stock": "ok",
+      "k": "statue",
+      "photos": [
+        "fotos/catalogo/pareja-bailando-vestido-rojo-1.jpg",
+        "fotos/catalogo/pareja-bailando-vestido-rojo-2.jpg",
+        "fotos/catalogo/pareja-bailando-vestido-rojo-3.jpg"
+      ],
+      "desc": "Figura decorativa de una pareja bailando, ella con vestido rojo y él de negro. Un regalo romántico para aniversarios."
+    },
+    {
+      "id": 62,
+      "brand": "Escritorio",
+      "name": "Bicicleta de montaña verde a escala",
+      "cat": "Escritorio",
+      "price": 25,
+      "stock": "ok",
+      "k": "statue",
+      "photos": [
+        "fotos/catalogo/bicicleta-verde-a-escala-montana-1.jpg",
+        "fotos/catalogo/bicicleta-verde-a-escala-montana-2.jpg",
+        "fotos/catalogo/bicicleta-verde-a-escala-montana-3.jpg",
+        "fotos/catalogo/bicicleta-verde-a-escala-montana-4.jpg"
+      ],
+      "desc": "Bicicleta de metal a escala con ruedas que giran. Ideal para ciclistas y coleccionistas."
+    },
+    {
+      "id": 63,
+      "brand": "Escritorio",
+      "name": "Bicicleta de montaña naranja a escala",
+      "cat": "Escritorio",
+      "price": 25,
+      "stock": "ok",
+      "k": "statue",
+      "photos": [
+        "fotos/catalogo/bicicleta-naranja-a-escala-montana-1.jpg",
+        "fotos/catalogo/bicicleta-naranja-a-escala-montana-2.jpg",
+        "fotos/catalogo/bicicleta-naranja-a-escala-montana-3.jpg"
+      ],
+      "desc": "Bicicleta de metal a escala con ruedas que giran. Ideal para ciclistas y coleccionistas."
+    },
+    {
+      "id": 64,
+      "brand": "Escritorio",
+      "name": "Bicicleta de ruta roja a escala",
+      "cat": "Escritorio",
+      "price": 25,
+      "stock": "ok",
+      "k": "statue",
+      "photos": [
+        "fotos/catalogo/bicicleta-roja-a-escala-ruta-1.jpg",
+        "fotos/catalogo/bicicleta-roja-a-escala-ruta-2.jpg"
+      ],
+      "desc": "Bicicleta de ruta de metal a escala con ruedas que giran. Ideal para ciclistas y coleccionistas."
+    },
+    {
+      "id": 65,
+      "brand": "Escritorio",
+      "name": "Bicicleta de ruta amarilla a escala",
+      "cat": "Escritorio",
+      "price": 25,
+      "stock": "ok",
+      "k": "statue",
+      "photos": [
+        "fotos/catalogo/bicicleta-amarilla-a-escala-ruta-1.jpg",
+        "fotos/catalogo/bicicleta-amarilla-a-escala-ruta-2.jpg",
+        "fotos/catalogo/bicicleta-amarilla-a-escala-ruta-3.jpg"
+      ],
+      "desc": "Bicicleta de ruta de metal a escala con ruedas que giran. Ideal para ciclistas y coleccionistas."
+    },
+    {
+      "id": 66,
+      "brand": "Escritorio",
+      "name": "Candado de maleta con tarjeta de viaje",
+      "cat": "Escritorio",
+      "price": 15,
+      "stock": "ok",
+      "k": "statue",
+      "photos": [
+        "fotos/catalogo/candado-de-maleta-con-tarjeta-de-viaje-1.jpg",
+        "fotos/catalogo/candado-de-maleta-con-tarjeta-de-viaje-2.jpg"
+      ],
+      "desc": "Candado para maleta con tarjeta de identificación para escribir sus datos. Práctico para viajar."
+    },
+    {
+      "id": 67,
+      "brand": "Escritorio",
+      "name": "Set de bolígrafo de madera, llavero y tarjetero",
+      "cat": "Escritorio",
+      "price": 50,
+      "stock": "ok",
+      "k": "statue",
+      "photos": [
+        "fotos/catalogo/set-boligrafo-de-madera-llavero-y-tarjetero-1.jpg",
+        "fotos/catalogo/set-boligrafo-de-madera-llavero-y-tarjetero-2.jpg"
+      ],
+      "desc": "Estuche de regalo con bolígrafo de madera, llavero y tarjetero. Elegante y listo para regalar."
+    },
+    {
+      "id": 68,
+      "brand": "Escritorio",
+      "name": "Set de ajedrez con accesorios de vino",
+      "cat": "Escritorio",
+      "price": 45,
+      "stock": "ok",
+      "k": "statue",
+      "photos": [
+        "fotos/catalogo/set-ajedrez-con-accesorios-de-vino-1.jpg",
+        "fotos/catalogo/set-ajedrez-con-accesorios-de-vino-2.jpg",
+        "fotos/catalogo/set-ajedrez-con-accesorios-de-vino-3.jpg",
+        "fotos/catalogo/set-ajedrez-con-accesorios-de-vino-4.jpg"
+      ],
+      "desc": "Estuche de madera con tablero de ajedrez y accesorios para vino. Un regalo original para anfitriones."
+    },
+    {
+      "id": 69,
+      "brand": "Escritorio",
+      "name": "Don Quijote",
+      "cat": "Escritorio",
+      "price": 120,
+      "stock": "ok",
+      "k": "statue",
+      "photos": [
+        "fotos/catalogo/don-quijote-1.jpg",
+        "fotos/catalogo/don-quijote-2.jpg",
+        "fotos/catalogo/don-quijote-3.jpg",
+        "fotos/catalogo/don-quijote-4.jpg"
+      ],
+      "desc": "Escultura de Don Quijote de la Mancha. Una pieza clásica para lectores y amantes de la literatura."
+    },
+    {
+      "id": 70,
+      "brand": "Escritorio",
+      "name": "Don Quijote y Sancho de pie",
+      "cat": "Escritorio",
+      "price": 70,
+      "stock": "ok",
+      "k": "statue",
+      "photos": [
+        "fotos/catalogo/don-quijote-y-sancho-de-pie-1.jpg",
+        "fotos/catalogo/don-quijote-y-sancho-de-pie-2.jpg",
+        "fotos/catalogo/don-quijote-y-sancho-de-pie-3.jpg"
+      ],
+      "desc": "Figura de resina de Don Quijote y Sancho Panza de pie, con reloj. Un homenaje a la gran novela."
+    },
+    {
+      "id": 71,
+      "brand": "Escritorio",
+      "name": "Don Quijote con reloj y porta plumas",
+      "cat": "Escritorio",
+      "price": 60,
+      "stock": "ok",
+      "k": "statue",
+      "photos": [
+        "fotos/catalogo/don-quijote-con-reloj-y-porta-plumas-1.jpg",
+        "fotos/catalogo/don-quijote-con-reloj-y-porta-plumas-2.jpg",
+        "fotos/catalogo/don-quijote-con-reloj-y-porta-plumas-3.jpg"
+      ],
+      "desc": "Don Quijote en resina con reloj y porta plumas. Decorativo y útil en el escritorio."
+    },
+    {
+      "id": 72,
+      "brand": "Escritorio",
+      "name": "Volkswagen escarabajo amarillo a escala",
+      "cat": "Escritorio",
+      "price": 40,
+      "stock": "ok",
+      "k": "statue",
+      "photos": [
+        "fotos/catalogo/volkswagen-escarabajo-amarillo-a-escala-1.jpg",
+        "fotos/catalogo/volkswagen-escarabajo-amarillo-a-escala-2.jpg",
+        "fotos/catalogo/volkswagen-escarabajo-amarillo-a-escala-3.jpg",
+        "fotos/catalogo/volkswagen-escarabajo-amarillo-a-escala-4.jpg"
+      ],
+      "desc": "Auto de colección a escala, con puertas y capó que se abren. Un regalo distinto para quien ama los clásicos."
+    },
+    {
+      "id": 73,
+      "brand": "Escritorio",
+      "name": "Volkswagen escarabajo azul a escala",
+      "cat": "Escritorio",
+      "price": 40,
+      "stock": "ok",
+      "k": "statue",
+      "photos": [
+        "fotos/catalogo/volkswagen-escarabajo-azul-a-escala-1.jpg",
+        "fotos/catalogo/volkswagen-escarabajo-azul-a-escala-2.jpg",
+        "fotos/catalogo/volkswagen-escarabajo-azul-a-escala-3.jpg",
+        "fotos/catalogo/volkswagen-escarabajo-azul-a-escala-4.jpg"
+      ],
+      "desc": "Auto de colección a escala, con puertas y capó que se abren. Un regalo distinto para quien ama los clásicos."
+    },
+    {
+      "id": 74,
+      "brand": "Escritorio",
+      "name": "Volkswagen escarabajo blanco a escala",
+      "cat": "Escritorio",
+      "price": 40,
+      "stock": "ok",
+      "k": "statue",
+      "photos": [
+        "fotos/catalogo/volkswagen-escarabajo-blanco-a-escala-1.jpg",
+        "fotos/catalogo/volkswagen-escarabajo-blanco-a-escala-2.jpg",
+        "fotos/catalogo/volkswagen-escarabajo-blanco-a-escala-3.jpg",
+        "fotos/catalogo/volkswagen-escarabajo-blanco-a-escala-4.jpg"
+      ],
+      "desc": "Auto de colección a escala, con puertas y capó que se abren. Un regalo distinto para quien ama los clásicos."
+    },
+    {
+      "id": 75,
+      "brand": "Escritorio",
+      "name": "Toro geométrico dorado",
+      "cat": "Escritorio",
+      "price": 80,
+      "stock": "ok",
+      "k": "statue",
+      "photos": [
+        "fotos/catalogo/toro-geometrico-dorado-1.jpg",
+        "fotos/catalogo/toro-geometrico-dorado-2.jpg",
+        "fotos/catalogo/toro-geometrico-dorado-3.jpg"
+      ],
+      "desc": "Toro de diseño geométrico en acabado dorado. Símbolo de fuerza y prosperidad."
+    },
+    {
+      "id": 76,
+      "brand": "Escritorio",
+      "name": "Ciclista minimalista negro y dorado",
+      "cat": "Escritorio",
+      "price": 30,
+      "stock": "ok",
+      "k": "statue",
+      "photos": [
+        "fotos/catalogo/ciclista-minimalista-negro-y-dorado-1.jpg",
+        "fotos/catalogo/ciclista-minimalista-negro-y-dorado-2.jpg",
+        "fotos/catalogo/ciclista-minimalista-negro-y-dorado-3.jpg",
+        "fotos/catalogo/ciclista-minimalista-negro-y-dorado-4.jpg"
+      ],
+      "desc": "Escultura de poliresina de un ciclista en estilo minimalista, negro con detalles dorados."
+    },
+    {
+      "id": 77,
+      "brand": "Escritorio",
+      "name": "Set de agenda roja con bolígrafo",
+      "cat": "Escritorio",
+      "price": 50,
+      "stock": "ok",
+      "k": "statue",
+      "photos": [
+        "fotos/catalogo/set-agenda-roja-con-boligrafo-1.jpg",
+        "fotos/catalogo/set-agenda-roja-con-boligrafo-2.jpg",
+        "fotos/catalogo/set-agenda-roja-con-boligrafo-3.jpg",
+        "fotos/catalogo/set-agenda-roja-con-boligrafo-4.jpg",
+        "fotos/catalogo/set-agenda-roja-con-boligrafo-5.jpg"
+      ],
+      "desc": "Set de regalo con agenda roja y bolígrafo. Útil y elegante para el trabajo."
+    },
+    {
+      "id": 78,
+      "brand": "Escritorio",
+      "name": "Escultura geométrica con esfera de cristal",
+      "cat": "Escritorio",
+      "price": 40,
+      "stock": "ok",
+      "k": "statue",
+      "photos": [
+        "fotos/catalogo/escultura-geometrica-dorada-con-esfera-de-cristal-1.jpg",
+        "fotos/catalogo/escultura-geometrica-dorada-con-esfera-de-cristal-2.jpg",
+        "fotos/catalogo/escultura-geometrica-dorada-con-esfera-de-cristal-3.jpg"
+      ],
+      "desc": "Escultura dorada de líneas geométricas que sostiene una esfera de cristal. Moderna y luminosa."
     }
   ]
 }
