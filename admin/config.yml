@@ -1,7 +1,7 @@
 # Panel de administración de Plumas y Bolígrafos (Sveltia CMS)
 backend:
   name: github
-  repo: jcspinilla/plumasyboligrafos
+  repo: PlumasYBoligrafos/plumasyboligrafos.github.io
   branch: main
   commit_messages:
     update: "Actualizar {{slug}} desde el panel"

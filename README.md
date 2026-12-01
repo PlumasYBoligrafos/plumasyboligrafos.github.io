@@ -4,7 +4,7 @@ Sitio de la tienda Plumas y Bolígrafos (Mall del Sol, Guayaquil). Se publica gr
 
 ## Cómo cambiar productos, precios y fotos (sin código)
 
-1. Abra **https://plumasyboligrafos.com/admin/** (mientras no haya dominio: `https://jcspinilla.github.io/plumasyboligrafos/admin/`).
+1. Abra **https://plumasyboligrafos.com/admin/** (mientras no haya dominio: `https://plumasyboligrafos.github.io/admin/`).
 2. La primera vez, elija **Sign In Using Access Token** y pegue su clave de GitHub (ver abajo). El navegador la recuerda.
 3. Entre a **Catálogo → Productos**. Cada producto se abre con un clic:
    - **Precio con IVA**: déjelo vacío para que diga "Precio a consultar".
@@ -18,7 +18,7 @@ Para agregar un producto nuevo use **Add producto** al final de la lista y póng
 ## Cómo crear la clave de acceso (una sola vez)
 
 1. En GitHub: foto de perfil → **Settings** → **Developer settings** → **Personal access tokens** → **Fine-grained tokens** → **Generate new token**.
-2. Nombre: `panel web`. Expiración: 1 año. Repository access: **Only select repositories** → `plumasyboligrafos`.
+2. Nombre: `panel web`. Expiración: 1 año. Repository access: **Only select repositories** → `plumasyboligrafos.github.io`.
 3. Permissions → Repository permissions → **Contents: Read and write**.
 4. **Generate token**, copie la clave y péguela en el panel. No la comparta con nadie.
 
