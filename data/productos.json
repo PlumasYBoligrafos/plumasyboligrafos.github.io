@@ -191,7 +191,8 @@
         "fotos/catalogo/montblanc-starwalker-2.jpg",
         "fotos/catalogo/montblanc-starwalker-3.jpg"
       ],
-      "desc": "Bolígrafo Montblanc StarWalker en resina negra, con el emblema Montblanc flotando en la cúpula transparente del capuchón. Moderno, liviano y con el sello de la casa alemana."
+      "desc": "Bolígrafo Montblanc StarWalker en resina negra, con el emblema Montblanc flotando en la cúpula transparente del capuchón. Moderno, liviano y con el sello de la casa alemana.",
+      "code": "MB132912"
     },
     {
       "id": 51,
@@ -232,7 +233,7 @@
     {
       "id": 53,
       "brand": "Tombow",
-      "name": "Roller aluminio gris",
+      "name": "Roller de aluminio plateado",
       "cat": "Roller",
       "price": 80,
       "stock": "ok",
@@ -244,14 +245,15 @@
         "fotos/catalogo/tombow-roller-aluminio-gris-1.jpg",
         "fotos/catalogo/tombow-roller-aluminio-gris-2.jpg"
       ],
-      "desc": "Roller japonés Tombow con cuerpo de aluminio gris y agarre negro. Diseño minimalista, liviano y cómodo para escribir todos los días."
+      "desc": "Roller de aluminio con tinta de escritura muy fluida.",
+      "code": "10370110"
     },
     {
       "id": 30,
       "brand": "Escritorio",
       "name": "Trilogía de elefantes",
       "cat": "Escritorio",
-      "price": 35,
+      "price": 70,
       "stock": "ok",
       "k": "statue",
       "photos": [
@@ -259,7 +261,8 @@
         "fotos/catalogo/trilogia-elefantes-2.jpg",
         "fotos/catalogo/trilogia-elefantes-3.jpg"
       ],
-      "desc": "Juego de tres elefantes decorativos en tonos arena con detalles dorados y plateados. Según la tradición traen buena suerte, y lucen muy bien en una repisa o escritorio."
+      "desc": "Trilogía decorativa de tres elefantes en tono hueso con trompa hacia arriba, detalles en relieve y tamaños escalonados. Ideal para repisas, salas, escritorios, bibliotecas o como regalo decorativo.",
+      "code": "24460"
     },
     {
       "id": 31,
@@ -274,42 +277,47 @@
         "fotos/catalogo/volkswagen-escarabajo-rosado-2.jpg",
         "fotos/catalogo/volkswagen-escarabajo-rosado-3.jpg"
       ],
-      "desc": "Auto de colección a escala, con puertas y capó que se abren. Un regalo distinto para quien ama los clásicos."
+      "desc": "Auto clásico Volkswagen Escarabajo en color rosado con estilo retro y detalles definidos. Ideal para coleccionistas, decoración de escritorios o repisas, o como regalo.",
+      "code": "JC31975"
     },
     {
       "id": 32,
       "brand": "Escritorio",
-      "name": "Vaquero a caballo",
+      "name": "Jinete del oeste",
       "cat": "Escritorio",
-      "price": 80,
+      "price": 90,
       "stock": "low",
       "k": "statue",
       "photos": [
         "fotos/catalogo/vaquero-a-caballo-1.jpg"
       ],
-      "desc": "Escultura de poliresina plateada de un vaquero sobre un caballo encabritado, de 37 cm. Una pieza con presencia para la oficina."
+      "desc": "Figura decorativa de vaquero a caballo en acabado metálico/oscuro sobre base, con postura dinámica y detalles definidos. Ideal para escritorios, repisas, bibliotecas, salas o como regalo decorativo.",
+      "code": "22295"
     },
     {
       "id": 33,
       "brand": "Escritorio",
-      "name": "Péndulo equilibrista",
+      "name": "Equilibrista",
       "cat": "Escritorio",
-      "price": 40,
+      "price": 20,
       "stock": "ok",
       "k": "statue",
       "photos": [
         "fotos/catalogo/pendulo-equilibrista-1.jpg",
         "fotos/catalogo/pendulo-equilibrista-2.jpg",
-        "fotos/catalogo/pendulo-equilibrista-3.jpg"
+        "fotos/catalogo/pendulo-equilibrista-3.jpg",
+        "fotos/catalogo/equilibrista-b-1.jpg",
+        "fotos/catalogo/equilibrista-b-2.jpg"
       ],
-      "desc": "Figura metálica que se balancea en equilibrio sobre su base. Relaja la mente y le da movimiento al escritorio."
+      "desc": "Péndulo de Equilibrio Cinético Decorativo Plateado sobre Base Cilíndrica: Pieza ornamental de escritorio en acabado metálico plateado con soporte cilíndrico, arco curvo y esferas de balance en los extremos. Excelente opción para decoración de oficinas, escritorios, estudios, salas, repisas o como detalle de regalo.",
+      "code": "23918"
     },
     {
       "id": 34,
       "brand": "Escritorio",
       "name": "Péndulo de Newton en arco",
       "cat": "Escritorio",
-      "price": null,
+      "price": 25,
       "stock": "ok",
       "k": "statue",
       "photos": [
@@ -317,14 +325,15 @@
         "fotos/catalogo/pendulo-de-newton-arco-2.jpg",
         "fotos/catalogo/pendulo-de-newton-arco-3.jpg"
       ],
-      "desc": "Clásico péndulo de Newton con arcos cromados y base de madera. Las esferas transmiten el movimiento una y otra vez."
+      "desc": "Péndulo de Newton Decorativo sobre Base de Madera Oscura: Pieza ornamental de escritorio con estructura metálica arqueada, esferas suspendidas y base de madera en tono oscuro. Excelente opción para decoración de oficinas, escritorios, estudios, libreros o como detalle de regalo.",
+      "code": "2091"
     },
     {
       "id": 35,
       "brand": "Escritorio",
-      "name": "Reloj esqueleto con base de mármol",
+      "name": "Reloj marino",
       "cat": "Escritorio",
-      "price": null,
+      "price": 120,
       "stock": "ok",
       "k": "statue",
       "photos": [
@@ -332,14 +341,15 @@
         "fotos/catalogo/reloj-esqueleto-marmol-2.jpg",
         "fotos/catalogo/reloj-esqueleto-marmol-3.jpg"
       ],
-      "desc": "Reloj de mesa con el mecanismo a la vista, acabado dorado y base de mármol blanco. Elegante para un escritorio ejecutivo."
+      "desc": "Reloj marino decorativo de estilo náutico con soporte metálico en tono dorado y sólida base escalonada de mármol blanco. Ideal para dar un toque elegante y clásico a escritorios, oficinas, bibliotecas o como regalo ejecutivo.",
+      "code": "JC23413"
     },
     {
       "id": 36,
       "brand": "Escritorio",
-      "name": "Estatua hombre sobre cubo",
+      "name": "Gimnasta",
       "cat": "Escritorio",
-      "price": null,
+      "price": 40,
       "stock": "ok",
       "k": "statue",
       "photos": [
@@ -347,14 +357,15 @@
         "fotos/catalogo/estatua-hombre-sobre-cubo-2.jpg",
         "fotos/catalogo/estatua-hombre-sobre-cubo-3.jpg"
       ],
-      "desc": "Escultura dorada de una figura con los brazos abiertos sobre un cubo negro. Simboliza equilibrio y logro."
+      "desc": "Escultura Decorativa Estilo Equilibrista sobre Base Geométrica: Pieza ornamental en acabado dorado/bronce envejecido con postura de equilibrio y brazos extendidos sobre soporte geométrico oscuro. Su pose evocadora de estabilidad y enfoque la hace ideal para oficinas, escritorios, salas, estudios, libreros o vitrinas.",
+      "code": "22298"
     },
     {
       "id": 37,
       "brand": "Escritorio",
-      "name": "Ciclistas sobre roca",
+      "name": "Ciclistas sobre roca (27/20 cm)",
       "cat": "Escritorio",
-      "price": null,
+      "price": 35,
       "stock": "ok",
       "k": "statue",
       "photos": [
@@ -362,14 +373,15 @@
         "fotos/catalogo/ciclistas-sobre-roca-2.jpg",
         "fotos/catalogo/ciclistas-sobre-roca-3.jpg"
       ],
-      "desc": "Dos ciclistas dorados subiendo una roca. Un buen regalo para deportistas y para celebrar metas."
+      "desc": "Escultura Decorativa de Dos Ciclistas Dorados sobre Base en Relieve: Pieza ornamental coleccionable con dos figuras de ciclistas en acabado dorado y base texturizada en tono verde oscuro con efecto de pendiente. Excelente opción para decoración de oficinas, salas, estudios o vitrinas de exhibición.",
+      "code": "23406"
     },
     {
       "id": 38,
       "brand": "Escritorio",
-      "name": "León geométrico plateado",
+      "name": "León geométrico",
       "cat": "Escritorio",
-      "price": 80,
+      "price": 45,
       "stock": "ok",
       "k": "statue",
       "photos": [
@@ -377,14 +389,15 @@
         "fotos/catalogo/leon-geometrico-plateado-2.jpg",
         "fotos/catalogo/leon-geometrico-plateado-3.jpg"
       ],
-      "desc": "León sentado de diseño geométrico en acabado plateado. Moderno y con carácter."
+      "desc": "Figura Decorativa de León Sentado de Estilo Geométrico Dorado: Pieza ornamental con diseño facetado/geométrico en acabado dorado y reflejos metálicos, en postura sentada. Excelente opción para decoración de oficinas, escritorios, salas, estudios, libreros o vitrinas de exhibición.",
+      "code": "4376110"
     },
     {
       "id": 39,
       "brand": "Escritorio",
-      "name": "Manos: paz, ok y like",
+      "name": "Trilogía de manos",
       "cat": "Escritorio",
-      "price": null,
+      "price": 30,
       "stock": "ok",
       "k": "statue",
       "photos": [
@@ -392,14 +405,15 @@
         "fotos/catalogo/manos-paz-ok-like-2.jpg",
         "fotos/catalogo/manos-paz-ok-like-3.jpg"
       ],
-      "desc": "Juego de tres manos plateadas sobre bases negras, con los gestos de paz, ok y like."
+      "desc": "Set de Figuras Decorativas de Manos con Gestos sobre Base Negra: Conjunto ornamental compuesto por tres piezas en forma de mano con gestos de paz, rock y pulgar arriba sobre bases rectangulares oscuras, en acabado oscuro con reflejos metálicos. Excelente opción para decoración de escritorios, estudios, oficinas, salas, repisas o vitrinas.",
+      "code": "J04589TT"
     },
     {
       "id": 40,
       "brand": "Escritorio",
-      "name": "Caballo acrílico mediano",
+      "name": "Caballo acrílico",
       "cat": "Escritorio",
-      "price": 50,
+      "price": 70,
       "stock": "ok",
       "k": "statue",
       "photos": [
@@ -407,12 +421,13 @@
         "fotos/catalogo/caballo-de-cristal-2.jpg",
         "fotos/catalogo/caballo-de-cristal-3.jpg"
       ],
-      "desc": "Caballo encabritado en acrílico transparente con detalles esmerilados. Brilla con la luz."
+      "desc": "Escultura decorativa de caballo encabritado elaborada en acrílico cristal de alta transparencia. Captura la fuerza y elegancia del animal en pleno movimiento, con acabado pulido que refleja la luz y una base esmerilada que le da estabilidad y contraste. Pieza ideal para sala, oficina o como regalo coleccionable.",
+      "code": "144018"
     },
     {
       "id": 41,
       "brand": "Escritorio",
-      "name": "Set ejecutivo: navaja, llavero y tarjetero",
+      "name": "Set de tarjetero, navaja y llavero",
       "cat": "Escritorio",
       "price": 45,
       "stock": "ok",
@@ -420,25 +435,26 @@
       "photos": [
         "fotos/catalogo/set-ejecutivo-boligrafo-llavero-tarjetero-1.jpg"
       ],
-      "desc": "Estuche de regalo con navaja metálica, llavero y tarjetero. Listo para regalar."
+      "desc": "Set ejecutivo en estuche de presentación con navaja, llavero y accesorio metálico a juego en interior organizado. Práctico, funcional y listo para uso diario o como regalo.",
+      "code": "10014778"
     },
     {
       "id": 42,
       "brand": "Escritorio",
-      "name": "Agenda con bolígrafo",
+      "name": "Set de libreta ejecutiva con bolígrafo",
       "cat": "Escritorio",
-      "price": null,
+      "price": 35,
       "stock": "ok",
       "k": "statue",
       "photos": [
         "fotos/catalogo/agenda-con-boligrafo-1.jpg"
       ],
-      "desc": "Agenda de tapa dura con hojas rayadas y bolígrafo incluido."
+      "desc": "Libreta de tapa dura con hojas de rayas horizontales y páginas blanco hueso (sin calendario), ideal para apuntes escolares u oficina. Incluye bolígrafo metálico en laca negra con tinta azul."
     },
     {
       "id": 60,
       "brand": "Escritorio",
-      "name": "Torre de Cantón metálica",
+      "name": "Torre de Cantón",
       "cat": "Escritorio",
       "price": 25,
       "stock": "ok",
@@ -448,14 +464,15 @@
         "fotos/catalogo/torre-de-canton-metalica-2.jpg",
         "fotos/catalogo/torre-de-canton-metalica-3.jpg"
       ],
-      "desc": "Réplica metálica de la Torre de Cantón, con su silueta torcida característica. Un detalle moderno para el escritorio o la repisa."
+      "desc": "Figura decorativa inspirada en la Torre de Cantón de silueta estilizada, base firme y aguja superior en tono oscuro/metálico. Ideal para escritorios, repisas, estanterías o como regalo decorativo moderno.",
+      "code": "TR33"
     },
     {
       "id": 61,
       "brand": "Escritorio",
-      "name": "Pareja bailando",
+      "name": "Bailarina (pareja bailando)",
       "cat": "Escritorio",
-      "price": 45,
+      "price": 40,
       "stock": "ok",
       "k": "statue",
       "photos": [
@@ -463,12 +480,13 @@
         "fotos/catalogo/pareja-bailando-vestido-rojo-2.jpg",
         "fotos/catalogo/pareja-bailando-vestido-rojo-3.jpg"
       ],
-      "desc": "Figura decorativa de una pareja bailando, ella con vestido rojo y él de negro. Un regalo romántico para aniversarios."
+      "desc": "Escultura Decorativa de Pareja Bailando sobre Base Clara: Pieza ornamental con figura de pareja en pose de baile, ella con vestido rojo de vuelo y él en traje oscuro formal, apoyada sobre base clara. Excelente opción para decoración de salas, comedores, estudios, oficinas, libreros o vitrinas de exhibición.",
+      "code": "10049993"
     },
     {
       "id": 62,
       "brand": "Escritorio",
-      "name": "Bicicleta de montaña verde a escala",
+      "name": "Bicicleta metálica de montaña verde",
       "cat": "Escritorio",
       "price": 25,
       "stock": "ok",
@@ -479,12 +497,13 @@
         "fotos/catalogo/bicicleta-verde-a-escala-montana-3.jpg",
         "fotos/catalogo/bicicleta-verde-a-escala-montana-4.jpg"
       ],
-      "desc": "Bicicleta de metal a escala con ruedas que giran. Ideal para ciclistas y coleccionistas."
+      "desc": "Bicicleta de Montaña a Escala Negra y Verde: Modelo decorativo coleccionable inspirado en bicicletas MTB, con estructura en color negro y acentos en verde lima/neón en manubrio, asiento y rines. Excelente opción para decoración de oficinas, salas, estudios o vitrinas de exhibición.",
+      "code": "C010BE"
     },
     {
       "id": 63,
       "brand": "Escritorio",
-      "name": "Bicicleta de montaña naranja a escala",
+      "name": "Bicicleta metálica de montaña naranja",
       "cat": "Escritorio",
       "price": 25,
       "stock": "ok",
@@ -494,12 +513,13 @@
         "fotos/catalogo/bicicleta-naranja-a-escala-montana-2.jpg",
         "fotos/catalogo/bicicleta-naranja-a-escala-montana-3.jpg"
       ],
-      "desc": "Bicicleta de metal a escala con ruedas que giran. Ideal para ciclistas y coleccionistas."
+      "desc": "Bicicleta de Montaña a Escala Color Naranja: Modelo decorativo coleccionable inspirado en bicicletas MTB, con acabado naranja, detalles en negro, asiento en tono marrón y pata de apoyo lateral. Excelente opción para decoración de oficinas, salas, estudios o vitrinas de exhibición.",
+      "code": "C010BE"
     },
     {
       "id": 64,
       "brand": "Escritorio",
-      "name": "Bicicleta de ruta roja a escala",
+      "name": "Bicicleta metálica de ruta roja",
       "cat": "Escritorio",
       "price": 25,
       "stock": "ok",
@@ -508,12 +528,13 @@
         "fotos/catalogo/bicicleta-roja-a-escala-ruta-1.jpg",
         "fotos/catalogo/bicicleta-roja-a-escala-ruta-2.jpg"
       ],
-      "desc": "Bicicleta de ruta de metal a escala con ruedas que giran. Ideal para ciclistas y coleccionistas."
+      "desc": "Bicicleta de Ruta a Escala Color Rojo: Modelo decorativo coleccionable inspirado en bicicletas deportivas de ruta, con cuadro rojo, manubrio curvo, sillín blanco, detalles en negro y pata de apoyo lateral. Excelente opción para decoración de oficinas, salas, estudios o vitrinas de exhibición.",
+      "code": "C010BE"
     },
     {
       "id": 65,
       "brand": "Escritorio",
-      "name": "Bicicleta de ruta amarilla a escala",
+      "name": "Bicicleta metálica de ruta amarilla",
       "cat": "Escritorio",
       "price": 25,
       "stock": "ok",
@@ -523,7 +544,8 @@
         "fotos/catalogo/bicicleta-amarilla-a-escala-ruta-2.jpg",
         "fotos/catalogo/bicicleta-amarilla-a-escala-ruta-3.jpg"
       ],
-      "desc": "Bicicleta de ruta de metal a escala con ruedas que giran. Ideal para ciclistas y coleccionistas."
+      "desc": "Bicicleta de Ruta a Escala Color Amarillo: Modelo decorativo coleccionable inspirado en bicicletas deportivas de ruta, con acabado amarillo vibrante, detalles en negro y estructura detallada. Excelente opción para decoración de oficinas, salas, estudios o vitrinas de exhibición.",
+      "code": "C010BE"
     },
     {
       "id": 66,
@@ -537,28 +559,29 @@
         "fotos/catalogo/candado-de-maleta-con-tarjeta-de-viaje-1.jpg",
         "fotos/catalogo/candado-de-maleta-con-tarjeta-de-viaje-2.jpg"
       ],
-      "desc": "Candado para maleta con tarjeta de identificación para escribir sus datos. Práctico para viajar."
+      "desc": "Candado de Combinación para Maleta Color Negro: Accesorio de viaje en acabado negro con diseño compacto, detalle de silueta de avión y rueda numérica de seguridad. Perfecto para equipaje, mochilas o estuches durante traslados y viajes."
     },
     {
       "id": 67,
       "brand": "Escritorio",
-      "name": "Set de bolígrafo de madera, llavero y tarjetero",
+      "name": "Set de tarjetero, llavero y bolígrafo",
       "cat": "Escritorio",
-      "price": 50,
+      "price": null,
       "stock": "ok",
       "k": "statue",
       "photos": [
         "fotos/catalogo/set-boligrafo-de-madera-llavero-y-tarjetero-1.jpg",
         "fotos/catalogo/set-boligrafo-de-madera-llavero-y-tarjetero-2.jpg"
       ],
-      "desc": "Estuche de regalo con bolígrafo de madera, llavero y tarjetero. Elegante y listo para regalar."
+      "desc": "Set ejecutivo de 3 piezas que incluye bolígrafo, llavero y porta tarjetas a juego dentro de un elegante estuche rígido de presentación. Práctico, sobrio y funcional para uso profesional diario o como regalo corporativo.",
+      "code": "18004587"
     },
     {
       "id": 68,
       "brand": "Escritorio",
-      "name": "Set de ajedrez con accesorios de vino",
+      "name": "Set de ajedrez con juego de vino",
       "cat": "Escritorio",
-      "price": 45,
+      "price": 30,
       "stock": "ok",
       "k": "statue",
       "photos": [
@@ -567,14 +590,15 @@
         "fotos/catalogo/set-ajedrez-con-accesorios-de-vino-3.jpg",
         "fotos/catalogo/set-ajedrez-con-accesorios-de-vino-4.jpg"
       ],
-      "desc": "Estuche de madera con tablero de ajedrez y accesorios para vino. Un regalo original para anfitriones."
+      "desc": "Estuche de regalo 2 en 1 con tablero de ajedrez integrado, 32 piezas completas y kit de accesorios para vino (sacacorchos, tapón, aro antigoteo y termómetro/vertedor). Ideal para reuniones, viajes o como regalo ejecutivo elegante y original.",
+      "code": "SL092"
     },
     {
       "id": 69,
       "brand": "Escritorio",
       "name": "Don Quijote",
       "cat": "Escritorio",
-      "price": 120,
+      "price": 50,
       "stock": "ok",
       "k": "statue",
       "photos": [
@@ -583,14 +607,15 @@
         "fotos/catalogo/don-quijote-3.jpg",
         "fotos/catalogo/don-quijote-4.jpg"
       ],
-      "desc": "Escultura de Don Quijote de la Mancha. Una pieza clásica para lectores y amantes de la literatura."
+      "desc": "Figura Decorativa de Don Quijote con Lanza y Escudo: Escultura ornamental de pie inspirada en Don Quijote, con acabado en bronce oscuro, dorado envejecido y detalles sombreados sobre base esculpida. Excelente opción para decoración de oficinas, estudios, bibliotecas, salas o vitrinas de exhibición.",
+      "code": "4584TT"
     },
     {
       "id": 70,
       "brand": "Escritorio",
-      "name": "Don Quijote y Sancho de pie",
+      "name": "Don Quijote y Sancho Panza",
       "cat": "Escritorio",
-      "price": 70,
+      "price": 25,
       "stock": "ok",
       "k": "statue",
       "photos": [
@@ -598,12 +623,13 @@
         "fotos/catalogo/don-quijote-y-sancho-de-pie-2.jpg",
         "fotos/catalogo/don-quijote-y-sancho-de-pie-3.jpg"
       ],
-      "desc": "Figura de resina de Don Quijote y Sancho Panza de pie, con reloj. Un homenaje a la gran novela."
+      "desc": "Figura Decorativa de Don Quijote y Sancho Panza: Escultura ornamental inspirada en Don Quijote de pie con lanza y escudo junto a Sancho Panza sobre base esculpida, en acabado bronce oscuro, dorado envejecido y detalles sombreados. Excelente opción para decoración de oficinas, bibliotecas, estudios, salas o vitrinas de exhibición.",
+      "code": "24270"
     },
     {
       "id": 71,
       "brand": "Escritorio",
-      "name": "Don Quijote con reloj y porta plumas",
+      "name": "Don Quijote con reloj",
       "cat": "Escritorio",
       "price": 60,
       "stock": "ok",
@@ -613,7 +639,8 @@
         "fotos/catalogo/don-quijote-con-reloj-y-porta-plumas-2.jpg",
         "fotos/catalogo/don-quijote-con-reloj-y-porta-plumas-3.jpg"
       ],
-      "desc": "Don Quijote en resina con reloj y porta plumas. Decorativo y útil en el escritorio."
+      "desc": "Don Quijote con lanza, escudo y reloj integrado en acabado bronce oscuro y dorado envejecido sobre base esculpida. Una pieza clásica y funcional que da carácter a escritorios, oficinas o regalos con historia.",
+      "code": "18004553"
     },
     {
       "id": 72,
@@ -629,7 +656,8 @@
         "fotos/catalogo/volkswagen-escarabajo-amarillo-a-escala-3.jpg",
         "fotos/catalogo/volkswagen-escarabajo-amarillo-a-escala-4.jpg"
       ],
-      "desc": "Auto de colección a escala, con puertas y capó que se abren. Un regalo distinto para quien ama los clásicos."
+      "desc": "Auto clásico Volkswagen Escarabajo en color amarillo con estilo retro y detalles definidos. Ideal para coleccionistas, decoración de escritorios o repisas, o como regalo.",
+      "code": "JC31975"
     },
     {
       "id": 73,
@@ -645,7 +673,8 @@
         "fotos/catalogo/volkswagen-escarabajo-azul-a-escala-3.jpg",
         "fotos/catalogo/volkswagen-escarabajo-azul-a-escala-4.jpg"
       ],
-      "desc": "Auto de colección a escala, con puertas y capó que se abren. Un regalo distinto para quien ama los clásicos."
+      "desc": "Auto clásico Volkswagen Escarabajo en color azul con estilo retro y detalles definidos. Ideal para coleccionistas, decoración de escritorios o repisas, o como regalo.",
+      "code": "JC31975"
     },
     {
       "id": 74,
@@ -661,14 +690,15 @@
         "fotos/catalogo/volkswagen-escarabajo-blanco-a-escala-3.jpg",
         "fotos/catalogo/volkswagen-escarabajo-blanco-a-escala-4.jpg"
       ],
-      "desc": "Auto de colección a escala, con puertas y capó que se abren. Un regalo distinto para quien ama los clásicos."
+      "desc": "Auto clásico Volkswagen Escarabajo en color blanco con estilo retro y detalles definidos. Ideal para coleccionistas, decoración de escritorios o repisas, o como regalo.",
+      "code": "JC31975"
     },
     {
       "id": 75,
       "brand": "Escritorio",
-      "name": "Toro geométrico dorado",
+      "name": "Toro dorado",
       "cat": "Escritorio",
-      "price": 80,
+      "price": 60,
       "stock": "ok",
       "k": "statue",
       "photos": [
@@ -676,14 +706,15 @@
         "fotos/catalogo/toro-geometrico-dorado-2.jpg",
         "fotos/catalogo/toro-geometrico-dorado-3.jpg"
       ],
-      "desc": "Toro de diseño geométrico en acabado dorado. Símbolo de fuerza y prosperidad."
+      "desc": "Figura decorativa de toro en acabado dorado sobre base con postura dinámica y detalles definidos. Ideal para escritorios, oficinas, bibliotecas, salas o como regalo decorativo.",
+      "code": "18004501"
     },
     {
       "id": 76,
       "brand": "Escritorio",
-      "name": "Ciclista minimalista negro y dorado",
+      "name": "Espíritu de ruta (ciclista minimalista)",
       "cat": "Escritorio",
-      "price": 30,
+      "price": 25,
       "stock": "ok",
       "k": "statue",
       "photos": [
@@ -692,14 +723,15 @@
         "fotos/catalogo/ciclista-minimalista-negro-y-dorado-3.jpg",
         "fotos/catalogo/ciclista-minimalista-negro-y-dorado-4.jpg"
       ],
-      "desc": "Escultura de poliresina de un ciclista en estilo minimalista, negro con detalles dorados."
+      "desc": "Escultura Decorativa de Ciclista Minimalista en Resina: Pieza ornamental de diseño moderno y trazos limpios elaborada en resina, con figura en color negro, detalle dorado en la cabeza y base rectangular oscura. Excelente opción para decoración de oficinas, salas, estudios o vitrinas de exhibición.",
+      "code": "22527"
     },
     {
       "id": 77,
       "brand": "Escritorio",
-      "name": "Set de agenda roja con bolígrafo",
+      "name": "Set de agenda con llavero y bolígrafo",
       "cat": "Escritorio",
-      "price": 50,
+      "price": 40,
       "stock": "ok",
       "k": "statue",
       "photos": [
@@ -709,14 +741,15 @@
         "fotos/catalogo/set-agenda-roja-con-boligrafo-4.jpg",
         "fotos/catalogo/set-agenda-roja-con-boligrafo-5.jpg"
       ],
-      "desc": "Set de regalo con agenda roja y bolígrafo. Útil y elegante para el trabajo."
+      "desc": "Set ejecutivo en tono rojo que incluye agenda, bolígrafo y llavero a juego dentro de un elegante estuche rígido de presentación. Práctico, sofisticado y listo para regalar en ocasiones corporativas, profesionales o académicas.",
+      "code": "GB000857"
     },
     {
       "id": 78,
       "brand": "Escritorio",
-      "name": "Escultura geométrica con esfera de cristal",
+      "name": "Adorno metálico con esfera de vidrio (22 cm)",
       "cat": "Escritorio",
-      "price": 40,
+      "price": 30,
       "stock": "ok",
       "k": "statue",
       "photos": [
@@ -724,7 +757,1144 @@
         "fotos/catalogo/escultura-geometrica-dorada-con-esfera-de-cristal-2.jpg",
         "fotos/catalogo/escultura-geometrica-dorada-con-esfera-de-cristal-3.jpg"
       ],
-      "desc": "Escultura dorada de líneas geométricas que sostiene una esfera de cristal. Moderna y luminosa."
+      "desc": "Escultura Decorativa Geométrica en Tono Dorado sobre Base Verde: Pieza ornamental de diseño contemporáneo con estructura geométrica en acabado dorado y acento circular central sobre base circular verde oscuro. Excelente opción para decoración de oficinas, escritorios, salas, estudios, libreros o vitrinas.",
+      "code": "23788"
+    },
+    {
+      "id": 100,
+      "stock": "ok",
+      "k": "statue",
+      "photos": [
+        "fotos/catalogo/agenda-ejecutiva-1.jpg"
+      ],
+      "name": "Agenda ejecutiva",
+      "brand": "Escritorio",
+      "cat": "Escritorio",
+      "price": 20,
+      "code": "JA4201",
+      "desc": "Dúo Ejecutivo de Escritorio: Combina practicidad y distinción. Libreta negra de alta resistencia con portada en relieve acompañada de un bolígrafo metálico de escritura fluida. Una opción impecable para ejecutivos, clientes especiales o graduaciones."
+    },
+    {
+      "id": 101,
+      "stock": "ok",
+      "k": "statue",
+      "photos": [
+        "fotos/catalogo/ardilla-de-cristal-1.jpg",
+        "fotos/catalogo/ardilla-de-cristal-2.jpg",
+        "fotos/catalogo/ardilla-de-cristal-3.jpg"
+      ],
+      "name": "Ardilla de cristal",
+      "brand": "Escritorio",
+      "cat": "Escritorio",
+      "price": 50,
+      "code": "23783",
+      "desc": "Figura Decorativa de Ardilla en Vidrio Artístico: Escultura de mesa elaborada en vidrio con acabado brillante y degradado en tonos tierra y verde oliva. Diseño estilizado de líneas suaves, ideal como acento decorativo en salas, oficinas o vitrinas de colección."
+    },
+    {
+      "id": 102,
+      "stock": "ok",
+      "k": "statue",
+      "photos": [
+        "fotos/catalogo/mercedes-benz-500k-clasico-a-escala-1.jpg",
+        "fotos/catalogo/mercedes-benz-500k-clasico-a-escala-2.jpg",
+        "fotos/catalogo/mercedes-benz-500k-clasico-a-escala-3.jpg"
+      ],
+      "name": "Mercedes-Benz 500K clásico a escala",
+      "brand": "Escritorio",
+      "cat": "Escritorio",
+      "price": 50,
+      "code": "JC4581",
+      "desc": "Auto Clásico a Escala Mercedes-Benz 500K Roadster: Modelo decorativo coleccionable inspirado en el icónico roadster de época, con diseño descapotable, detalles cromados y contraste en tonos metálicos y burdeos. Excelente pieza de exhibición para escritorios, salas o colecciones temáticas."
+    },
+    {
+      "id": 103,
+      "stock": "ok",
+      "k": "statue",
+      "photos": [
+        "fotos/catalogo/pato-salvaje-de-cristal-1.jpg",
+        "fotos/catalogo/pato-salvaje-de-cristal-2.jpg",
+        "fotos/catalogo/pato-salvaje-de-cristal-3.jpg",
+        "fotos/catalogo/pato-salvaje-de-cristal-4.jpg"
+      ],
+      "name": "Pato salvaje de cristal",
+      "brand": "Escritorio",
+      "cat": "Escritorio",
+      "price": 50,
+      "code": "23913",
+      "desc": "Figura Decorativa de Ave en Vidrio Multicolor: Pieza ornamental elaborada en vidrio con acabado brillante y silueta estilizada de cuello curvo y alas desplegadas. Combina tonos cálidos en las alas con un cuerpo multicolor, perfecta para decoración de interiores, vitrinas o exhibición."
+    },
+    {
+      "id": 104,
+      "stock": "ok",
+      "k": "statue",
+      "photos": [
+        "fotos/catalogo/avion-de-coleccion-cebu-pacific-1.jpg",
+        "fotos/catalogo/avion-de-coleccion-cebu-pacific-2.jpg"
+      ],
+      "name": "Avión de colección Cebu Pacific",
+      "brand": "Escritorio",
+      "cat": "Escritorio",
+      "price": 25,
+      "code": "23349",
+      "desc": "Avión Comercial a Escala Cebu Pacific: Modelo coleccionable de aeronave comercial con acabado en blanco y gris, detalles de librea en azul, amarillo y rojo, y diseño aerodinámico estilizado. Excelente pieza decorativa para oficinas, estudios, colecciones de aviación o exhibición."
+    },
+    {
+      "id": 105,
+      "stock": "ok",
+      "k": "statue",
+      "photos": [
+        "fotos/catalogo/avion-de-coleccion-thai-airways-1.jpg",
+        "fotos/catalogo/avion-de-coleccion-thai-airways-2.jpg"
+      ],
+      "name": "Avión de colección Thai Airways",
+      "brand": "Escritorio",
+      "cat": "Escritorio",
+      "price": 25,
+      "code": "23349",
+      "desc": "Avión Comercial a Escala Thai Airways: Modelo coleccionable de aeronave comercial con acabado en blanco, gris oscuro y detalles de librea en tonos violeta y magenta. Diseño aerodinámico estilizado, ideal como pieza decorativa para oficinas, estudios, colecciones de aviación o exhibición."
+    },
+    {
+      "id": 106,
+      "stock": "ok",
+      "k": "statue",
+      "photos": [
+        "fotos/catalogo/barco-barba-negra-1.jpg",
+        "fotos/catalogo/barco-barba-negra-2.jpg",
+        "fotos/catalogo/barco-barba-negra-3.jpg",
+        "fotos/catalogo/barco-barba-negra-4.jpg"
+      ],
+      "name": "Barco Barba Negra",
+      "brand": "Escritorio",
+      "cat": "Escritorio",
+      "price": 90,
+      "code": "JC1555001",
+      "desc": "Barco Pirata Decorativo: Pieza ornamental de inspiración náutica y temática pirata con acabado integral en color negro, velas oscuras y múltiples mástiles. Excelente opción para decoración de salas, oficinas, espacios temáticos o vitrinas de exhibición."
+    },
+    {
+      "id": 107,
+      "stock": "ok",
+      "k": "statue",
+      "photos": [
+        "fotos/catalogo/bicicleta-metalica-clasica-negra-1.jpg",
+        "fotos/catalogo/bicicleta-metalica-clasica-negra-2.jpg"
+      ],
+      "name": "Bicicleta metálica clásica negra",
+      "brand": "Escritorio",
+      "cat": "Escritorio",
+      "price": 25,
+      "code": "C010BE",
+      "desc": "Bicicleta Clásica a Escala Color Negro: Modelo decorativo coleccionable inspirado en bicicletas vintage de paseo, con acabado negro, detalles metálicos, guardabarros, parrilla trasera y pata de apoyo. Excelente opción para decoración de oficinas, salas, estudios o vitrinas de exhibición."
+    },
+    {
+      "id": 108,
+      "stock": "ok",
+      "k": "statue",
+      "photos": [
+        "fotos/catalogo/buho-de-cristal-1.jpg",
+        "fotos/catalogo/buho-de-cristal-2.jpg",
+        "fotos/catalogo/buho-de-cristal-3.jpg",
+        "fotos/catalogo/buho-de-cristal-4.jpg"
+      ],
+      "name": "Búho de cristal",
+      "brand": "Escritorio",
+      "cat": "Escritorio",
+      "price": 30,
+      "code": "23910",
+      "desc": "Figura Decorativa de Búho en Vidrio: Pieza ornamental de silueta redondeada elaborada en vidrio con acabado brillante, ojos grandes y contraste en tonos blanco crema, marrón y base texturizada. Excelente opción para decoración de salas, oficinas, estudios o vitrinas de exhibición."
+    },
+    {
+      "id": 109,
+      "stock": "ok",
+      "k": "statue",
+      "photos": [
+        "fotos/catalogo/agenda-de-colores-a5-1.jpg",
+        "fotos/catalogo/agenda-de-colores-a5-2.jpg",
+        "fotos/catalogo/agenda-de-colores-a5-3.jpg",
+        "fotos/catalogo/agenda-de-colores-a5-4.jpg",
+        "fotos/catalogo/agenda-de-colores-a5-5.jpg",
+        "fotos/catalogo/agenda-de-colores-a5-6.jpg",
+        "fotos/catalogo/agenda-de-colores-a5-7.jpg",
+        "fotos/catalogo/agenda-de-colores-a5-8.jpg"
+      ],
+      "name": "Agenda de colores A5",
+      "brand": "Escritorio",
+      "cat": "Escritorio",
+      "price": 20,
+      "code": "JA3700",
+      "desc": "Agendas Tamaño A5: Agendas de formato práctico A5 en tonos variados suaves, ideales para organización diaria, planificación de actividades, notas y uso en oficina o estudio. Cómodas de llevar y fáciles de adaptar a tu ritmo de trabajo."
+    },
+    {
+      "id": 110,
+      "stock": "ok",
+      "k": "statue",
+      "photos": [
+        "fotos/catalogo/dama-de-la-justicia-temis-dorada-1.jpg",
+        "fotos/catalogo/dama-de-la-justicia-temis-dorada-2.jpg",
+        "fotos/catalogo/dama-de-la-justicia-temis-dorada-3.jpg",
+        "fotos/catalogo/dama-de-la-justicia-temis-dorada-4.jpg",
+        "fotos/catalogo/dama-de-la-justicia-temis-dorada-5.jpg",
+        "fotos/catalogo/dama-de-la-justicia-temis-dorada-6.jpg",
+        "fotos/catalogo/dama-de-la-justicia-temis-dorada-7.jpg"
+      ],
+      "name": "Dama de la justicia \"Temis\" dorada",
+      "brand": "Escritorio",
+      "cat": "Escritorio",
+      "price": null,
+      "desc": "Figura Decorativa de la Dama de la Justicia: Escultura ornamental de pie con balanza y espada, con acabado en tonos bronce oscuro, dorado envejecido y base esculpida. Excelente opción para decoración de despachos jurídicos, oficinas, estudios, libreros o vitrinas de exhibición."
+    },
+    {
+      "id": 111,
+      "stock": "ok",
+      "k": "statue",
+      "photos": [
+        "fotos/catalogo/dama-de-la-justicia-temis-plateada-1.jpg",
+        "fotos/catalogo/dama-de-la-justicia-temis-plateada-2.jpg",
+        "fotos/catalogo/dama-de-la-justicia-temis-plateada-3.jpg"
+      ],
+      "name": "Dama de la justicia \"Temis\" plateada",
+      "brand": "Escritorio",
+      "cat": "Escritorio",
+      "price": null
+    },
+    {
+      "id": 112,
+      "stock": "ok",
+      "k": "statue",
+      "photos": [
+        "fotos/catalogo/delfin-de-cristal-1.jpg",
+        "fotos/catalogo/delfin-de-cristal-2.jpg",
+        "fotos/catalogo/delfin-de-cristal-3.jpg",
+        "fotos/catalogo/delfin-de-cristal-4.jpg"
+      ],
+      "name": "Delfín de cristal",
+      "brand": "Escritorio",
+      "cat": "Escritorio",
+      "price": 30,
+      "code": "23915",
+      "desc": "Figura Decorativa de Delfín Multicolor en Vidrio: Pieza ornamental de silueta arqueada en acabado brillante multicolor con vetas en tonos cálidos y azules. Excelente opción para decoración de salas, estudios, oficinas, libreros o vitrinas de exhibición."
+    },
+    {
+      "id": 113,
+      "stock": "ok",
+      "k": "statue",
+      "photos": [
+        "fotos/catalogo/elefante-indio-1.jpg",
+        "fotos/catalogo/elefante-indio-2.jpg",
+        "fotos/catalogo/elefante-indio-3.jpg"
+      ],
+      "name": "Elefante indio",
+      "brand": "Escritorio",
+      "cat": "Escritorio",
+      "price": 30,
+      "code": "22736",
+      "desc": "Figura Decorativa de Elefante con Trompa Levantada: Pieza ornamental en tono crema/blanco con manta decorativa texturizada en verde oliva claro y detalles dorados. Excelente opción para decoración de hogares, oficinas, repisas, mesas auxiliares o vitrinas de exhibición."
+    },
+    {
+      "id": 114,
+      "stock": "ok",
+      "k": "statue",
+      "photos": [
+        "fotos/catalogo/escultura-del-portal-enamorados-1.jpg",
+        "fotos/catalogo/escultura-del-portal-enamorados-2.jpg",
+        "fotos/catalogo/escultura-del-portal-enamorados-3.jpg",
+        "fotos/catalogo/escultura-del-portal-enamorados-4.jpg",
+        "fotos/catalogo/escultura-del-portal-enamorados-5.jpg",
+        "fotos/catalogo/escultura-del-portal-enamorados-6.jpg",
+        "fotos/catalogo/escultura-del-portal-enamorados-7.jpg",
+        "fotos/catalogo/escultura-del-portal-enamorados-8.jpg"
+      ],
+      "name": "Escultura del portal (enamorados)",
+      "brand": "Escritorio",
+      "cat": "Escritorio",
+      "price": 25,
+      "code": "22501",
+      "desc": "Escultura Decorativa Moderna de Pareja con Marco Geométrico: Pieza ornamental de estilo contemporáneo con dos figuras estilizadas en acabado bronce oscuro/negro sobre base y estructura rectangular abierta. Excelente opción para decoración de salas, dormitorios, recibidores, estudios o vitrinas."
+    },
+    {
+      "id": 115,
+      "stock": "ok",
+      "k": "statue",
+      "photos": [
+        "fotos/catalogo/alianza-1.jpg",
+        "fotos/catalogo/alianza-2.jpg"
+      ],
+      "name": "Alianza",
+      "brand": "Escritorio",
+      "cat": "Escritorio",
+      "price": 45,
+      "code": "22496",
+      "desc": "Escultura de Resina de Grupo Familiar en Acabado Bronce Envejecido: Pieza decorativa elaborada en resina con acabado en tonos bronce y dorado envejecido sobre base alargada. Su composición muestra a varias figuras conectadas en una acción conjunta, representando la unión familiar, la cooperación y el avance compartido. Ideal para salas, oficinas, espacios familiares, repisas o vitrinas."
+    },
+    {
+      "id": 116,
+      "stock": "ok",
+      "k": "statue",
+      "photos": [
+        "fotos/catalogo/navegante-1.jpg",
+        "fotos/catalogo/navegante-2.jpg",
+        "fotos/catalogo/navegante-3.jpg"
+      ],
+      "name": "Navegante",
+      "brand": "Escritorio",
+      "cat": "Escritorio",
+      "price": 60,
+      "code": "22519",
+      "desc": "Escultura Moderna con Figura Sentada en Base Curva tipo Bote: Pieza decorativa de estilo contemporáneo en acabado oscuro con una silueta alta y arqueada en tono bronce/madera cálida. La postura sentada sobre la base en forma de embarcación evoca contemplación, equilibrio y avance pausado, ideal para salas, estudios, oficinas, repisas o vitrinas."
+    },
+    {
+      "id": 117,
+      "stock": "ok",
+      "k": "statue",
+      "photos": [
+        "fotos/catalogo/dama-de-la-luna-1.jpg",
+        "fotos/catalogo/dama-de-la-luna-2.jpg",
+        "fotos/catalogo/dama-de-la-luna-3.jpg"
+      ],
+      "name": "Dama de la luna",
+      "brand": "Escritorio",
+      "cat": "Escritorio",
+      "price": 35,
+      "code": "22520",
+      "desc": "Escultura Decorativa Moderna de Figura Reclinada sobre Luna Dorada: Pieza ornamental de diseño contemporáneo con silueta femenina estilizada en acabado oscuro y soporte en forma de porción de luna texturizada en tono dorado sobre base rectangular negra. Excelente opción para decoración de salas, dormitorios, estudios, oficinas, libreros o vitrinas."
+    },
+    {
+      "id": 118,
+      "stock": "ok",
+      "k": "statue",
+      "photos": [
+        "fotos/catalogo/adorno-giratorio-dorado-con-base-1.jpg",
+        "fotos/catalogo/adorno-giratorio-dorado-con-base-2.jpg"
+      ],
+      "name": "Adorno giratorio dorado con base",
+      "brand": "Escritorio",
+      "cat": "Escritorio",
+      "price": 50,
+      "code": "JC23009",
+      "desc": "Escultura Decorativa Esfera Armilar Dorada sobre Base Negra: Pieza ornamental de estilo moderno con aros entrelazados en acabado dorado y detalle central circular sobre soporte y base rectangular oscura. Excelente opción para decoración de oficinas, escritorios ejecutivos, estudios, salas, libreros o vitrinas de exhibición."
+    },
+    {
+      "id": 119,
+      "stock": "ok",
+      "k": "statue",
+      "photos": [
+        "fotos/catalogo/fiat-500-rojo-a-escala-1.jpg",
+        "fotos/catalogo/fiat-500-rojo-a-escala-2.jpg",
+        "fotos/catalogo/fiat-500-rojo-a-escala-3.jpg",
+        "fotos/catalogo/fiat-500-rojo-a-escala-4.jpg"
+      ],
+      "name": "Fiat 500 rojo a escala",
+      "brand": "Escritorio",
+      "cat": "Escritorio",
+      "price": 40,
+      "code": "JC24038W-RD",
+      "desc": "Auto Decorativo a Escala Estilo Clásico Rojo y Blanco: Pieza ornamental inspirada en un vehículo compacto retro en acabado rojo con techo blanco y detalles de puertas y capó abiertos. Excelente opción para decoración de escritorios, estudios, salas, libreros, vitrinas o colecciones."
+    },
+    {
+      "id": 120,
+      "stock": "ok",
+      "k": "statue",
+      "photos": [
+        "fotos/catalogo/futbolista-1.jpg",
+        "fotos/catalogo/futbolista-2.jpg",
+        "fotos/catalogo/futbolista-3.jpg",
+        "fotos/catalogo/futbolista-4.jpg",
+        "fotos/catalogo/futbolista-5.jpg"
+      ],
+      "name": "Futbolista",
+      "brand": "Escritorio",
+      "cat": "Escritorio",
+      "price": 25,
+      "code": "22140",
+      "desc": "Figura Decorativa de Futbolista en Acción sobre Base Verde: Pieza ornamental con jugador de fútbol en postura de tiro y balón sobre base rectangular oscura/verde, en acabado rojo y dorado/bronce. Excelente opción para decoración de dormitorios, estudios, oficinas, repisas, vitrinas o colecciones deportivas."
+    },
+    {
+      "id": 121,
+      "stock": "ok",
+      "k": "statue",
+      "photos": [
+        "fotos/catalogo/caballo-con-jinete-1.jpg",
+        "fotos/catalogo/caballo-con-jinete-2.jpg",
+        "fotos/catalogo/caballo-con-jinete-3.jpg",
+        "fotos/catalogo/caballo-con-jinete-4.jpg"
+      ],
+      "name": "Caballo con jinete",
+      "brand": "Escritorio",
+      "cat": "Escritorio",
+      "price": 35,
+      "code": "23556",
+      "desc": "Figura Decorativa de Jinete a Caballo sobre Base Oscura: Pieza ornamental con jinete en acabado dorado/bronce envejecido montado sobre caballo en tono oscuro y soporte negro. Excelente opción para decoración de oficinas, escritorios, estudios, salas, libreros o vitrinas de exhibición."
+    },
+    {
+      "id": 122,
+      "stock": "ok",
+      "k": "statue",
+      "photos": [
+        "fotos/catalogo/jirafa-1.jpg",
+        "fotos/catalogo/jirafa-2.jpg",
+        "fotos/catalogo/jirafa-3.jpg"
+      ],
+      "name": "Jirafa",
+      "brand": "Escritorio",
+      "cat": "Escritorio",
+      "price": 50,
+      "code": "24196",
+      "desc": "Figura Decorativa de Jirafa sobre Base Rectangular: Pieza ornamental de silueta estilizada con diseño decorativo moteado/geométrico en tonos cálidos y base rectangular. Excelente opción para decoración de salas, dormitorios, estudios, oficinas, libreros o vitrinas de exhibición."
+    },
+    {
+      "id": 123,
+      "stock": "ok",
+      "k": "statue",
+      "photos": [
+        "fotos/catalogo/organizador-de-viaje-de-cuero-1.jpg",
+        "fotos/catalogo/organizador-de-viaje-de-cuero-2.jpg",
+        "fotos/catalogo/organizador-de-viaje-de-cuero-3.jpg"
+      ],
+      "name": "Organizador de viaje de cuero",
+      "brand": "Escritorio",
+      "cat": "Escritorio",
+      "price": null,
+      "desc": "Organizador / Billetera de Cuero Negro con Múltiples Compartimentos: Accesorio en acabado de cuero negro con diseño plegable, múltiples ranuras para tarjetas, compartimentos internos y espacio con mica para identificación. Excelente opción para uso diario, trabajo, oficina o regalo."
+    },
+    {
+      "id": 124,
+      "stock": "ok",
+      "k": "statue",
+      "photos": [
+        "fotos/catalogo/pareja-de-gatos-1.jpg",
+        "fotos/catalogo/pareja-de-gatos-2.jpg",
+        "fotos/catalogo/pareja-de-gatos-3.jpg",
+        "fotos/catalogo/pareja-de-gatos-4.jpg"
+      ],
+      "name": "Pareja de gatos",
+      "brand": "Escritorio",
+      "cat": "Escritorio",
+      "price": 35,
+      "code": "331",
+      "desc": "Figura Decorativa de Pareja de Gatos Sentados en Acabado Oscuro y Dorado: Pieza ornamental con dos gatos sentados juntos en acabado oscuro con detalles y reflejos dorados. Excelente opción para decoración de salas, dormitorios, estudios, libreros, vitrinas o colecciones temáticas."
+    },
+    {
+      "id": 125,
+      "stock": "ok",
+      "k": "statue",
+      "photos": [
+        "fotos/catalogo/pareja-de-perros-pug-brillantes-1.jpg"
+      ],
+      "name": "Pareja de perros pug brillantes",
+      "brand": "Escritorio",
+      "cat": "Escritorio",
+      "price": 60,
+      "code": "FD-786",
+      "desc": "Figura Decorativa de Pareja de Perritos Tipo Pug: Pieza ornamental con dos cachorros tipo pug en postura cercana y acabado manchado/jaspeado en tonos oscuros y claros. Excelente opción para decoración de salas, dormitorios, estudios, libreros, vitrinas o colecciones temáticas."
+    },
+    {
+      "id": 126,
+      "stock": "ok",
+      "k": "statue",
+      "photos": [
+        "fotos/catalogo/perro-geometrico-1.jpg",
+        "fotos/catalogo/perro-geometrico-2.jpg",
+        "fotos/catalogo/perro-geometrico-3.jpg"
+      ],
+      "name": "Perro geométrico",
+      "brand": "Escritorio",
+      "cat": "Escritorio",
+      "price": 25,
+      "code": "4376110764",
+      "desc": "Figura Decorativa de Perro de Pie de Estilo Geométrico: Pieza ornamental con silueta canina estilizada y diseño facetado/geométrico en tonos verde oliva y claro. Excelente opción para decoración de salas, dormitorios, estudios, oficinas, libreros o vitrinas de exhibición."
+    },
+    {
+      "id": 127,
+      "stock": "ok",
+      "k": "statue",
+      "photos": [
+        "fotos/catalogo/perro-pug-brillante-1.jpg",
+        "fotos/catalogo/perro-pug-brillante-2.jpg",
+        "fotos/catalogo/perro-pug-brillante-3.jpg"
+      ],
+      "name": "Perro pug brillante",
+      "brand": "Escritorio",
+      "cat": "Escritorio",
+      "price": 30,
+      "code": "FDJ-786",
+      "desc": "Figura Decorativa de Perro Sentado Tipo Pug: Pieza ornamental con figura canina tipo pug en postura sentada y acabado jaspeado/manchado en tonos oscuros y claros. Excelente opción para decoración de salas, dormitorios, estudios, oficinas, libreros o vitrinas de exhibición."
+    },
+    {
+      "id": 128,
+      "stock": "ok",
+      "k": "statue",
+      "photos": [
+        "fotos/catalogo/caminera-de-cuero-negro-1.jpg",
+        "fotos/catalogo/caminera-de-cuero-negro-2.jpg",
+        "fotos/catalogo/caminera-de-cuero-negro-3.jpg",
+        "fotos/catalogo/caminera-de-cuero-negro-4.jpg"
+      ],
+      "name": "Caminera de cuero negro",
+      "brand": "Escritorio",
+      "cat": "Escritorio",
+      "price": null,
+      "desc": "Petaca / Licorera Portátil en Acabado Negro con Tapa Metálica: Accesorio compacto de diseño clásico en color negro con tapa superior metálica. Excelente opción para uso personal, viajes, reuniones, regalos o exhibición."
+    },
+    {
+      "id": 129,
+      "stock": "ok",
+      "k": "statue",
+      "photos": [
+        "fotos/catalogo/pendulo-de-newton-con-base-de-madera-1.jpg",
+        "fotos/catalogo/pendulo-de-newton-con-base-de-madera-2.jpg",
+        "fotos/catalogo/pendulo-de-newton-con-base-de-madera-3.jpg",
+        "fotos/catalogo/pendulo-de-newton-con-base-de-madera-4.jpg"
+      ],
+      "name": "Péndulo de Newton con base de madera",
+      "brand": "Escritorio",
+      "cat": "Escritorio",
+      "price": 45,
+      "code": "23590",
+      "desc": "Péndulo de Newton Decorativo sobre Base Rectangular Oscura: Pieza ornamental de escritorio con estructura metálica rectangular, cinco esferas suspendidas y base rectangular en tono oscuro. Excelente opción para decoración de oficinas, escritorios, estudios, salas, vitrinas o como detalle de regalo."
+    },
+    {
+      "id": 130,
+      "stock": "ok",
+      "k": "statue",
+      "photos": [
+        "fotos/catalogo/reloj-con-globo-terraqueo-1.jpg",
+        "fotos/catalogo/reloj-con-globo-terraqueo-2.jpg",
+        "fotos/catalogo/reloj-con-globo-terraqueo-3.jpg",
+        "fotos/catalogo/reloj-con-globo-terraqueo-4.jpg"
+      ],
+      "name": "Reloj con globo terráqueo",
+      "brand": "Escritorio",
+      "cat": "Escritorio",
+      "price": 160,
+      "code": "23412",
+      "desc": "Reloj de Escritorio Decorativo con Globo Terráqueo y Base Verde: Pieza ornamental con esfera de reloj, globo terráqueo con arco superior y pedestal en acabado verde oscuro con detalles dorados. Excelente opción para decoración de oficinas, escritorios, estudios, salas, libreros o vitrinas."
+    },
+    {
+      "id": 131,
+      "stock": "ok",
+      "k": "statue",
+      "photos": [
+        "fotos/catalogo/reloj-de-arena-con-base-metalica-15-min-1.jpg",
+        "fotos/catalogo/reloj-de-arena-con-base-metalica-15-min-2.jpg",
+        "fotos/catalogo/reloj-de-arena-con-base-metalica-15-min-3.jpg",
+        "fotos/catalogo/reloj-de-arena-con-base-metalica-15-min-4.jpg",
+        "fotos/catalogo/reloj-de-arena-con-base-metalica-15-min-5.jpg",
+        "fotos/catalogo/reloj-de-arena-con-base-metalica-15-min-6.jpg"
+      ],
+      "name": "Reloj de arena con base metálica (15 min)",
+      "brand": "Escritorio",
+      "cat": "Escritorio",
+      "price": 45,
+      "code": "JC23007",
+      "desc": "Reloj de Arena Decorativo de 15 Minutos con Estructura Metálica: Pieza ornamental de escritorio con reloj de arena transparente de 15 minutos enmarcado entre base circular y tapa superior metálicas en tono bronce/latón, sostenidas por varillas. Excelente opción para decoración de oficinas, escritorios, estudios, salas, libreros o como detalle de regalo."
+    },
+    {
+      "id": 132,
+      "stock": "ok",
+      "k": "statue",
+      "photos": [
+        "fotos/catalogo/reloj-de-arena-imantado-1.jpg",
+        "fotos/catalogo/reloj-de-arena-imantado-2.jpg",
+        "fotos/catalogo/reloj-de-arena-imantado-3.jpg"
+      ],
+      "name": "Reloj de arena imantado",
+      "brand": "Escritorio",
+      "cat": "Escritorio",
+      "price": 35,
+      "code": "24608"
+    },
+    {
+      "id": 133,
+      "stock": "ok",
+      "k": "statue",
+      "photos": [
+        "fotos/catalogo/reloj-de-cristal-tipo-trofeo-1.jpg"
+      ],
+      "name": "Reloj de cristal tipo trofeo",
+      "brand": "Escritorio",
+      "cat": "Escritorio",
+      "price": null,
+      "desc": "Reloj de Escritorio Decorativo de Cristal Tipo Trofeo: Pieza ornamental en cristal transparente facetado con esfera circular clara de lectura sencilla y base escalonada. Excelente opción para decoración de oficinas, escritorios, recepciones, estudios, vitrinas o como detalle de regalo y reconocimiento."
+    },
+    {
+      "id": 134,
+      "stock": "ok",
+      "k": "statue",
+      "photos": [
+        "fotos/catalogo/set-de-3-relojes-de-arena-5-15-y-30-min-1.jpg",
+        "fotos/catalogo/set-de-3-relojes-de-arena-5-15-y-30-min-2.jpg",
+        "fotos/catalogo/set-de-3-relojes-de-arena-5-15-y-30-min-3.jpg"
+      ],
+      "name": "Set de 3 relojes de arena (5, 15 y 30 min)",
+      "brand": "Escritorio",
+      "cat": "Escritorio",
+      "price": null,
+      "desc": "Set decorativo de 3 relojes de arena en tamaños escalonados: pequeño (5 min), mediano (15 min) y grande (30 min), con estructura metálica en tono bronce/latón envejecido y arena blanca. Ideales para escritorios, oficinas, bibliotecas o como regalo distinguido."
+    },
+    {
+      "id": 135,
+      "stock": "ok",
+      "k": "statue",
+      "photos": [
+        "fotos/catalogo/set-de-herramientas-en-estuche-redondo-1.jpg"
+      ],
+      "name": "Set de herramientas en estuche redondo",
+      "brand": "Escritorio",
+      "cat": "Escritorio",
+      "price": 35,
+      "code": "JA3722",
+      "desc": "Set compacto de herramientas en estuche redondo negro con cierre e interior organizado: destornilladores, alicate, brocas, llaves hexagonales y accesorios básicos. Ideal para reparaciones rápidas en casa, oficina o vehículo, y como regalo práctico."
+    },
+    {
+      "id": 136,
+      "stock": "ok",
+      "k": "statue",
+      "photos": [
+        "fotos/catalogo/set-de-vino-con-base-de-corcho-1.jpg",
+        "fotos/catalogo/set-de-vino-con-base-de-corcho-2.jpg"
+      ],
+      "name": "Set de vino con base de corcho",
+      "brand": "Escritorio",
+      "cat": "Escritorio",
+      "price": 25,
+      "code": "JA373",
+      "desc": "Set de accesorios para vino en estuche redondo compacto con interior organizado para mantener cada pieza en su lugar. Práctico, funcional y listo para reuniones, cenas o como regalo."
+    },
+    {
+      "id": 137,
+      "stock": "ok",
+      "k": "statue",
+      "photos": [
+        "fotos/catalogo/set-de-caminera-con-vasos-1.jpg",
+        "fotos/catalogo/set-de-caminera-con-vasos-2.jpg",
+        "fotos/catalogo/set-de-caminera-con-vasos-3.jpg",
+        "fotos/catalogo/set-de-caminera-con-vasos-4.jpg",
+        "fotos/catalogo/set-de-caminera-con-vasos-b-1.jpg",
+        "fotos/catalogo/set-de-caminera-con-vasos-b-2.jpg",
+        "fotos/catalogo/set-de-caminera-con-vasos-b-3.jpg"
+      ],
+      "name": "Set de caminera con vasos",
+      "brand": "Escritorio",
+      "cat": "Escritorio",
+      "price": 50,
+      "code": "24175",
+      "desc": "Set caminera de acabado cromado con vasos a juego en estuche rígido de presentación. Práctico, portátil y listo para reuniones, salidas o como regalo."
+    },
+    {
+      "id": 138,
+      "stock": "ok",
+      "k": "statue",
+      "photos": [
+        "fotos/catalogo/caminera-con-set-de-vino-1.jpg",
+        "fotos/catalogo/caminera-con-set-de-vino-2.jpg",
+        "fotos/catalogo/caminera-con-set-de-vino-3.jpg"
+      ],
+      "name": "Caminera con set de vino",
+      "brand": "Escritorio",
+      "cat": "Escritorio",
+      "price": 40,
+      "code": "19881",
+      "desc": "Set caminera con accesorios para vino en estuche rígido negro con interior moldeado. Práctico, funcional y listo para reuniones, salidas o como regalo."
+    },
+    {
+      "id": 139,
+      "stock": "ok",
+      "k": "statue",
+      "photos": [
+        "fotos/catalogo/toro-brillante-1.jpg",
+        "fotos/catalogo/toro-brillante-2.jpg"
+      ],
+      "name": "Toro brillante",
+      "brand": "Escritorio",
+      "cat": "Escritorio",
+      "price": 95,
+      "code": "FD789",
+      "desc": "Figura decorativa de toro con acabado cromado brillante de postura firme y presencia imponente. Ideal para escritorios, oficinas, estanterías, salas o como regalo decorativo."
+    },
+    {
+      "id": 140,
+      "stock": "ok",
+      "k": "fountain",
+      "photos": [
+        "fotos/catalogo/montblanc-meisterstuck-legrand-1.jpg",
+        "fotos/catalogo/montblanc-meisterstuck-legrand-2.jpg",
+        "fotos/catalogo/montblanc-meisterstuck-legrand-3.jpg"
+      ],
+      "name": "Meisterstück LeGrand",
+      "brand": "Montblanc",
+      "cat": "Pluma fuente",
+      "price": null,
+      "engr": true
+    },
+    {
+      "id": 141,
+      "stock": "ok",
+      "k": "fountain",
+      "photos": [
+        "fotos/catalogo/pluma-fuente-roja-con-negro-1.jpg",
+        "fotos/catalogo/pluma-fuente-roja-con-negro-2.jpg"
+      ],
+      "name": "Pluma fuente roja con negro",
+      "brand": "Ejecutivo",
+      "cat": "Pluma fuente",
+      "price": null,
+      "engr": true
+    },
+    {
+      "id": 142,
+      "stock": "ok",
+      "k": "roller",
+      "photos": [
+        "fotos/catalogo/sheaffer-roller-blanco-1.jpg",
+        "fotos/catalogo/sheaffer-roller-blanco-2.jpg"
+      ],
+      "name": "Roller blanco",
+      "brand": "Sheaffer",
+      "cat": "Roller",
+      "price": 20,
+      "engr": true,
+      "code": "10146940",
+      "desc": "Roller Sheaffer de tinta líquida, trazo suave y fluido."
+    },
+    {
+      "id": 143,
+      "stock": "ok",
+      "k": "roller",
+      "photos": [
+        "fotos/catalogo/roller-ejecutivo-negro-con-touch-1.jpg",
+        "fotos/catalogo/roller-ejecutivo-negro-con-touch-2.jpg"
+      ],
+      "name": "Roller ejecutivo negro con touch",
+      "brand": "Ejecutivo",
+      "cat": "Roller",
+      "price": 30,
+      "engr": true,
+      "desc": "Roller ejecutivo de tinta líquida negra, con puntero táctil (touch)."
+    },
+    {
+      "id": 144,
+      "stock": "ok",
+      "k": "roller",
+      "photos": [
+        "fotos/catalogo/roller-ejecutivo-plateado-con-touch-1.jpg",
+        "fotos/catalogo/roller-ejecutivo-plateado-con-touch-2.jpg"
+      ],
+      "name": "Roller ejecutivo plateado con touch",
+      "brand": "Ejecutivo",
+      "cat": "Roller",
+      "price": 30,
+      "engr": true,
+      "code": "JA4080",
+      "desc": "Roller ejecutivo con acabado plateado y puntero táctil (touch)."
+    },
+    {
+      "id": 145,
+      "stock": "ok",
+      "k": "ball",
+      "photos": [
+        "fotos/catalogo/parker-jotter-classic-azul-1.jpg",
+        "fotos/catalogo/parker-jotter-classic-azul-2.jpg"
+      ],
+      "name": "Jotter Classic azul",
+      "brand": "Parker",
+      "cat": "Bolígrafo",
+      "price": 55,
+      "engr": true,
+      "code": "1074",
+      "desc": "Bolígrafo Parker Jotter de acero, un clásico confiable para el uso diario."
+    },
+    {
+      "id": 146,
+      "stock": "ok",
+      "k": "ball",
+      "photos": [
+        "fotos/catalogo/parker-jotter-classic-dorado-1.jpg",
+        "fotos/catalogo/parker-jotter-classic-dorado-2.jpg",
+        "fotos/catalogo/parker-jotter-classic-dorado-3.jpg",
+        "fotos/catalogo/parker-jotter-classic-dorado-4.jpg"
+      ],
+      "name": "Jotter Classic dorado",
+      "brand": "Parker",
+      "cat": "Bolígrafo",
+      "price": 55,
+      "engr": true,
+      "code": "1074",
+      "desc": "Bolígrafo Parker Jotter de acero con acabado dorado."
+    },
+    {
+      "id": 147,
+      "stock": "ok",
+      "k": "ball",
+      "photos": [
+        "fotos/catalogo/x-pen-peninsula-gold-18k-1.jpg",
+        "fotos/catalogo/x-pen-peninsula-gold-18k-2.jpg",
+        "fotos/catalogo/x-pen-peninsula-gold-18k-3.jpg",
+        "fotos/catalogo/x-pen-peninsula-gold-18k-4.jpg",
+        "fotos/catalogo/x-pen-peninsula-gold-18k-5.jpg",
+        "fotos/catalogo/peninsula-gold-18k-b-1.jpg",
+        "fotos/catalogo/peninsula-gold-18k-b-2.jpg",
+        "fotos/catalogo/peninsula-gold-18k-b-3.jpg",
+        "fotos/catalogo/peninsula-gold-18k-b-4.jpg",
+        "fotos/catalogo/peninsula-gold-18k-b-5.jpg",
+        "fotos/catalogo/peninsula-gold-18k-b-6.jpg",
+        "fotos/catalogo/peninsula-gold-18k-b-7.jpg",
+        "fotos/catalogo/peninsula-gold-18k-b-8.jpg",
+        "fotos/catalogo/peninsula-gold-18k-b-1.jpg",
+        "fotos/catalogo/peninsula-gold-18k-b-2.jpg",
+        "fotos/catalogo/peninsula-gold-18k-b-3.jpg",
+        "fotos/catalogo/peninsula-gold-18k-b-4.jpg"
+      ],
+      "name": "Peninsula Gold 18K",
+      "brand": "X-Pen",
+      "cat": "Bolígrafo",
+      "price": 80,
+      "engr": true,
+      "code": "792BE",
+      "desc": "Bolígrafo X-Pen Peninsula Gold con acabado brillante chapado en oro de 18K, diseño ligero y ergonómico. Incluye caja de regalo oficial."
+    },
+    {
+      "id": 148,
+      "stock": "ok",
+      "k": "ball",
+      "photos": [
+        "fotos/catalogo/x-pen-peninsula-negro-18k-1.jpg",
+        "fotos/catalogo/x-pen-peninsula-negro-18k-2.jpg",
+        "fotos/catalogo/x-pen-peninsula-negro-18k-3.jpg",
+        "fotos/catalogo/x-pen-peninsula-negro-18k-4.jpg",
+        "fotos/catalogo/x-pen-peninsula-negro-18k-5.jpg",
+        "fotos/catalogo/peninsula-negro-18k-b-1.jpg",
+        "fotos/catalogo/peninsula-negro-18k-b-2.jpg",
+        "fotos/catalogo/peninsula-negro-18k-b-1.jpg",
+        "fotos/catalogo/peninsula-negro-18k-b-2.jpg",
+        "fotos/catalogo/peninsula-negro-18k-b-1.jpg",
+        "fotos/catalogo/peninsula-negro-18k-b-2.jpg",
+        "fotos/catalogo/peninsula-negro-18k-b-3.jpg",
+        "fotos/catalogo/peninsula-negro-18k-b-4.jpg",
+        "fotos/catalogo/peninsula-negro-18k-b-5.jpg",
+        "fotos/catalogo/peninsula-negro-18k-b-6.jpg"
+      ],
+      "name": "Peninsula negro 18K",
+      "brand": "X-Pen",
+      "cat": "Bolígrafo",
+      "price": 70,
+      "engr": true,
+      "code": "646BE",
+      "desc": "Bolígrafo X-Pen de cuerpo metálico negro con detalles dorados de 18K, escritura fluida y estuche incluido."
+    },
+    {
+      "id": 149,
+      "stock": "ok",
+      "k": "ball",
+      "photos": [
+        "fotos/catalogo/boligrafo-ejecutivo-blanco-con-negro-1.jpg",
+        "fotos/catalogo/boligrafo-ejecutivo-blanco-con-negro-2.jpg",
+        "fotos/catalogo/boligrafo-ejecutivo-blanco-con-negro-3.jpg"
+      ],
+      "name": "Bolígrafo ejecutivo blanco con negro",
+      "brand": "Ejecutivo",
+      "cat": "Bolígrafo",
+      "price": 30,
+      "engr": true,
+      "code": "JC798",
+      "desc": "Bolígrafo ejecutivo blanco con acabados en negro."
+    },
+    {
+      "id": 150,
+      "stock": "ok",
+      "k": "roller",
+      "photos": [
+        "fotos/catalogo/roller-blanco-con-touch-1.jpg",
+        "fotos/catalogo/roller-blanco-con-touch-2.jpg"
+      ],
+      "name": "Roller blanco con touch",
+      "brand": "Ejecutivo",
+      "cat": "Roller",
+      "price": 30,
+      "engr": true,
+      "code": "JA4078",
+      "desc": "Roller blanco con puntero táctil (touch)."
+    },
+    {
+      "id": 151,
+      "stock": "ok",
+      "k": "ball",
+      "photos": [
+        "fotos/catalogo/boligrafo-ejecutivo-blanco-con-plateado-1.jpg",
+        "fotos/catalogo/boligrafo-ejecutivo-blanco-con-plateado-2.jpg"
+      ],
+      "name": "Bolígrafo ejecutivo blanco con plateado",
+      "brand": "Ejecutivo",
+      "cat": "Bolígrafo",
+      "price": 30,
+      "engr": true,
+      "code": "TTX005",
+      "desc": "Bolígrafo ejecutivo con acabados plateados brillantes."
+    },
+    {
+      "id": 152,
+      "stock": "ok",
+      "k": "ball",
+      "photos": [
+        "fotos/catalogo/boligrafo-cromado-con-negro-1.jpg",
+        "fotos/catalogo/boligrafo-cromado-con-negro-2.jpg",
+        "fotos/catalogo/boligrafo-cromado-con-negro-3.jpg"
+      ],
+      "name": "Bolígrafo cromado con negro",
+      "brand": "Ejecutivo",
+      "cat": "Bolígrafo",
+      "price": null,
+      "engr": true
+    },
+    {
+      "id": 153,
+      "stock": "ok",
+      "k": "ball",
+      "photos": [
+        "fotos/catalogo/boligrafo-cromado-con-perforaciones-1.jpg",
+        "fotos/catalogo/boligrafo-cromado-con-perforaciones-2.jpg"
+      ],
+      "name": "Bolígrafo cromado con perforaciones",
+      "brand": "Ejecutivo",
+      "cat": "Bolígrafo",
+      "price": null,
+      "engr": true
+    },
+    {
+      "id": 154,
+      "stock": "ok",
+      "k": "ball",
+      "photos": [
+        "fotos/catalogo/boligrafo-ejecutivo-de-madera-clara-1.jpg",
+        "fotos/catalogo/boligrafo-ejecutivo-de-madera-clara-2.jpg"
+      ],
+      "name": "Bolígrafo ejecutivo de madera clara",
+      "brand": "Ejecutivo",
+      "cat": "Bolígrafo",
+      "price": 30,
+      "engr": true,
+      "code": "10380064",
+      "desc": "Bolígrafo ejecutivo con cuerpo de madera."
+    },
+    {
+      "id": 155,
+      "stock": "ok",
+      "k": "ball",
+      "photos": [
+        "fotos/catalogo/boligrafo-ejecutivo-amaderado-1.jpg",
+        "fotos/catalogo/boligrafo-ejecutivo-amaderado-2.jpg"
+      ],
+      "name": "Bolígrafo ejecutivo amaderado",
+      "brand": "Ejecutivo",
+      "cat": "Bolígrafo",
+      "price": 30,
+      "engr": true,
+      "code": "JA3721",
+      "desc": "Bolígrafo ejecutivo con cuerpo amaderado elegante."
+    },
+    {
+      "id": 156,
+      "stock": "ok",
+      "k": "ball",
+      "photos": [
+        "fotos/catalogo/boligrafo-dorado-1.jpg",
+        "fotos/catalogo/boligrafo-dorado-2.jpg",
+        "fotos/catalogo/boligrafo-dorado-3.jpg",
+        "fotos/catalogo/boligrafo-dorado-4.jpg",
+        "fotos/catalogo/boligrafo-dorado-5.jpg"
+      ],
+      "name": "Bolígrafo dorado",
+      "brand": "Ejecutivo",
+      "cat": "Bolígrafo",
+      "price": null,
+      "engr": true
+    },
+    {
+      "id": 157,
+      "stock": "ok",
+      "k": "ball",
+      "photos": [
+        "fotos/catalogo/sensa-boligrafo-negro-con-clip-plateado-1.jpg",
+        "fotos/catalogo/sensa-boligrafo-negro-con-clip-plateado-2.jpg"
+      ],
+      "name": "Negro con clip plateado",
+      "brand": "Sensa",
+      "cat": "Bolígrafo",
+      "price": 50,
+      "engr": true,
+      "code": "1037005489",
+      "desc": "Bolígrafo metálico con agarre suave."
+    },
+    {
+      "id": 158,
+      "stock": "ok",
+      "k": "ball",
+      "photos": [
+        "fotos/catalogo/boligrafo-ejecutivo-negro-brillante-1.jpg",
+        "fotos/catalogo/boligrafo-ejecutivo-negro-brillante-2.jpg",
+        "fotos/catalogo/boligrafo-ejecutivo-negro-brillante-3.jpg",
+        "fotos/catalogo/boligrafo-ejecutivo-negro-brillante-4.jpg",
+        "fotos/catalogo/boligrafo-ejecutivo-negro-brillante-5.jpg",
+        "fotos/catalogo/boligrafo-ejecutivo-negro-brillante-b-1.jpg"
+      ],
+      "name": "Bolígrafo ejecutivo negro brillante",
+      "brand": "Ejecutivo",
+      "cat": "Bolígrafo",
+      "price": 30,
+      "engr": true,
+      "code": "JA4080",
+      "desc": "Bolígrafo ejecutivo metálico con acabado negro brillante."
+    },
+    {
+      "id": 159,
+      "stock": "ok",
+      "k": "ball",
+      "photos": [
+        "fotos/catalogo/boligrafo-libelle-of-new-york-gris-carbono-1.jpg",
+        "fotos/catalogo/boligrafo-libelle-of-new-york-gris-carbono-2.jpg",
+        "fotos/catalogo/boligrafo-libelle-of-new-york-gris-carbono-3.jpg"
+      ],
+      "name": "Bolígrafo Libelle of New York gris carbono",
+      "brand": "Ejecutivo",
+      "cat": "Bolígrafo",
+      "price": 70,
+      "engr": true,
+      "code": "10370101"
+    },
+    {
+      "id": 160,
+      "stock": "ok",
+      "k": "ball",
+      "photos": [
+        "fotos/catalogo/sensa-boligrafo-negro-mate-1.jpg"
+      ],
+      "name": "Negro mate",
+      "brand": "Sensa",
+      "cat": "Bolígrafo",
+      "price": 50,
+      "engr": true,
+      "code": "103700549",
+      "desc": "Bolígrafo metálico con agarre suave."
+    },
+    {
+      "id": 161,
+      "stock": "ok",
+      "k": "ball",
+      "photos": [
+        "fotos/catalogo/boligrafo-plateado-con-agarre-texturizado-1.jpg",
+        "fotos/catalogo/boligrafo-plateado-con-agarre-texturizado-2.jpg"
+      ],
+      "name": "Bolígrafo plateado con agarre texturizado",
+      "brand": "Ejecutivo",
+      "cat": "Bolígrafo",
+      "price": null,
+      "engr": true
+    },
+    {
+      "id": 162,
+      "stock": "ok",
+      "k": "ball",
+      "photos": [
+        "fotos/catalogo/boligrafo-plateado-con-negro-mate-1.jpg"
+      ],
+      "name": "Bolígrafo plateado con negro mate",
+      "brand": "Ejecutivo",
+      "cat": "Bolígrafo",
+      "price": null,
+      "engr": true
+    },
+    {
+      "id": 163,
+      "stock": "ok",
+      "k": "ball",
+      "photos": [
+        "fotos/catalogo/boligrafo-plateado-delgado-1.jpg",
+        "fotos/catalogo/boligrafo-plateado-delgado-2.jpg"
+      ],
+      "name": "Bolígrafo plateado delgado",
+      "brand": "Ejecutivo",
+      "cat": "Bolígrafo",
+      "price": null,
+      "engr": true
+    },
+    {
+      "id": 164,
+      "stock": "ok",
+      "k": "ball",
+      "photos": [
+        "fotos/catalogo/boligrafo-rojo-con-clip-decorativo-1.jpg"
+      ],
+      "name": "Bolígrafo rojo con clip decorativo",
+      "brand": "Ejecutivo",
+      "cat": "Bolígrafo",
+      "price": null,
+      "engr": true
+    },
+    {
+      "id": 165,
+      "stock": "ok",
+      "k": "ball",
+      "photos": [
+        "fotos/catalogo/boligrafo-rojo-jaspeado-con-plateado-1.jpg",
+        "fotos/catalogo/boligrafo-rojo-jaspeado-con-plateado-2.jpg",
+        "fotos/catalogo/boligrafo-rojo-jaspeado-con-plateado-3.jpg"
+      ],
+      "name": "Bolígrafo rojo jaspeado con plateado",
+      "brand": "Ejecutivo",
+      "cat": "Bolígrafo",
+      "price": 60,
+      "engr": true,
+      "code": "10065475"
+    },
+    {
+      "id": 166,
+      "stock": "ok",
+      "k": "ball",
+      "photos": [
+        "fotos/catalogo/sensa-boligrafo-verde-1.jpg",
+        "fotos/catalogo/sensa-boligrafo-verde-2.jpg"
+      ],
+      "name": "Verde",
+      "brand": "Sensa",
+      "cat": "Bolígrafo",
+      "price": 50,
+      "engr": true,
+      "code": "103700549",
+      "desc": "Bolígrafo metálico con agarre suave."
+    },
+    {
+      "id": 167,
+      "stock": "ok",
+      "k": "ball",
+      "photos": [
+        "fotos/catalogo/boligrafo-metalico-verde-con-estuche-1.jpg",
+        "fotos/catalogo/boligrafo-metalico-verde-con-estuche-2.jpg"
+      ],
+      "name": "Bolígrafo metálico verde con estuche",
+      "brand": "Ejecutivo",
+      "cat": "Bolígrafo",
+      "price": 20,
+      "engr": true,
+      "code": "JA3882",
+      "desc": "Bolígrafo metálico con estuche de cuerina."
+    },
+    {
+      "id": 168,
+      "stock": "ok",
+      "k": "ball",
+      "photos": [
+        "fotos/catalogo/boligrafo-ejecutivo-negro-mate-1.jpg",
+        "fotos/catalogo/boligrafo-ejecutivo-negro-mate-2.jpg",
+        "fotos/catalogo/boligrafo-ejecutivo-negro-mate-3.jpg",
+        "fotos/catalogo/boligrafo-ejecutivo-negro-mate-4.jpg",
+        "fotos/catalogo/boligrafo-ejecutivo-negro-mate-5.jpg",
+        "fotos/catalogo/boligrafo-ejecutivo-negro-mate-6.jpg"
+      ],
+      "name": "Bolígrafo ejecutivo negro mate",
+      "brand": "Ejecutivo",
+      "cat": "Bolígrafo",
+      "price": 25,
+      "engr": true,
+      "code": "1899",
+      "desc": "Bolígrafo ejecutivo negro mate."
     }
   ]
 }
