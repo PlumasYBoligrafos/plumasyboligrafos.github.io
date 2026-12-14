@@ -708,6 +708,7 @@ function details(p){
   if(p.cat==="Repuesto")d.push(["Compatible",p.fit||"Consultar"]);
   if(p.brand!=="Escritorio"&&p.brand!=="Ejecutivo")d.push(["Marca",p.brand]);
   if(p.code)d.push(["Código",p.code]);
+  if(p.colors&&p.colors.length)d.push(["Colores disponibles",p.colors.join(", ")]);
   if(p.engr)d.push(["Grabado","Láser o pantógrafo, de cortesía"]);
   if(p.cat==="Escritorio")d.push(["Grabado","Algunos artículos se pueden grabar. Consulte con un asesor"]);
   else d.push(["Presentación",p.cat==="Repuesto"?"Empaque original":"Estuche original de la marca"]);

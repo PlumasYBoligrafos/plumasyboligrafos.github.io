@@ -22,7 +22,8 @@
       "c": "#9aa0a8",
       "t": "#e4e6ea",
       "k": "ball",
-      "engr": true
+      "engr": true,
+      "visible": false
     },
     {
       "id": 3,
@@ -210,7 +211,8 @@
         "fotos/catalogo/montblanc-meisterstuck-pluma-fuente-2.jpg",
         "fotos/catalogo/montblanc-meisterstuck-pluma-fuente-3.jpg"
       ],
-      "desc": "La pluma fuente más emblemática de Montblanc: resina negra preciosa, anillos dorados y plumín de oro. Un clásico para firmar y para regalar."
+      "desc": "La pluma fuente más emblemática de Montblanc: resina negra preciosa, anillos dorados y plumín de oro. Un clásico para firmar y para regalar.",
+      "visible": false
     },
     {
       "id": 52,
@@ -228,7 +230,8 @@
         "fotos/catalogo/montblanc-meisterstuck-roller-2.jpg",
         "fotos/catalogo/montblanc-meisterstuck-roller-3.jpg"
       ],
-      "desc": "Roller Meisterstück en resina negra con detalles dorados. La escritura fluida del roller con el diseño clásico de Montblanc."
+      "desc": "Roller Meisterstück en resina negra con detalles dorados. La escritura fluida del roller con el diseño clásico de Montblanc.",
+      "visible": false
     },
     {
       "id": 53,
@@ -566,7 +569,7 @@
       "brand": "Escritorio",
       "name": "Set de tarjetero, llavero y bolígrafo",
       "cat": "Escritorio",
-      "price": null,
+      "price": 50,
       "stock": "ok",
       "k": "statue",
       "photos": [
@@ -772,7 +775,7 @@
       "cat": "Escritorio",
       "price": 20,
       "code": "JA4201",
-      "desc": "Dúo Ejecutivo de Escritorio: Combina practicidad y distinción. Libreta negra de alta resistencia con portada en relieve acompañada de un bolígrafo metálico de escritura fluida. Una opción impecable para ejecutivos, clientes especiales o graduaciones."
+      "desc": "Dúo Ejecutivo de Escritorio: Combina practicidad y distinción. Libreta verde de alta resistencia con portada en relieve acompañada de un bolígrafo metálico de escritura fluida. Una opción impecable para ejecutivos, clientes especiales o graduaciones."
     },
     {
       "id": 101,
@@ -936,7 +939,7 @@
         "fotos/catalogo/dama-de-la-justicia-temis-dorada-6.jpg",
         "fotos/catalogo/dama-de-la-justicia-temis-dorada-7.jpg"
       ],
-      "name": "Dama de la justicia \"Temis\" dorada",
+      "name": "Dama de la justicia Themis dorada",
       "brand": "Escritorio",
       "cat": "Escritorio",
       "price": null,
@@ -951,7 +954,7 @@
         "fotos/catalogo/dama-de-la-justicia-temis-plateada-2.jpg",
         "fotos/catalogo/dama-de-la-justicia-temis-plateada-3.jpg"
       ],
-      "name": "Dama de la justicia \"Temis\" plateada",
+      "name": "Dama de la justicia Themis plateada",
       "brand": "Escritorio",
       "cat": "Escritorio",
       "price": null
@@ -1149,7 +1152,7 @@
         "fotos/catalogo/organizador-de-viaje-de-cuero-2.jpg",
         "fotos/catalogo/organizador-de-viaje-de-cuero-3.jpg"
       ],
-      "name": "Organizador de viaje de cuero",
+      "name": "Organizador de viaje",
       "brand": "Escritorio",
       "cat": "Escritorio",
       "price": null,
@@ -1228,11 +1231,11 @@
         "fotos/catalogo/caminera-de-cuero-negro-3.jpg",
         "fotos/catalogo/caminera-de-cuero-negro-4.jpg"
       ],
-      "name": "Caminera de cuero negro",
+      "name": "Caminera de cuerina",
       "brand": "Escritorio",
       "cat": "Escritorio",
       "price": null,
-      "desc": "Petaca / Licorera Portátil en Acabado Negro con Tapa Metálica: Accesorio compacto de diseño clásico en color negro con tapa superior metálica. Excelente opción para uso personal, viajes, reuniones, regalos o exhibición."
+      "desc": "Caminera / Licorera Portátil de Cuerina Negra con Tapa Metálica: Accesorio compacto de diseño clásico en color negro con tapa superior metálica. Excelente opción para uso personal, viajes, reuniones, regalos o exhibición."
     },
     {
       "id": 129,
@@ -1278,7 +1281,10 @@
         "fotos/catalogo/reloj-de-arena-con-base-metalica-15-min-3.jpg",
         "fotos/catalogo/reloj-de-arena-con-base-metalica-15-min-4.jpg",
         "fotos/catalogo/reloj-de-arena-con-base-metalica-15-min-5.jpg",
-        "fotos/catalogo/reloj-de-arena-con-base-metalica-15-min-6.jpg"
+        "fotos/catalogo/reloj-de-arena-con-base-metalica-15-min-6.jpg",
+        "fotos/catalogo/set-de-3-relojes-de-arena-5-15-y-30-min-1.jpg",
+        "fotos/catalogo/set-de-3-relojes-de-arena-5-15-y-30-min-2.jpg",
+        "fotos/catalogo/set-de-3-relojes-de-arena-5-15-y-30-min-3.jpg"
       ],
       "name": "Reloj de arena con base metálica (15 min)",
       "brand": "Escritorio",
@@ -1309,7 +1315,7 @@
       "photos": [
         "fotos/catalogo/reloj-de-cristal-tipo-trofeo-1.jpg"
       ],
-      "name": "Reloj de cristal tipo trofeo",
+      "name": "Reloj de cristal estilo trofeo",
       "brand": "Escritorio",
       "cat": "Escritorio",
       "price": null,
@@ -1324,11 +1330,11 @@
         "fotos/catalogo/set-de-3-relojes-de-arena-5-15-y-30-min-2.jpg",
         "fotos/catalogo/set-de-3-relojes-de-arena-5-15-y-30-min-3.jpg"
       ],
-      "name": "Set de 3 relojes de arena (5, 15 y 30 min)",
+      "name": "Reloj de arena con base metálica (5 min)",
       "brand": "Escritorio",
       "cat": "Escritorio",
-      "price": null,
-      "desc": "Set decorativo de 3 relojes de arena en tamaños escalonados: pequeño (5 min), mediano (15 min) y grande (30 min), con estructura metálica en tono bronce/latón envejecido y arena blanca. Ideales para escritorios, oficinas, bibliotecas o como regalo distinguido."
+      "price": 25,
+      "desc": "Reloj de arena de 5 minutos con estructura metálica en tono bronce/latón envejecido y arena blanca. Ideal para escritorios, oficinas, bibliotecas o como regalo distinguido. También disponible en otros tamaños."
     },
     {
       "id": 135,
@@ -1423,7 +1429,8 @@
       "brand": "Montblanc",
       "cat": "Pluma fuente",
       "price": null,
-      "engr": true
+      "engr": true,
+      "visible": false
     },
     {
       "id": 141,
@@ -1436,8 +1443,9 @@
       "name": "Pluma fuente roja con negro",
       "brand": "Ejecutivo",
       "cat": "Pluma fuente",
-      "price": null,
-      "engr": true
+      "price": 20,
+      "engr": true,
+      "code": "10146940"
     },
     {
       "id": 142,
@@ -1491,34 +1499,27 @@
       "stock": "ok",
       "k": "ball",
       "photos": [
-        "fotos/catalogo/parker-jotter-classic-azul-1.jpg",
-        "fotos/catalogo/parker-jotter-classic-azul-2.jpg"
-      ],
-      "name": "Jotter Classic azul",
-      "brand": "Parker",
-      "cat": "Bolígrafo",
-      "price": 55,
-      "engr": true,
-      "code": "1074",
-      "desc": "Bolígrafo Parker Jotter de acero, un clásico confiable para el uso diario."
-    },
-    {
-      "id": 146,
-      "stock": "ok",
-      "k": "ball",
-      "photos": [
+        "fotos/catalogo/parker-jotter-acero-1.jpg",
+        "fotos/catalogo/parker-jotter-acero-2.jpg",
+        "fotos/catalogo/parker-jotter-acero-3.jpg",
+        "fotos/catalogo/parker-jotter-acero-4.jpg",
         "fotos/catalogo/parker-jotter-classic-dorado-1.jpg",
         "fotos/catalogo/parker-jotter-classic-dorado-2.jpg",
         "fotos/catalogo/parker-jotter-classic-dorado-3.jpg",
-        "fotos/catalogo/parker-jotter-classic-dorado-4.jpg"
+        "fotos/catalogo/parker-jotter-classic-dorado-4.jpg",
+        "fotos/catalogo/parker-jotter-classic-azul-1.jpg",
+        "fotos/catalogo/parker-jotter-classic-azul-2.jpg"
       ],
-      "name": "Jotter Classic dorado",
+      "name": "Jotter Classic",
       "brand": "Parker",
       "cat": "Bolígrafo",
       "price": 55,
       "engr": true,
       "code": "1074",
-      "desc": "Bolígrafo Parker Jotter de acero con acabado dorado."
+      "desc": "Bolígrafo Parker Jotter de acero, un clásico confiable para el uso diario. Color disponible por ahora: plateado de acero. Pregunte por otros colores.",
+      "colors": [
+        "Plateado de acero"
+      ]
     },
     {
       "id": 147,
@@ -1530,18 +1531,18 @@
         "fotos/catalogo/x-pen-peninsula-gold-18k-3.jpg",
         "fotos/catalogo/x-pen-peninsula-gold-18k-4.jpg",
         "fotos/catalogo/x-pen-peninsula-gold-18k-5.jpg",
-        "fotos/catalogo/peninsula-gold-18k-b-1.jpg",
-        "fotos/catalogo/peninsula-gold-18k-b-2.jpg",
-        "fotos/catalogo/peninsula-gold-18k-b-3.jpg",
-        "fotos/catalogo/peninsula-gold-18k-b-4.jpg",
-        "fotos/catalogo/peninsula-gold-18k-b-5.jpg",
-        "fotos/catalogo/peninsula-gold-18k-b-6.jpg",
-        "fotos/catalogo/peninsula-gold-18k-b-7.jpg",
-        "fotos/catalogo/peninsula-gold-18k-b-8.jpg",
-        "fotos/catalogo/peninsula-gold-18k-b-1.jpg",
-        "fotos/catalogo/peninsula-gold-18k-b-2.jpg",
-        "fotos/catalogo/peninsula-gold-18k-b-3.jpg",
-        "fotos/catalogo/peninsula-gold-18k-b-4.jpg"
+        "fotos/catalogo/x-pen-peninsula-gold-b-1.jpg",
+        "fotos/catalogo/x-pen-peninsula-gold-b-2.jpg",
+        "fotos/catalogo/x-pen-peninsula-gold-b-3.jpg",
+        "fotos/catalogo/x-pen-peninsula-gold-b-4.jpg",
+        "fotos/catalogo/x-pen-peninsula-gold-b-5.jpg",
+        "fotos/catalogo/x-pen-peninsula-gold-b-6.jpg",
+        "fotos/catalogo/x-pen-peninsula-gold-b-7.jpg",
+        "fotos/catalogo/x-pen-peninsula-gold-b-8.jpg",
+        "fotos/catalogo/x-pen-peninsula-gold-c-1.jpg",
+        "fotos/catalogo/x-pen-peninsula-gold-c-2.jpg",
+        "fotos/catalogo/x-pen-peninsula-gold-c-3.jpg",
+        "fotos/catalogo/x-pen-peninsula-gold-c-4.jpg"
       ],
       "name": "Peninsula Gold 18K",
       "brand": "X-Pen",
@@ -1560,25 +1561,15 @@
         "fotos/catalogo/x-pen-peninsula-negro-18k-2.jpg",
         "fotos/catalogo/x-pen-peninsula-negro-18k-3.jpg",
         "fotos/catalogo/x-pen-peninsula-negro-18k-4.jpg",
-        "fotos/catalogo/x-pen-peninsula-negro-18k-5.jpg",
-        "fotos/catalogo/peninsula-negro-18k-b-1.jpg",
-        "fotos/catalogo/peninsula-negro-18k-b-2.jpg",
-        "fotos/catalogo/peninsula-negro-18k-b-1.jpg",
-        "fotos/catalogo/peninsula-negro-18k-b-2.jpg",
-        "fotos/catalogo/peninsula-negro-18k-b-1.jpg",
-        "fotos/catalogo/peninsula-negro-18k-b-2.jpg",
-        "fotos/catalogo/peninsula-negro-18k-b-3.jpg",
-        "fotos/catalogo/peninsula-negro-18k-b-4.jpg",
-        "fotos/catalogo/peninsula-negro-18k-b-5.jpg",
-        "fotos/catalogo/peninsula-negro-18k-b-6.jpg"
+        "fotos/catalogo/x-pen-peninsula-negro-18k-5.jpg"
       ],
-      "name": "Peninsula negro 18K",
+      "name": "Peninsula negro",
       "brand": "X-Pen",
       "cat": "Bolígrafo",
-      "price": 70,
+      "price": 60,
       "engr": true,
       "code": "646BE",
-      "desc": "Bolígrafo X-Pen de cuerpo metálico negro con detalles dorados de 18K, escritura fluida y estuche incluido."
+      "desc": "Bolígrafo X-Pen Peninsula de cuerpo metálico negro con detalles dorados, el modelo más delgado. Escritura fluida y estuche incluido."
     },
     {
       "id": 149,
@@ -1895,6 +1886,59 @@
       "engr": true,
       "code": "1899",
       "desc": "Bolígrafo ejecutivo negro mate."
+    },
+    {
+      "id": 169,
+      "stock": "ok",
+      "k": "statue",
+      "brand": "Escritorio",
+      "cat": "Escritorio",
+      "name": "Reloj de arena con base metálica (30 min)",
+      "price": 60,
+      "photos": [
+        "fotos/catalogo/set-de-3-relojes-de-arena-5-15-y-30-min-1.jpg",
+        "fotos/catalogo/set-de-3-relojes-de-arena-5-15-y-30-min-2.jpg",
+        "fotos/catalogo/set-de-3-relojes-de-arena-5-15-y-30-min-3.jpg"
+      ],
+      "desc": "Reloj de arena de 30 minutos con estructura metálica en tono bronce/latón envejecido y arena blanca. Ideal para escritorios, oficinas, bibliotecas o como regalo distinguido. También disponible en otros tamaños."
+    },
+    {
+      "id": 170,
+      "stock": "ok",
+      "k": "statue",
+      "brand": "Escritorio",
+      "cat": "Escritorio",
+      "name": "Reloj de arena con base metálica (1 hora)",
+      "price": 90,
+      "photos": [
+        "fotos/catalogo/set-de-3-relojes-de-arena-5-15-y-30-min-1.jpg",
+        "fotos/catalogo/set-de-3-relojes-de-arena-5-15-y-30-min-2.jpg",
+        "fotos/catalogo/set-de-3-relojes-de-arena-5-15-y-30-min-3.jpg"
+      ],
+      "desc": "Reloj de arena de 1 hora con estructura metálica en tono bronce/latón envejecido y arena blanca. Ideal para escritorios, oficinas, bibliotecas o como regalo distinguido. También disponible en otros tamaños."
+    },
+    {
+      "id": 171,
+      "stock": "ok",
+      "k": "ball",
+      "brand": "X-Pen",
+      "cat": "Bolígrafo",
+      "name": "Regatta negro",
+      "price": 60,
+      "engr": true,
+      "photos": [
+        "fotos/catalogo/x-pen-regatta-negro-1.jpg",
+        "fotos/catalogo/x-pen-regatta-negro-2.jpg",
+        "fotos/catalogo/x-pen-regatta-negro-b-1.jpg",
+        "fotos/catalogo/x-pen-regatta-negro-b-2.jpg",
+        "fotos/catalogo/x-pen-regatta-negro-c-1.jpg",
+        "fotos/catalogo/x-pen-regatta-negro-c-2.jpg",
+        "fotos/catalogo/x-pen-regatta-negro-c-3.jpg",
+        "fotos/catalogo/x-pen-regatta-negro-c-4.jpg",
+        "fotos/catalogo/x-pen-regatta-negro-c-5.jpg",
+        "fotos/catalogo/x-pen-regatta-negro-c-6.jpg"
+      ],
+      "desc": "Bolígrafo X-Pen Regatta: cuerpo metálico negro con detalles dorados, escritura fluida y estuche incluido."
     }
   ]
 }
