@@ -10,7 +10,7 @@ out = os.path.join(R, 'p'); os.makedirs(out, exist_ok=True)
 keep = set()
 for p in P:
     pid = p['id']; keep.add(f'{pid}.html')
-    name = p['name'] if p.get('brand') in (None, '', 'Escritorio') else f"{p['brand']} {p['name']}"
+    name = p['name'] if p.get('brand') in (None, '', 'Escritorio', 'Ejecutivo') else f"{p['brand']} {p['name']}"
     price = 'Precio a consultar' if p.get('price') is None else f"${p['price']:,.2f}"
     img = (p.get('photos') or ['logo.png'])[0].lstrip('/')
     e = lambda s: html.escape(str(s), quote=True)

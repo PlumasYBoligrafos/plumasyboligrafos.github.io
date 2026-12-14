@@ -577,7 +577,7 @@ function save(){try{localStorage.setItem("pyb-cart",JSON.stringify({cart,order})
 const $=s=>document.querySelector(s);
 const money=n=>"$"+n.toFixed(2);
 const plink=p=>new URL(`p/${p.id}.html`,location.href.split('#')[0]).href;
-const pname=p=>p.brand==="Escritorio"?p.name:`${p.brand} ${p.name}`;
+const pname=p=>p.brand==="Escritorio"||p.brand==="Ejecutivo"?p.name:`${p.brand} ${p.name}`;
 const wa=t=>`https://wa.me/${WHATSAPP}?text=${encodeURIComponent(t)}`;
 
 // enlaces generales
@@ -602,9 +602,9 @@ function renderGrid(){
   const list=P.filter(p=>(cat==="Todos"||p.cat===cat)&&(brand==="Todas"||p.brand===brand));
   $("#grid").innerHTML=list.length?list.map(p=>`
    <article class="card">
-     <a class="img card-link" href="#producto-${p.id}" aria-label="Ver detalles de ${p.brand} ${p.name}">${p.photos&&p.photos.length?`<img src="${thumb(p.photos[0])}" data-full="${p.photos[0]}" onload="this.classList.add('ok')" onerror="this.onerror=null;this.src=this.dataset.full" loading="lazy" decoding="async" width="600" height="600" alt="">`:art(p)}<span class="stock ${p.stock}">${stockLabel[p.stock]}</span><span class="peek">Ver detalles</span></a>
+     <a class="img card-link" href="#producto-${p.id}" aria-label="Ver detalles de ${pname(p)}">${p.photos&&p.photos.length?`<img src="${thumb(p.photos[0])}" data-full="${p.photos[0]}" onload="this.classList.add('ok')" onerror="this.onerror=null;this.src=this.dataset.full" loading="lazy" decoding="async" width="600" height="600" alt="">`:art(p)}<span class="stock ${p.stock}">${stockLabel[p.stock]}</span><span class="peek">Ver detalles</span></a>
      <div class="body">
-       <div class="brand">${p.brand==="Escritorio"?"Artículo de escritorio":p.brand}</div><h3><a class="card-link" href="#producto-${p.id}">${p.name}</a></h3>
+       <div class="brand">${p.brand==="Escritorio"?"Artículo de escritorio":p.brand==="Ejecutivo"?"Línea ejecutiva":p.brand}</div><h3><a class="card-link" href="#producto-${p.id}">${p.name}</a></h3>
        <div class="meta">${p.cat==="Escritorio"?"":p.cat==="Repuesto"?(p.fit||"Repuesto de tinta"):p.cat}</div>
        ${p.engr?`<div class="engr">✎ Grabado de cortesía</div>`:""}
        <div class="row"><span class="price${p.price==null?" ask-price":""}">${p.price==null?"Precio a consultar":money(p.price)}</span>
@@ -648,7 +648,7 @@ function renderCart(){
   body.innerHTML=cart.map(i=>{const p=P.find(x=>x.id===i.id);return `
    <div class="line" data-id="${i.id}">
      <div class="thumb">${art(p)}</div>
-     <div><div class="nm">${p.brand} ${p.name}</div><div class="sub">${money(p.price)} c/u</div>
+     <div><div class="nm">${pname(p)}</div><div class="sub">${money(p.price)} c/u</div>
        <div class="qty"><button data-a="-" aria-label="Quitar uno">−</button><span>${i.qty}</span><button data-a="+" aria-label="Agregar uno">+</button></div>
        ${p.engr?`<label class="sub" style="display:flex;gap:6px;align-items:center;margin-top:8px"><input type="checkbox" id="eg-${i.id}" data-a="eg" ${i.wantEngrave?"checked":""} style="width:auto;margin:0"> Agregar grabado de cortesía</label>
        ${i.wantEngrave?`<input id="et-${i.id}" data-a="et" maxlength="25" placeholder="Texto a grabar, ej. Nombre Apellido" value="${(i.engrave||"").replace(/"/g,"&quot;")}">`:""}`:""}
@@ -706,7 +706,9 @@ function details(p){
   if(p.cat==="Roller")d.push(["Escritura","Tinta líquida, trazo medio (M)"],["Carga","Repuesto de roller"]);
   if(p.cat==="Bolígrafo")d.push(["Escritura","Tinta de bolígrafo, trazo medio (M)"],["Carga","Repuesto de bolígrafo"]);
   if(p.cat==="Repuesto")d.push(["Compatible",p.fit||"Consultar"]);
-  if(p.brand!=="Escritorio")d.push(["Marca",p.brand]);
+  if(p.brand!=="Escritorio"&&p.brand!=="Ejecutivo")d.push(["Marca",p.brand]);
+  if(p.code)d.push(["Código",p.code]);
+  if(p.colors&&p.colors.length)d.push(["Colores disponibles",p.colors.join(", ")]);
   if(p.engr)d.push(["Grabado","Láser o pantógrafo, de cortesía"]);
   if(p.cat==="Escritorio")d.push(["Grabado","Algunos artículos se pueden grabar. Consulte con un asesor"]);
   else d.push(["Presentación",p.cat==="Repuesto"?"Empaque original":"Estuche original de la marca"]);
@@ -714,16 +716,16 @@ function details(p){
 }
 function describe(p){
   if(p.desc)return p.desc;
-  if(p.cat==="Pluma fuente")return `La ${p.brand} ${p.name} es una pluma fuente para escribir a diario con un trazo suave y elegante. Un regalo clásico que se vuelve más especial con un grabado.`;
-  if(p.cat==="Roller")return `El ${p.brand} ${p.name} combina la fluidez de la tinta líquida con la comodidad de un bolígrafo. Ideal para firmar y para el trabajo diario.`;
-  if(p.cat==="Bolígrafo")return `El ${p.brand} ${p.name} es un bolígrafo confiable y de líneas limpias, pensado para durar. Perfecto para uso diario o como regalo corporativo.`;
+  if(p.cat==="Pluma fuente")return `La ${pname(p)} es una pluma fuente para escribir a diario con un trazo suave y elegante. Un regalo clásico que se vuelve más especial con un grabado.`;
+  if(p.cat==="Roller")return `El ${pname(p)} combina la fluidez de la tinta líquida con la comodidad de un bolígrafo. Ideal para firmar y para el trabajo diario.`;
+  if(p.cat==="Bolígrafo")return `El ${pname(p)} es un bolígrafo confiable y de líneas limpias, pensado para durar. Perfecto para uso diario o como regalo corporativo.`;
   if(p.cat==="Repuesto")return `Repuesto original ${p.brand}. ${p.fit||""}. Si no está seguro de cuál necesita, tráiganos su pluma o envíenos una foto por WhatsApp.`;
   return `${p.name}. Un detalle para el escritorio de la casa o la oficina, y un buen regalo.`;
 }
 let pdPhoto=0;
 function renderPD(p){
   const photos=p.photos&&p.photos.length?p.photos:null;
-  const main=photos?`<img src="${photos[pdPhoto]}" alt="${p.brand} ${p.name}, foto ${pdPhoto+1}">`:art(p);
+  const main=photos?`<img src="${photos[pdPhoto]}" alt="${pname(p)}, foto ${pdPhoto+1}">`:art(p);
   const out=p.stock==="out";
   const ask=wa(`Hola, me interesa ${p.brand==="Escritorio"?"":p.brand+" "}${p.name}${p.price==null?"":" ("+money(p.price)+")"}. ${out?"¿Pueden verificar su disponibilidad?":"¿Me pueden dar más información?"}\n${plink(p)}`);
   $("#pd").innerHTML=`
@@ -733,7 +735,7 @@ function renderPD(p){
    <div class="pd-info">
      <button class="x" id="pdClose" aria-label="Cerrar">✕</button>
      <span class="stock ${p.stock}">${stockLabel[p.stock]}</span>
-     <div><div class="brand eyebrow">${p.brand==="Escritorio"?"Artículo de escritorio":p.brand}</div><h2 id="pdTitle" style="margin-top:6px">${p.name}</h2></div>
+     <div><div class="brand eyebrow">${p.brand==="Escritorio"?"Artículo de escritorio":p.brand==="Ejecutivo"?"Línea ejecutiva":p.brand}</div><h2 id="pdTitle" style="margin-top:6px">${p.name}</h2></div>
      <div class="pd-price">${p.price==null?"Precio a consultar":money(p.price)}</div>
      <p class="pd-desc">${describe(p)}</p>
      <dl class="pd-specs">${details(p).map(([k,v])=>`<dt>${k}</dt><dd>${v}</dd>`).join("")}</dl>

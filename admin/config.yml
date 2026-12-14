@@ -28,7 +28,9 @@ collections:
             fields:
               - {name: id, label: "Número interno (no repetir)", widget: number, value_type: int}
               - {name: name, label: "Nombre", widget: string}
-              - {name: brand, label: "Marca (escriba Escritorio para artículos de escritorio)", widget: string}
+              - {name: brand, label: "Marca (Escritorio = artículos de escritorio; Ejecutivo = bolígrafos sin marca)", widget: string}
+              - {name: code, label: "Código (sistema de facturación)", widget: string, required: false}
+              - {name: colors, label: "Colores disponibles (opcional)", widget: list, required: false}
               - name: cat
                 label: Categoría
                 widget: select
