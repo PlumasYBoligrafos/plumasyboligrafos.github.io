@@ -589,7 +589,7 @@ document.querySelectorAll("[data-wa]").forEach(a=>a.href=wa(a.dataset.wa));
 
 // ===== Filtros =====
 function renderFilters(){
-  const cats=["Todos","Pluma fuente","Roller","Bolígrafo","Repuesto","Escritorio"];
+  const cats=["Todos","Pluma fuente","Roller","Bolígrafo","Portaminas","Repuesto","Escritorio"];
   const brands=["Todas",...new Set(P.filter(p=>p.cat!=="Escritorio"&&p.cat!=="Repuesto").map(p=>p.brand))];
   $("#filters").innerHTML=cats.map(c=>`<button class="chip" aria-pressed="${c===cat}" data-c="${c}">${c==="Escritorio"?"Artículos de escritorio":c==="Repuesto"?"Repuestos de tinta":c}</button>`).join("")+
    `<select id="brandSel" aria-label="Marca">${brands.map(b=>`<option ${b===brand?"selected":""}>${b}</option>`).join("")}</select>`;
@@ -700,7 +700,7 @@ document.getElementById("quoteForm").addEventListener("input",qUpd);document.get
 // ===== Ficha de producto (se abre con #producto-ID; el enlace se puede compartir) =====
 const kindLabel={fountain:"Pluma fuente",roller:"Roller",ball:"Bolígrafo"};
 function details(p){
-  if(p.specs)return p.specs;
+  if(p.specs&&p.specs.length)return p.specs.map(x=>Array.isArray(x)?x:[x.k,x.v]);
   const d=[];
   if(p.cat==="Pluma fuente")d.push(["Escritura","Plumín de acero, trazo medio (M)"],["Carga","Cartucho o convertidor"]);
   if(p.cat==="Roller")d.push(["Escritura","Tinta líquida, trazo medio (M)"],["Carga","Repuesto de roller"]);
