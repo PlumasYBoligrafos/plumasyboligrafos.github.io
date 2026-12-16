@@ -1455,13 +1455,55 @@
         "fotos/catalogo/sheaffer-roller-blanco-1.jpg",
         "fotos/catalogo/sheaffer-roller-blanco-2.jpg"
       ],
-      "name": "Roller blanco",
+      "name": "No Nonsense Blanco",
       "brand": "Sheaffer",
       "cat": "Roller",
       "price": 20,
       "engr": true,
       "code": "10146940",
-      "desc": "Roller Sheaffer de tinta líquida, trazo suave y fluido."
+      "desc": "Roller Sheaffer de tinta líquida, trazo suave y fluido.",
+      "specs": [
+        {
+          "k": "Tipo",
+          "v": "Roller"
+        },
+        {
+          "k": "Material",
+          "v": "Plástico"
+        },
+        {
+          "k": "Acabado",
+          "v": "Blanco con adornos cromados"
+        },
+        {
+          "k": "Mecanismo",
+          "v": "Tapa a presión"
+        },
+        {
+          "k": "Repuesto",
+          "v": "Repuesto Sheaffer de roller/bolígrafo según versión"
+        },
+        {
+          "k": "Largo",
+          "v": "130 mm aprox. cerrado"
+        },
+        {
+          "k": "Peso",
+          "v": "Muy ligero"
+        },
+        {
+          "k": "Marca",
+          "v": "Sheaffer"
+        },
+        {
+          "k": "Grabado",
+          "v": "Láser o pantógrafo, de cortesía"
+        },
+        {
+          "k": "Presentación",
+          "v": "Estuche original de la marca"
+        }
+      ]
     },
     {
       "id": 143,
@@ -1513,12 +1555,62 @@
       "name": "Jotter Classic",
       "brand": "Parker",
       "cat": "Bolígrafo",
-      "price": 55,
+      "price": 60,
       "engr": true,
       "code": "1074",
       "desc": "Bolígrafo Parker Jotter de acero, un clásico confiable para el uso diario. Color disponible por ahora: plateado de acero. Pregunte por otros colores.",
       "colors": [
         "Plateado de acero"
+      ],
+      "specs": [
+        {
+          "k": "Tipo",
+          "v": "Bolígrafo"
+        },
+        {
+          "k": "Material",
+          "v": "Acero inoxidable (cuerpo y tapa)"
+        },
+        {
+          "k": "Acabado",
+          "v": "Acero cepillado, clip y adornos chapados en oro (GT)"
+        },
+        {
+          "k": "Mecanismo",
+          "v": "Click (retráctil)"
+        },
+        {
+          "k": "Punta",
+          "v": "Mediana (M)"
+        },
+        {
+          "k": "Tinta",
+          "v": "Negra"
+        },
+        {
+          "k": "Repuesto",
+          "v": "Parker QUINKflow (tamaño estándar Parker / ISO G2)"
+        },
+        {
+          "k": "Largo",
+          "v": "129 mm aprox."
+        },
+        {
+          "k": "Peso",
+          "v": "15 g aprox."
+        },
+        {
+          "k": "Marca",
+          "v": "Parker"
+        },
+        {
+          "k": "Grabado",
+          "v": "Láser o pantógrafo, de cortesía"
+        },
+        {
+          "k": "Presentación",
+          "v": "Estuche original de la marca"
+        }
       ]
     },
     {
@@ -1946,6 +2038,1683 @@
         "fotos/catalogo/x-pen-regatta-negro-c-6.jpg"
       ],
       "desc": "Bolígrafo X-Pen Regatta: cuerpo metálico negro con detalles dorados, escritura fluida y estuche incluido."
+    },
+    {
+      "id": 172,
+      "stock": "ok",
+      "k": "ball",
+      "brand": "S.T. Dupont",
+      "cat": "Bolígrafo",
+      "name": "Olympio Plata",
+      "price": 450,
+      "engr": true,
+      "photos": [
+        "fotos/catalogo/s-t-dupont-olympio-plata-1.jpg",
+        "fotos/catalogo/s-t-dupont-olympio-plata-2.jpg",
+        "fotos/catalogo/s-t-dupont-olympio-plata-3.jpg"
+      ],
+      "desc": "Bolígrafo S.T. Dupont Olympio con acabado plateado y grabado de líneas. Fabricado en París, Francia. Modelo de principios de los 2000, ya descontinuado: una pieza de colección, de gran peso en la mano.",
+      "specs": [
+        {
+          "k": "Tipo",
+          "v": "Bolígrafo"
+        },
+        {
+          "k": "Material",
+          "v": "Metal con acabado plateado"
+        },
+        {
+          "k": "Acabado",
+          "v": "Grabado de líneas (guilloché)"
+        },
+        {
+          "k": "Repuesto",
+          "v": "Repuesto original S.T. Dupont para bolígrafo"
+        },
+        {
+          "k": "Largo",
+          "v": "133 mm aprox."
+        },
+        {
+          "k": "Marca",
+          "v": "S.T. Dupont"
+        },
+        {
+          "k": "Grabado",
+          "v": "Láser o pantógrafo, de cortesía"
+        },
+        {
+          "k": "Presentación",
+          "v": "Estuche original de la marca"
+        }
+      ]
+    },
+    {
+      "id": 173,
+      "stock": "ok",
+      "k": "ball",
+      "brand": "S.T. Dupont",
+      "cat": "Bolígrafo",
+      "name": "Olympio Oro",
+      "price": 450,
+      "engr": true,
+      "photos": [
+        "fotos/catalogo/s-t-dupont-olympio-oro-1.jpg",
+        "fotos/catalogo/s-t-dupont-olympio-oro-2.jpg",
+        "fotos/catalogo/s-t-dupont-olympio-oro-3.jpg"
+      ],
+      "desc": "Bolígrafo S.T. Dupont Olympio con acabado dorado y grabado de líneas. Fabricado en París, Francia. Modelo de principios de los 2000, ya descontinuado: una pieza de colección, de gran peso en la mano.",
+      "specs": [
+        {
+          "k": "Tipo",
+          "v": "Bolígrafo"
+        },
+        {
+          "k": "Material",
+          "v": "Metal con acabado dorado"
+        },
+        {
+          "k": "Acabado",
+          "v": "Grabado de líneas (guilloché)"
+        },
+        {
+          "k": "Repuesto",
+          "v": "Repuesto original S.T. Dupont para bolígrafo"
+        },
+        {
+          "k": "Largo",
+          "v": "133 mm aprox."
+        },
+        {
+          "k": "Marca",
+          "v": "S.T. Dupont"
+        },
+        {
+          "k": "Grabado",
+          "v": "Láser o pantógrafo, de cortesía"
+        },
+        {
+          "k": "Presentación",
+          "v": "Estuche original de la marca"
+        }
+      ]
+    },
+    {
+      "id": 174,
+      "stock": "ok",
+      "k": "roller",
+      "brand": "Pelikan",
+      "cat": "Roller",
+      "name": "Souverän R400 Verde rayado",
+      "price": 400,
+      "engr": true,
+      "photos": [
+        "fotos/catalogo/pelikan-souveran-r400-verde-rayado-1.jpg",
+        "fotos/catalogo/pelikan-souveran-r400-verde-rayado-2.jpg",
+        "fotos/catalogo/pelikan-souveran-r400-verde-rayado-3.jpg"
+      ],
+      "desc": "Roller Pelikan Souverän R400 con cuerpo de acetato de celulosa a rayas verdes, tapa de resina negra y clip y anillos chapados en oro. Hecho en Alemania; el clip con forma de pico de pelícano es el emblema de la marca.",
+      "specs": [
+        {
+          "k": "Tipo",
+          "v": "Roller"
+        },
+        {
+          "k": "Material",
+          "v": "Acetato de celulosa con rayas verdes; tapa y extremos de resina negra"
+        },
+        {
+          "k": "Acabado",
+          "v": "Clip y anillos chapados en oro, muy pulidos"
+        },
+        {
+          "k": "Mecanismo",
+          "v": "Tapa de rosca"
+        },
+        {
+          "k": "Punta",
+          "v": "Bola 1,0 mm (trazo medio)"
+        },
+        {
+          "k": "Tinta",
+          "v": "Negra"
+        },
+        {
+          "k": "Repuesto",
+          "v": "Pelikan 338 (roller)"
+        },
+        {
+          "k": "Largo",
+          "v": "125–126 mm cerrado"
+        },
+        {
+          "k": "Peso",
+          "v": "23 g"
+        },
+        {
+          "k": "Diámetro",
+          "v": "11,7 mm cuerpo / 12,7 tapa"
+        },
+        {
+          "k": "Marca",
+          "v": "Pelikan"
+        },
+        {
+          "k": "Grabado",
+          "v": "Láser o pantógrafo, de cortesía"
+        },
+        {
+          "k": "Presentación",
+          "v": "Estuche original de la marca"
+        }
+      ]
+    },
+    {
+      "id": 175,
+      "stock": "ok",
+      "k": "ball",
+      "brand": "Waterman",
+      "cat": "Portaminas",
+      "name": "Expert Verde marmoleado",
+      "price": 150,
+      "engr": true,
+      "photos": [
+        "fotos/catalogo/waterman-expert-verde-marmoleado-1.jpg",
+        "fotos/catalogo/waterman-expert-verde-marmoleado-2.jpg"
+      ],
+      "desc": "Portaminas Waterman Expert. Cuerpo de latón lacado; laca verde marmoleada con adornos dorados. Hecho en Francia.",
+      "specs": [
+        {
+          "k": "Tipo",
+          "v": "Portaminas (lapicero)"
+        },
+        {
+          "k": "Material",
+          "v": "Latón lacado"
+        },
+        {
+          "k": "Acabado",
+          "v": "Laca verde marmoleada con adornos dorados"
+        },
+        {
+          "k": "Mecanismo",
+          "v": "Giro para sacar la mina"
+        },
+        {
+          "k": "Mina",
+          "v": "Mina de 0,7 mm"
+        },
+        {
+          "k": "Repuesto",
+          "v": "Minas de grafito de 0,7 mm"
+        },
+        {
+          "k": "Largo",
+          "v": "140 mm"
+        },
+        {
+          "k": "Diámetro",
+          "v": "13,5 mm cuerpo"
+        },
+        {
+          "k": "Marca",
+          "v": "Waterman"
+        },
+        {
+          "k": "Grabado",
+          "v": "Láser o pantógrafo, de cortesía"
+        },
+        {
+          "k": "Presentación",
+          "v": "Estuche original de la marca"
+        }
+      ]
+    },
+    {
+      "id": 176,
+      "stock": "ok",
+      "k": "ball",
+      "brand": "Cartier",
+      "cat": "Portaminas",
+      "name": "Diabolo de Cartier",
+      "price": 450,
+      "engr": true,
+      "photos": [
+        "fotos/catalogo/cartier-diabolo-de-cartier-1.jpg",
+        "fotos/catalogo/cartier-diabolo-de-cartier-2.jpg",
+        "fotos/catalogo/cartier-diabolo-de-cartier-3.jpg",
+        "fotos/catalogo/cartier-diabolo-de-cartier-4.jpg"
+      ],
+      "desc": "Portaminas Diabolo de Cartier en compuesto negro con adornos chapados en oro y un cabujón azul en la cima de la tapa. Hecho en Francia.",
+      "specs": [
+        {
+          "k": "Tipo",
+          "v": "Portaminas (lapicero)"
+        },
+        {
+          "k": "Material",
+          "v": "Compuesto negro (resina) con partes de metal"
+        },
+        {
+          "k": "Acabado",
+          "v": "Adornos chapados en oro; cabujón (piedra) azul en la cima de la tapa"
+        },
+        {
+          "k": "Repuesto",
+          "v": "Minas de grafito"
+        },
+        {
+          "k": "Largo",
+          "v": "138 mm aprox."
+        },
+        {
+          "k": "Marca",
+          "v": "Cartier"
+        },
+        {
+          "k": "Grabado",
+          "v": "Láser o pantógrafo, de cortesía"
+        },
+        {
+          "k": "Presentación",
+          "v": "Estuche original de la marca"
+        }
+      ]
+    },
+    {
+      "id": 177,
+      "stock": "ok",
+      "k": "ball",
+      "brand": "Waterman",
+      "cat": "Portaminas",
+      "name": "Expert Gris mate",
+      "price": 150,
+      "engr": true,
+      "photos": [
+        "fotos/catalogo/waterman-expert-gris-mate-1.jpg",
+        "fotos/catalogo/waterman-expert-gris-mate-2.jpg",
+        "fotos/catalogo/waterman-expert-gris-mate-3.jpg"
+      ],
+      "desc": "Portaminas Waterman Expert. Cuerpo de latón lacado; laca gris mate con detalles negros/cromados. Hecho en Francia.",
+      "specs": [
+        {
+          "k": "Tipo",
+          "v": "Portaminas (lapicero)"
+        },
+        {
+          "k": "Material",
+          "v": "Latón lacado"
+        },
+        {
+          "k": "Acabado",
+          "v": "Laca gris mate con detalles negros/cromados"
+        },
+        {
+          "k": "Mecanismo",
+          "v": "Giro para sacar la mina"
+        },
+        {
+          "k": "Mina",
+          "v": "Mina de 0,7 mm"
+        },
+        {
+          "k": "Repuesto",
+          "v": "Minas de grafito de 0,7 mm"
+        },
+        {
+          "k": "Largo",
+          "v": "140 mm"
+        },
+        {
+          "k": "Diámetro",
+          "v": "13,5 mm cuerpo"
+        },
+        {
+          "k": "Marca",
+          "v": "Waterman"
+        },
+        {
+          "k": "Grabado",
+          "v": "Láser o pantógrafo, de cortesía"
+        },
+        {
+          "k": "Presentación",
+          "v": "Estuche original de la marca"
+        }
+      ]
+    },
+    {
+      "id": 178,
+      "stock": "ok",
+      "k": "roller",
+      "brand": "Pelikan",
+      "cat": "Roller",
+      "name": "Souverän R400 Negro",
+      "price": 150,
+      "engr": true,
+      "photos": [
+        "fotos/catalogo/pelikan-souveran-r400-negro-1.jpg",
+        "fotos/catalogo/pelikan-souveran-r400-negro-2.jpg",
+        "fotos/catalogo/pelikan-souveran-r400-negro-3.jpg",
+        "fotos/catalogo/pelikan-souveran-r400-negro-4.jpg",
+        "fotos/catalogo/pelikan-souveran-r400-negro-5.jpg",
+        "fotos/catalogo/pelikan-souveran-r400-negro-6.jpg"
+      ],
+      "desc": "Roller Pelikan Souverän R400 en resina negra con clip y anillos chapados en oro. Hecho en Alemania; el clip con forma de pico de pelícano es el emblema de la marca.",
+      "specs": [
+        {
+          "k": "Tipo",
+          "v": "Roller"
+        },
+        {
+          "k": "Material",
+          "v": "Resina negra"
+        },
+        {
+          "k": "Acabado",
+          "v": "Clip y anillos chapados en oro"
+        },
+        {
+          "k": "Mecanismo",
+          "v": "Tapa de rosca"
+        },
+        {
+          "k": "Punta",
+          "v": "Bola 1,0 mm (trazo medio)"
+        },
+        {
+          "k": "Tinta",
+          "v": "Negra"
+        },
+        {
+          "k": "Repuesto",
+          "v": "Pelikan 338 (roller)"
+        },
+        {
+          "k": "Largo",
+          "v": "125–126 mm cerrado"
+        },
+        {
+          "k": "Peso",
+          "v": "23 g"
+        },
+        {
+          "k": "Diámetro",
+          "v": "11,7 mm cuerpo / 12,7 tapa"
+        },
+        {
+          "k": "Marca",
+          "v": "Pelikan"
+        },
+        {
+          "k": "Grabado",
+          "v": "Láser o pantógrafo, de cortesía"
+        },
+        {
+          "k": "Presentación",
+          "v": "Estuche original de la marca"
+        }
+      ]
+    },
+    {
+      "id": 179,
+      "stock": "ok",
+      "k": "ball",
+      "brand": "Cross",
+      "cat": "Bolígrafo",
+      "name": "Townsend Platino",
+      "price": 320,
+      "engr": true,
+      "photos": [
+        "fotos/catalogo/cross-townsend-platino-1.jpg",
+        "fotos/catalogo/cross-townsend-platino-2.jpg"
+      ],
+      "desc": "Bolígrafo Cross Townsend. Cuerpo de latón con baño de platino; platino pulido. Hecho para durar: garantía mecánica de por vida Cross.",
+      "specs": [
+        {
+          "k": "Tipo",
+          "v": "Bolígrafo"
+        },
+        {
+          "k": "Material",
+          "v": "Latón con baño de platino"
+        },
+        {
+          "k": "Acabado",
+          "v": "Platino pulido"
+        },
+        {
+          "k": "Mecanismo",
+          "v": "Giro (rosca)"
+        },
+        {
+          "k": "Punta",
+          "v": "Mediana (M)"
+        },
+        {
+          "k": "Tinta",
+          "v": "Negra"
+        },
+        {
+          "k": "Repuesto",
+          "v": "Cross #8513 (bolígrafo, mediana)"
+        },
+        {
+          "k": "Largo",
+          "v": "146 mm cerrado / 138 escribiendo"
+        },
+        {
+          "k": "Peso",
+          "v": "37 g"
+        },
+        {
+          "k": "Diámetro",
+          "v": "11 mm cuerpo / 13 tapa"
+        },
+        {
+          "k": "Marca",
+          "v": "Cross"
+        },
+        {
+          "k": "Grabado",
+          "v": "Láser o pantógrafo, de cortesía"
+        },
+        {
+          "k": "Presentación",
+          "v": "Estuche original de la marca"
+        }
+      ]
+    },
+    {
+      "id": 180,
+      "stock": "ok",
+      "k": "ball",
+      "brand": "Cross",
+      "cat": "Bolígrafo",
+      "name": "Townsend Medalist GT",
+      "price": 350,
+      "engr": true,
+      "photos": [
+        "fotos/catalogo/cross-townsend-medalist-gt-1.jpg",
+        "fotos/catalogo/cross-townsend-medalist-gt-2.jpg",
+        "fotos/catalogo/cross-townsend-medalist-gt-3.jpg",
+        "fotos/catalogo/cross-townsend-medalist-gt-4.jpg"
+      ],
+      "desc": "Bolígrafo Cross Townsend Medalist. Cuerpo de latón; cromo pulido con adornos chapados en oro de 23 k. Garantía mecánica de por vida Cross.",
+      "specs": [
+        {
+          "k": "Tipo",
+          "v": "Bolígrafo"
+        },
+        {
+          "k": "Material",
+          "v": "Latón"
+        },
+        {
+          "k": "Acabado",
+          "v": "Cromo pulido con adornos chapados en oro de 23 k"
+        },
+        {
+          "k": "Mecanismo",
+          "v": "Giro (rosca)"
+        },
+        {
+          "k": "Punta",
+          "v": "Mediana (M)"
+        },
+        {
+          "k": "Tinta",
+          "v": "Negra"
+        },
+        {
+          "k": "Repuesto",
+          "v": "Cross #8513 (bolígrafo, mediana)"
+        },
+        {
+          "k": "Largo",
+          "v": "146 mm cerrado / 138 escribiendo"
+        },
+        {
+          "k": "Peso",
+          "v": "37 g"
+        },
+        {
+          "k": "Diámetro",
+          "v": "11 mm cuerpo / 13 tapa"
+        },
+        {
+          "k": "Marca",
+          "v": "Cross"
+        },
+        {
+          "k": "Grabado",
+          "v": "Láser o pantógrafo, de cortesía"
+        },
+        {
+          "k": "Presentación",
+          "v": "Estuche original de la marca"
+        }
+      ]
+    },
+    {
+      "id": 181,
+      "stock": "ok",
+      "k": "roller",
+      "brand": "Waterman",
+      "cat": "Roller",
+      "name": "Philéas Rojo jaspeado",
+      "price": 150,
+      "engr": true,
+      "photos": [
+        "fotos/catalogo/waterman-phileas-rojo-jaspeado-1.jpg",
+        "fotos/catalogo/waterman-phileas-rojo-jaspeado-2.jpg",
+        "fotos/catalogo/waterman-phileas-rojo-jaspeado-3.jpg",
+        "fotos/catalogo/waterman-phileas-rojo-jaspeado-4.jpg"
+      ],
+      "desc": "Roller Waterman Philéas. Cuerpo de resina jaspeada roja con inserto de latón, que le da peso; adornos chapados en oro. Modelo descontinuado (años 90–2000): pieza de colección.",
+      "specs": [
+        {
+          "k": "Tipo",
+          "v": "Roller"
+        },
+        {
+          "k": "Material",
+          "v": "Resina jaspeada roja con inserto de latón (le da peso)"
+        },
+        {
+          "k": "Acabado",
+          "v": "Adornos chapados en oro; anillo tipo \"banda de cigarro\"; estilo art déco"
+        },
+        {
+          "k": "Mecanismo",
+          "v": "Tapa"
+        },
+        {
+          "k": "Repuesto",
+          "v": "Repuesto Waterman de roller"
+        },
+        {
+          "k": "Marca",
+          "v": "Waterman"
+        },
+        {
+          "k": "Grabado",
+          "v": "Láser o pantógrafo, de cortesía"
+        },
+        {
+          "k": "Presentación",
+          "v": "Estuche original de la marca"
+        }
+      ]
+    },
+    {
+      "id": 182,
+      "stock": "ok",
+      "k": "fountain",
+      "brand": "Waterman",
+      "cat": "Pluma fuente",
+      "name": "Philéas Harley-Davidson Free Wheel Collection",
+      "price": 180,
+      "engr": true,
+      "photos": [
+        "fotos/catalogo/waterman-phileas-harley-davidson-free-wheel-collection-1.jpg",
+        "fotos/catalogo/waterman-phileas-harley-davidson-free-wheel-collection-2.jpg",
+        "fotos/catalogo/waterman-phileas-harley-davidson-free-wheel-collection-3.jpg"
+      ],
+      "desc": "Pluma fuente Waterman Philéas, edición especial Harley-Davidson Free Wheel Collection, en azul y blanco con inserto de latón que le da peso. Edición descontinuada: pieza de colección.",
+      "specs": [
+        {
+          "k": "Tipo",
+          "v": "Pluma fuente"
+        },
+        {
+          "k": "Material",
+          "v": "Resina con inserto de latón"
+        },
+        {
+          "k": "Acabado",
+          "v": "Azul y blanco"
+        },
+        {
+          "k": "Mecanismo",
+          "v": "Tapa"
+        },
+        {
+          "k": "Tinta",
+          "v": "Cartucho o convertidor"
+        },
+        {
+          "k": "Repuesto",
+          "v": "Cartuchos Waterman estándar o convertidor"
+        },
+        {
+          "k": "Marca",
+          "v": "Waterman"
+        },
+        {
+          "k": "Grabado",
+          "v": "Láser o pantógrafo, de cortesía"
+        },
+        {
+          "k": "Presentación",
+          "v": "Estuche original de la marca"
+        }
+      ]
+    },
+    {
+      "id": 183,
+      "stock": "ok",
+      "k": "fountain",
+      "brand": "Waterman",
+      "cat": "Pluma fuente",
+      "name": "Philéas Negro",
+      "price": 150,
+      "engr": true,
+      "photos": [
+        "fotos/catalogo/waterman-phileas-negro-1.jpg",
+        "fotos/catalogo/waterman-phileas-negro-2.jpg",
+        "fotos/catalogo/waterman-phileas-negro-3.jpg"
+      ],
+      "desc": "Pluma fuente Waterman Philéas. Cuerpo de resina negra con inserto de latón, que le da peso; adornos chapados en oro. Modelo descontinuado (años 90–2000): pieza de colección.",
+      "specs": [
+        {
+          "k": "Tipo",
+          "v": "Pluma fuente"
+        },
+        {
+          "k": "Material",
+          "v": "Resina negra con inserto de latón (le da peso)"
+        },
+        {
+          "k": "Acabado",
+          "v": "Adornos chapados en oro; clip con sello hexagonal Waterman"
+        },
+        {
+          "k": "Mecanismo",
+          "v": "Tapa"
+        },
+        {
+          "k": "Plumín",
+          "v": "Plumín de acero chapado en oro, bicolor, estilo art déco"
+        },
+        {
+          "k": "Tinta",
+          "v": "Cartucho o convertidor"
+        },
+        {
+          "k": "Repuesto",
+          "v": "Cartuchos Waterman estándar o convertidor"
+        },
+        {
+          "k": "Marca",
+          "v": "Waterman"
+        },
+        {
+          "k": "Grabado",
+          "v": "Láser o pantógrafo, de cortesía"
+        },
+        {
+          "k": "Presentación",
+          "v": "Estuche original de la marca"
+        }
+      ]
+    },
+    {
+      "id": 184,
+      "stock": "ok",
+      "k": "roller",
+      "brand": "Cross",
+      "cat": "Roller",
+      "name": "Townsend Lapislázuli",
+      "price": 400,
+      "engr": true,
+      "photos": [
+        "fotos/catalogo/cross-townsend-lapislazuli-1.jpg",
+        "fotos/catalogo/cross-townsend-lapislazuli-2.jpg",
+        "fotos/catalogo/cross-townsend-lapislazuli-3.jpg"
+      ],
+      "desc": "Roller Cross Townsend. Cuerpo de latón lacado; laca azul lapislázuli con destellos dorados. Edición de 1998–1999, descontinuada: pieza de colección.",
+      "specs": [
+        {
+          "k": "Tipo",
+          "v": "Roller"
+        },
+        {
+          "k": "Material",
+          "v": "Latón lacado"
+        },
+        {
+          "k": "Acabado",
+          "v": "Laca azul lapislázuli con destellos dorados; adornos chapados en oro"
+        },
+        {
+          "k": "Mecanismo",
+          "v": "Tapa a presión (click-off)"
+        },
+        {
+          "k": "Punta",
+          "v": "Roller de tinta gel"
+        },
+        {
+          "k": "Tinta",
+          "v": "Negra (gel)"
+        },
+        {
+          "k": "Repuesto",
+          "v": "Cross #8523 (roller gel); acepta también repuestos de bolígrafo Cross"
+        },
+        {
+          "k": "Largo",
+          "v": "149 mm cerrado / 155 escribiendo"
+        },
+        {
+          "k": "Peso",
+          "v": "41 g"
+        },
+        {
+          "k": "Diámetro",
+          "v": "11 mm cuerpo / 13 tapa"
+        },
+        {
+          "k": "Marca",
+          "v": "Cross"
+        },
+        {
+          "k": "Grabado",
+          "v": "Láser o pantógrafo, de cortesía"
+        },
+        {
+          "k": "Presentación",
+          "v": "Estuche original de la marca"
+        }
+      ]
+    },
+    {
+      "id": 185,
+      "stock": "ok",
+      "k": "roller",
+      "brand": "Cross",
+      "cat": "Roller",
+      "name": "Townsend Laca",
+      "price": 350,
+      "engr": true,
+      "photos": [
+        "fotos/catalogo/cross-townsend-laca-1.jpg",
+        "fotos/catalogo/cross-townsend-laca-2.jpg"
+      ],
+      "desc": "Roller Cross Townsend. Cuerpo de latón lacado; laca azul con adornos dorados. Consulte disponibilidad antes de su compra.",
+      "specs": [
+        {
+          "k": "Tipo",
+          "v": "Roller"
+        },
+        {
+          "k": "Material",
+          "v": "Latón lacado"
+        },
+        {
+          "k": "Acabado",
+          "v": "Laca azul con adornos dorados"
+        },
+        {
+          "k": "Mecanismo",
+          "v": "Tapa a presión (click-off)"
+        },
+        {
+          "k": "Punta",
+          "v": "Roller de tinta gel"
+        },
+        {
+          "k": "Tinta",
+          "v": "Negra (gel)"
+        },
+        {
+          "k": "Repuesto",
+          "v": "Cross #8523 (roller gel); acepta también repuestos de bolígrafo Cross"
+        },
+        {
+          "k": "Largo",
+          "v": "149 mm cerrado / 155 escribiendo"
+        },
+        {
+          "k": "Peso",
+          "v": "41 g"
+        },
+        {
+          "k": "Diámetro",
+          "v": "11 mm cuerpo / 13 tapa"
+        },
+        {
+          "k": "Marca",
+          "v": "Cross"
+        },
+        {
+          "k": "Grabado",
+          "v": "Láser o pantógrafo, de cortesía"
+        },
+        {
+          "k": "Presentación",
+          "v": "Estuche original de la marca"
+        }
+      ]
+    },
+    {
+      "id": 186,
+      "stock": "ok",
+      "k": "ball",
+      "brand": "Cross",
+      "cat": "Bolígrafo",
+      "name": "Townsend Cromado",
+      "price": 350,
+      "engr": true,
+      "photos": [
+        "fotos/catalogo/cross-townsend-cromado-1.jpg",
+        "fotos/catalogo/cross-townsend-cromado-2.jpg"
+      ],
+      "desc": "Bolígrafo Cross Townsend Lustrous Chrome. Cuerpo de latón; cromo brillante pulido con adornos cromados. Garantía mecánica de por vida Cross.",
+      "specs": [
+        {
+          "k": "Tipo",
+          "v": "Bolígrafo"
+        },
+        {
+          "k": "Material",
+          "v": "Latón"
+        },
+        {
+          "k": "Acabado",
+          "v": "Cromo brillante pulido con adornos cromados"
+        },
+        {
+          "k": "Mecanismo",
+          "v": "Giro (rosca)"
+        },
+        {
+          "k": "Punta",
+          "v": "Mediana (M)"
+        },
+        {
+          "k": "Tinta",
+          "v": "Negra"
+        },
+        {
+          "k": "Repuesto",
+          "v": "Cross #8513 (bolígrafo, mediana)"
+        },
+        {
+          "k": "Largo",
+          "v": "146 mm cerrado / 138 escribiendo"
+        },
+        {
+          "k": "Peso",
+          "v": "37 g"
+        },
+        {
+          "k": "Diámetro",
+          "v": "11 mm cuerpo / 13 tapa"
+        },
+        {
+          "k": "Marca",
+          "v": "Cross"
+        },
+        {
+          "k": "Grabado",
+          "v": "Láser o pantógrafo, de cortesía"
+        },
+        {
+          "k": "Presentación",
+          "v": "Estuche original de la marca"
+        }
+      ]
+    },
+    {
+      "id": 187,
+      "stock": "ok",
+      "k": "ball",
+      "brand": "Cross",
+      "cat": "Bolígrafo",
+      "name": "Century II Silver Plate",
+      "price": 300,
+      "engr": true,
+      "photos": [
+        "fotos/catalogo/cross-century-ii-silver-plate-1.jpg",
+        "fotos/catalogo/cross-century-ii-silver-plate-2.jpg",
+        "fotos/catalogo/cross-century-ii-silver-plate-3.jpg"
+      ],
+      "desc": "Bolígrafo Cross Century II con acabado plateado y mecanismo de giro. Garantía mecánica de por vida Cross.",
+      "specs": [
+        {
+          "k": "Tipo",
+          "v": "Bolígrafo"
+        },
+        {
+          "k": "Material",
+          "v": "Latón con baño plateado/cromado"
+        },
+        {
+          "k": "Acabado",
+          "v": "Cromado/plateado"
+        },
+        {
+          "k": "Mecanismo",
+          "v": "Giro (rosca)"
+        },
+        {
+          "k": "Punta",
+          "v": "Mediana (M)"
+        },
+        {
+          "k": "Tinta",
+          "v": "Negra"
+        },
+        {
+          "k": "Repuesto",
+          "v": "Cross #8513 (bolígrafo, mediana)"
+        },
+        {
+          "k": "Largo",
+          "v": "137 mm"
+        },
+        {
+          "k": "Peso",
+          "v": "25 g"
+        },
+        {
+          "k": "Diámetro",
+          "v": "9 mm aprox."
+        },
+        {
+          "k": "Marca",
+          "v": "Cross"
+        },
+        {
+          "k": "Grabado",
+          "v": "Láser o pantógrafo, de cortesía"
+        },
+        {
+          "k": "Presentación",
+          "v": "Estuche original de la marca"
+        }
+      ]
+    },
+    {
+      "id": 188,
+      "stock": "ok",
+      "k": "ball",
+      "brand": "Cross",
+      "cat": "Bolígrafo",
+      "name": "ATX Gris mate",
+      "price": 150,
+      "engr": true,
+      "photos": [
+        "fotos/catalogo/cross-atx-gris-mate-1.jpg",
+        "fotos/catalogo/cross-atx-gris-mate-2.jpg"
+      ],
+      "desc": "Bolígrafo Cross ATX en gris mate con recubrimiento PVD. Modelo de cuerpo grueso, cómodo para manos grandes.",
+      "specs": [
+        {
+          "k": "Tipo",
+          "v": "Bolígrafo"
+        },
+        {
+          "k": "Material",
+          "v": "Latón con recubrimiento PVD"
+        },
+        {
+          "k": "Acabado",
+          "v": "Gris mate"
+        },
+        {
+          "k": "Mecanismo",
+          "v": "Giro (rosca)"
+        },
+        {
+          "k": "Punta",
+          "v": "Mediana (M)"
+        },
+        {
+          "k": "Tinta",
+          "v": "Negra"
+        },
+        {
+          "k": "Repuesto",
+          "v": "Cross #8513 (bolígrafo, mediana)"
+        },
+        {
+          "k": "Largo",
+          "v": "146 mm cerrado / 142 escribiendo"
+        },
+        {
+          "k": "Peso",
+          "v": "25 g"
+        },
+        {
+          "k": "Diámetro",
+          "v": "12 mm"
+        },
+        {
+          "k": "Marca",
+          "v": "Cross"
+        },
+        {
+          "k": "Grabado",
+          "v": "Láser o pantógrafo, de cortesía"
+        },
+        {
+          "k": "Presentación",
+          "v": "Estuche original de la marca"
+        }
+      ]
+    },
+    {
+      "id": 189,
+      "stock": "ok",
+      "k": "roller",
+      "brand": "Cross",
+      "cat": "Roller",
+      "name": "Century II Azul mate",
+      "price": 180,
+      "engr": true,
+      "photos": [
+        "fotos/catalogo/cross-century-ii-azul-mate-1.jpg",
+        "fotos/catalogo/cross-century-ii-azul-mate-2.jpg",
+        "fotos/catalogo/cross-century-ii-azul-mate-3.jpg",
+        "fotos/catalogo/cross-century-ii-azul-mate-4.jpg",
+        "fotos/catalogo/cross-century-ii-azul-mate-5.jpg"
+      ],
+      "desc": "Roller Cross Century II. Cuerpo de latón lacado; azul con adornos cromados. Garantía mecánica de por vida Cross. Consulte disponibilidad antes de su compra.",
+      "specs": [
+        {
+          "k": "Tipo",
+          "v": "Roller"
+        },
+        {
+          "k": "Material",
+          "v": "Latón lacado"
+        },
+        {
+          "k": "Acabado",
+          "v": "Azul con adornos cromados"
+        },
+        {
+          "k": "Mecanismo",
+          "v": "Tapa a presión (click-off)"
+        },
+        {
+          "k": "Punta",
+          "v": "Roller de tinta gel"
+        },
+        {
+          "k": "Tinta",
+          "v": "Negra (gel)"
+        },
+        {
+          "k": "Repuesto",
+          "v": "Cross #8523 (roller gel); acepta repuestos de bolígrafo o punta fieltro Cross"
+        },
+        {
+          "k": "Largo",
+          "v": "135 mm cerrado / 152 escribiendo"
+        },
+        {
+          "k": "Peso",
+          "v": "29 g"
+        },
+        {
+          "k": "Marca",
+          "v": "Cross"
+        },
+        {
+          "k": "Grabado",
+          "v": "Láser o pantógrafo, de cortesía"
+        },
+        {
+          "k": "Presentación",
+          "v": "Estuche original de la marca"
+        }
+      ]
+    },
+    {
+      "id": 190,
+      "stock": "ok",
+      "k": "roller",
+      "brand": "Cross",
+      "cat": "Roller",
+      "name": "Townsend Laca negra",
+      "price": 350,
+      "engr": true,
+      "photos": [
+        "fotos/catalogo/cross-townsend-laca-negra-1.jpg",
+        "fotos/catalogo/cross-townsend-laca-negra-2.jpg",
+        "fotos/catalogo/cross-townsend-laca-negra-3.jpg"
+      ],
+      "desc": "Roller Cross Townsend en laca negra muy pulida. Consulte disponibilidad antes de su compra.",
+      "specs": [
+        {
+          "k": "Tipo",
+          "v": "Roller"
+        },
+        {
+          "k": "Material",
+          "v": "Latón lacado"
+        },
+        {
+          "k": "Acabado",
+          "v": "Laca negra muy pulida"
+        },
+        {
+          "k": "Mecanismo",
+          "v": "Tapa a presión (click-off)"
+        },
+        {
+          "k": "Punta",
+          "v": "Roller de tinta gel"
+        },
+        {
+          "k": "Tinta",
+          "v": "Negra (gel)"
+        },
+        {
+          "k": "Repuesto",
+          "v": "Cross #8523 (roller gel); acepta también repuestos de bolígrafo Cross"
+        },
+        {
+          "k": "Largo",
+          "v": "149 mm cerrado / 155 escribiendo"
+        },
+        {
+          "k": "Peso",
+          "v": "41 g"
+        },
+        {
+          "k": "Diámetro",
+          "v": "11 mm cuerpo / 13 tapa"
+        },
+        {
+          "k": "Marca",
+          "v": "Cross"
+        },
+        {
+          "k": "Grabado",
+          "v": "Láser o pantógrafo, de cortesía"
+        },
+        {
+          "k": "Presentación",
+          "v": "Estuche original de la marca"
+        }
+      ]
+    },
+    {
+      "id": 191,
+      "stock": "ok",
+      "k": "ball",
+      "brand": "Cross",
+      "cat": "Bolígrafo",
+      "name": "Botánica Blanco y rojo",
+      "price": 180,
+      "engr": true,
+      "photos": [
+        "fotos/catalogo/cross-botanica-blanco-y-rojo-boligrafo-1.jpg",
+        "fotos/catalogo/cross-botanica-blanco-y-rojo-boligrafo-2.jpg"
+      ],
+      "desc": "Bolígrafo Cross Century II Botanica. Cuerpo de latón; base marfil metalizada con flores rojas impresas y grabados cromados. Colección Botanica (otros colores: Purple Orchid, Green Daylily).",
+      "specs": [
+        {
+          "k": "Tipo",
+          "v": "Bolígrafo"
+        },
+        {
+          "k": "Material",
+          "v": "Latón"
+        },
+        {
+          "k": "Acabado",
+          "v": "Base marfil metalizada con flores rojas impresas y grabados cromados"
+        },
+        {
+          "k": "Mecanismo",
+          "v": "Giro (rosca)"
+        },
+        {
+          "k": "Punta",
+          "v": "Mediana (M)"
+        },
+        {
+          "k": "Tinta",
+          "v": "Negra"
+        },
+        {
+          "k": "Repuesto",
+          "v": "Cross #8513 (bolígrafo, mediana)"
+        },
+        {
+          "k": "Largo",
+          "v": "141 mm"
+        },
+        {
+          "k": "Peso",
+          "v": "30 g"
+        },
+        {
+          "k": "Diámetro",
+          "v": "10,7 mm"
+        },
+        {
+          "k": "Marca",
+          "v": "Cross"
+        },
+        {
+          "k": "Grabado",
+          "v": "Láser o pantógrafo, de cortesía"
+        },
+        {
+          "k": "Presentación",
+          "v": "Estuche original de la marca"
+        }
+      ]
+    },
+    {
+      "id": 192,
+      "stock": "ok",
+      "k": "ball",
+      "brand": "Cross",
+      "cat": "Bolígrafo",
+      "name": "Botánica Dorado",
+      "price": 180,
+      "engr": true,
+      "photos": [
+        "fotos/catalogo/cross-botanica-dorado-boligrafo-1.jpg",
+        "fotos/catalogo/cross-botanica-dorado-boligrafo-2.jpg",
+        "fotos/catalogo/cross-botanica-dorado-boligrafo-3.jpg"
+      ],
+      "desc": "Bolígrafo Cross Century II Botanica. Cuerpo de latón; diseño floral con detalles dorados. Colección Botanica.",
+      "specs": [
+        {
+          "k": "Tipo",
+          "v": "Bolígrafo"
+        },
+        {
+          "k": "Material",
+          "v": "Latón"
+        },
+        {
+          "k": "Acabado",
+          "v": "Diseño floral con detalles dorados"
+        },
+        {
+          "k": "Mecanismo",
+          "v": "Giro (rosca)"
+        },
+        {
+          "k": "Punta",
+          "v": "Mediana (M)"
+        },
+        {
+          "k": "Tinta",
+          "v": "Negra"
+        },
+        {
+          "k": "Repuesto",
+          "v": "Cross #8513 (bolígrafo, mediana)"
+        },
+        {
+          "k": "Largo",
+          "v": "141 mm"
+        },
+        {
+          "k": "Peso",
+          "v": "30 g"
+        },
+        {
+          "k": "Diámetro",
+          "v": "10,7 mm"
+        },
+        {
+          "k": "Marca",
+          "v": "Cross"
+        },
+        {
+          "k": "Grabado",
+          "v": "Láser o pantógrafo, de cortesía"
+        },
+        {
+          "k": "Presentación",
+          "v": "Estuche original de la marca"
+        }
+      ]
+    },
+    {
+      "id": 193,
+      "stock": "ok",
+      "k": "fountain",
+      "brand": "Cross",
+      "cat": "Pluma fuente",
+      "name": "Botánica Dorado",
+      "price": 250,
+      "engr": true,
+      "photos": [
+        "fotos/catalogo/cross-botanica-dorado-pluma-fuente-1.jpg",
+        "fotos/catalogo/cross-botanica-dorado-pluma-fuente-2.jpg"
+      ],
+      "desc": "Pluma fuente Cross Century II Botanica. Cuerpo de latón; diseño floral con detalles dorados. Colección Botanica.",
+      "specs": [
+        {
+          "k": "Tipo",
+          "v": "Pluma fuente"
+        },
+        {
+          "k": "Material",
+          "v": "Latón"
+        },
+        {
+          "k": "Acabado",
+          "v": "Diseño floral con detalles dorados; plumín dorado"
+        },
+        {
+          "k": "Mecanismo",
+          "v": "Tapa a presión"
+        },
+        {
+          "k": "Plumín",
+          "v": "Plumín de acero (grosor marcado en el costado del plumín: F o M)"
+        },
+        {
+          "k": "Tinta",
+          "v": "Cartuchos Cross"
+        },
+        {
+          "k": "Repuesto",
+          "v": "Cartuchos Cross; convertidor para tinta de frasco (se vende aparte)"
+        },
+        {
+          "k": "Marca",
+          "v": "Cross"
+        },
+        {
+          "k": "Grabado",
+          "v": "Láser o pantógrafo, de cortesía"
+        },
+        {
+          "k": "Presentación",
+          "v": "Estuche original de la marca"
+        }
+      ]
+    },
+    {
+      "id": 194,
+      "stock": "ok",
+      "k": "ball",
+      "brand": "Cross",
+      "cat": "Bolígrafo",
+      "name": "Tech3+ Negro mate",
+      "price": 120,
+      "engr": true,
+      "photos": [
+        "fotos/catalogo/cross-tech3-negro-mate-1.jpg",
+        "fotos/catalogo/cross-tech3-negro-mate-2.jpg",
+        "fotos/catalogo/cross-tech3-negro-mate-3.jpg",
+        "fotos/catalogo/cross-tech3-negro-mate-4.jpg",
+        "fotos/catalogo/cross-tech3-negro-mate-5.jpg"
+      ],
+      "desc": "Bolígrafo Cross Tech3+. Cuerpo de latón; negro satinado con adornos cromados. 3 en 1: bolígrafo negro, bolígrafo rojo y portaminas 0,5 mm.",
+      "specs": [
+        {
+          "k": "Tipo",
+          "v": "Multifunción (bolígrafo negro + bolígrafo rojo + portaminas)"
+        },
+        {
+          "k": "Material",
+          "v": "Latón"
+        },
+        {
+          "k": "Acabado",
+          "v": "Negro satinado con adornos cromados"
+        },
+        {
+          "k": "Mecanismo",
+          "v": "Giro en 2 direcciones para cambiar de punta"
+        },
+        {
+          "k": "Punta",
+          "v": "Mediana (M) en los bolígrafos; minas de 0,5 mm"
+        },
+        {
+          "k": "Tinta",
+          "v": "Negra y roja"
+        },
+        {
+          "k": "Repuesto",
+          "v": "Cross #8518 (mini repuesto, negro/rojo), minas 0,5 mm #8710, borrador #8753"
+        },
+        {
+          "k": "Largo",
+          "v": "136 mm cerrado / 140 escribiendo"
+        },
+        {
+          "k": "Peso",
+          "v": "21 g"
+        },
+        {
+          "k": "Diámetro",
+          "v": "10 mm tapa"
+        },
+        {
+          "k": "Marca",
+          "v": "Cross"
+        },
+        {
+          "k": "Grabado",
+          "v": "Láser o pantógrafo, de cortesía"
+        },
+        {
+          "k": "Presentación",
+          "v": "Estuche original de la marca"
+        }
+      ]
+    },
+    {
+      "id": 195,
+      "stock": "ok",
+      "k": "ball",
+      "brand": "Cross",
+      "cat": "Bolígrafo",
+      "name": "Click Rojo mate",
+      "price": 60,
+      "engr": true,
+      "photos": [
+        "fotos/catalogo/cross-click-rojo-mate-1.jpg",
+        "fotos/catalogo/cross-click-rojo-mate-2.jpg"
+      ],
+      "desc": "Bolígrafo Cross Click. Cuerpo de latón; rojo con adornos cromados pulidos.",
+      "specs": [
+        {
+          "k": "Tipo",
+          "v": "Bolígrafo"
+        },
+        {
+          "k": "Material",
+          "v": "Latón"
+        },
+        {
+          "k": "Acabado",
+          "v": "Rojo con adornos cromados pulidos"
+        },
+        {
+          "k": "Mecanismo",
+          "v": "Click (retráctil)"
+        },
+        {
+          "k": "Punta",
+          "v": "Mediana (M)"
+        },
+        {
+          "k": "Tinta",
+          "v": "Negra"
+        },
+        {
+          "k": "Repuesto",
+          "v": "Cross #8783"
+        },
+        {
+          "k": "Largo",
+          "v": "134,5 mm cerrado / 137,6 escribiendo"
+        },
+        {
+          "k": "Peso",
+          "v": "15 g"
+        },
+        {
+          "k": "Diámetro",
+          "v": "8,1 mm"
+        },
+        {
+          "k": "Marca",
+          "v": "Cross"
+        },
+        {
+          "k": "Grabado",
+          "v": "Láser o pantógrafo, de cortesía"
+        },
+        {
+          "k": "Presentación",
+          "v": "Estuche original de la marca"
+        }
+      ]
+    },
+    {
+      "id": 196,
+      "stock": "ok",
+      "k": "ball",
+      "brand": "Cross",
+      "cat": "Bolígrafo",
+      "name": "Tech3+ Negro granulado",
+      "price": 150,
+      "engr": true,
+      "photos": [
+        "fotos/catalogo/cross-tech3-negro-granulado-1.jpg",
+        "fotos/catalogo/cross-tech3-negro-granulado-2.jpg"
+      ],
+      "desc": "Bolígrafo Cross Tech3+. Cuerpo de latón con recubrimiento pvd; negro cepillado PVD con patrón grabado tipo diamante. 3 en 1: bolígrafo negro, bolígrafo rojo y portaminas 0,5 mm.",
+      "specs": [
+        {
+          "k": "Tipo",
+          "v": "Multifunción (bolígrafo negro + bolígrafo rojo + portaminas)"
+        },
+        {
+          "k": "Material",
+          "v": "Latón con recubrimiento PVD"
+        },
+        {
+          "k": "Acabado",
+          "v": "Negro cepillado PVD con patrón grabado tipo diamante"
+        },
+        {
+          "k": "Mecanismo",
+          "v": "Giro en 2 direcciones para cambiar de punta"
+        },
+        {
+          "k": "Punta",
+          "v": "Mediana (M) en los bolígrafos; minas de 0,5 mm"
+        },
+        {
+          "k": "Tinta",
+          "v": "Negra y roja"
+        },
+        {
+          "k": "Repuesto",
+          "v": "Cross #8518 (mini repuesto, negro/rojo), minas 0,5 mm #8710, borrador #8753"
+        },
+        {
+          "k": "Largo",
+          "v": "136 mm cerrado / 140 escribiendo"
+        },
+        {
+          "k": "Diámetro",
+          "v": "9,7 mm tapa / 8,8 cuerpo"
+        },
+        {
+          "k": "Marca",
+          "v": "Cross"
+        },
+        {
+          "k": "Grabado",
+          "v": "Láser o pantógrafo, de cortesía"
+        },
+        {
+          "k": "Presentación",
+          "v": "Estuche original de la marca"
+        }
+      ]
+    },
+    {
+      "id": 197,
+      "stock": "ok",
+      "k": "ball",
+      "brand": "Cross",
+      "cat": "Bolígrafo",
+      "name": "Bailey Light Rojo",
+      "price": 70,
+      "engr": true,
+      "photos": [
+        "fotos/catalogo/cross-bailey-light-rojo-1.jpg",
+        "fotos/catalogo/cross-bailey-light-rojo-2.jpg",
+        "fotos/catalogo/cross-bailey-light-rojo-3.jpg"
+      ],
+      "desc": "Bolígrafo Cross Bailey Light. Cuerpo de resina; resina brillante con adornos cromados. Ligero, buen regalo de entrada.",
+      "specs": [
+        {
+          "k": "Tipo",
+          "v": "Bolígrafo"
+        },
+        {
+          "k": "Material",
+          "v": "Resina"
+        },
+        {
+          "k": "Acabado",
+          "v": "Resina brillante con adornos cromados"
+        },
+        {
+          "k": "Mecanismo",
+          "v": "Giro (rosca)"
+        },
+        {
+          "k": "Punta",
+          "v": "Fina (F)"
+        },
+        {
+          "k": "Tinta",
+          "v": "Negra"
+        },
+        {
+          "k": "Repuesto",
+          "v": "Cross #8514 (bolígrafo, fina)"
+        },
+        {
+          "k": "Largo",
+          "v": "134 mm cerrado / 137 escribiendo"
+        },
+        {
+          "k": "Peso",
+          "v": "21,5 g"
+        },
+        {
+          "k": "Diámetro",
+          "v": "11,7 mm cuerpo / 13,2 tapa"
+        },
+        {
+          "k": "Marca",
+          "v": "Cross"
+        },
+        {
+          "k": "Grabado",
+          "v": "Láser o pantógrafo, de cortesía"
+        },
+        {
+          "k": "Presentación",
+          "v": "Estuche original de la marca"
+        }
+      ]
     }
   ]
 }

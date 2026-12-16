@@ -34,7 +34,7 @@ collections:
               - name: cat
                 label: Categoría
                 widget: select
-                options: ["Pluma fuente", "Roller", "Bolígrafo", "Repuesto", "Escritorio"]
+                options: ["Pluma fuente", "Roller", "Bolígrafo", "Portaminas", "Repuesto", "Escritorio"]
               - {name: price, label: "Precio con IVA (vacío = Precio a consultar)", widget: number, value_type: float, required: false}
               - name: stock
                 label: Disponibilidad
@@ -53,6 +53,15 @@ collections:
                 field: {name: foto, label: Foto, widget: image}
               - {name: desc, label: "Descripción", widget: text, required: false}
               - {name: fit, label: "Ideal para (opcional)", widget: string, required: false}
+              - name: specs
+                label: "Ficha técnica (opcional; si está vacía se muestra una ficha genérica)"
+                label_singular: dato
+                widget: list
+                required: false
+                summary: "{{fields.k}}: {{fields.v}}"
+                fields:
+                  - {name: k, label: "Dato (p. ej. Material, Punta, Peso)", widget: string}
+                  - {name: v, label: "Valor", widget: string}
               - {name: k, label: "Dibujo si no hay foto (no tocar)", widget: hidden, required: false}
               - {name: c, label: "Color del dibujo (no tocar)", widget: hidden, required: false}
               - {name: t, label: "Color de detalle (no tocar)", widget: hidden, required: false}
