@@ -10,7 +10,8 @@
       "c": "#14161a",
       "t": "#c9a64a",
       "k": "fountain",
-      "engr": true
+      "engr": true,
+      "visible": false
     },
     {
       "id": 2,
@@ -35,7 +36,8 @@
       "c": "#b8bcc2",
       "t": "#eef0f2",
       "k": "ball",
-      "engr": true
+      "engr": true,
+      "visible": false
     },
     {
       "id": 4,
@@ -47,7 +49,8 @@
       "c": "#1f3a8a",
       "t": "#d9dce2",
       "k": "roller",
-      "engr": true
+      "engr": true,
+      "visible": false
     },
     {
       "id": 6,
@@ -59,7 +62,8 @@
       "c": "#2a2c31",
       "t": "#d1d4d9",
       "k": "fountain",
-      "engr": true
+      "engr": true,
+      "visible": false
     },
     {
       "id": 7,
@@ -71,7 +75,8 @@
       "c": "#6b1f2a",
       "t": "#d1d4d9",
       "k": "fountain",
-      "engr": true
+      "engr": true,
+      "visible": false
     },
     {
       "id": 8,
@@ -83,7 +88,8 @@
       "c": "#1d5e3b",
       "t": "#c9a64a",
       "k": "fountain",
-      "engr": true
+      "engr": true,
+      "visible": false
     },
     {
       "id": 9,
@@ -95,7 +101,8 @@
       "c": "#c9b27a",
       "t": "#f1e7c8",
       "k": "ball",
-      "engr": true
+      "engr": true,
+      "visible": false
     },
     {
       "id": 10,
@@ -107,7 +114,8 @@
       "c": "#3b3e45",
       "t": "#c9a64a",
       "k": "ball",
-      "engr": true
+      "engr": true,
+      "visible": false
     },
     {
       "id": 11,
@@ -119,7 +127,8 @@
       "c": "#a7adb5",
       "t": "#5d6068",
       "k": "roller",
-      "engr": true
+      "engr": true,
+      "visible": false
     },
     {
       "id": 16,
@@ -130,7 +139,8 @@
       "stock": "ok",
       "k": "cart",
       "c": "#1f3a8a",
-      "fit": "Para plumas fuente Parker"
+      "fit": "Para plumas fuente Parker",
+      "visible": false
     },
     {
       "id": 17,
@@ -141,7 +151,8 @@
       "stock": "ok",
       "k": "refill",
       "c": "#14161a",
-      "fit": "Para bolígrafos Parker"
+      "fit": "Para bolígrafos Parker",
+      "visible": false
     },
     {
       "id": 18,
@@ -152,7 +163,8 @@
       "stock": "low",
       "k": "refill",
       "c": "#14161a",
-      "fit": "Para bolígrafos Cross"
+      "fit": "Para bolígrafos Cross",
+      "visible": false
     },
     {
       "id": 19,
@@ -163,7 +175,8 @@
       "stock": "ok",
       "k": "bottle",
       "c": "#1f3a8a",
-      "fit": "Para plumas fuente"
+      "fit": "Para plumas fuente",
+      "visible": false
     },
     {
       "id": 20,
@@ -174,7 +187,8 @@
       "stock": "ok",
       "k": "refill",
       "c": "#14161a",
-      "fit": "Para rollers Montblanc"
+      "fit": "Para rollers Montblanc",
+      "visible": false
     },
     {
       "id": 50,

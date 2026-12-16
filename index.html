@@ -613,7 +613,7 @@ function renderGrid(){
          :`<button class="add" data-id="${p.id}">Agregar</button>`}
        </div>
      </div>
-   </article>`).join(""):`<div class="empty">No hay productos con ese filtro. Pruebe otra marca o categoría.</div>`;
+   </article>`).join(""):cat==="Repuesto"?`<div class="empty">Tenemos repuestos de tinta originales de Parker, Cross, Montblanc, Waterman y otras marcas. <a href="${wa("Hola, busco un repuesto de tinta para mi pluma.")}" target="_blank" rel="noopener">Consúltenos por WhatsApp</a> o envíenos una foto de su pluma.</div>`:`<div class="empty">No hay productos con ese filtro. Pruebe otra marca o categoría.</div>`;
   $("#grid").querySelectorAll("button.add").forEach(b=>b.onclick=()=>add(+b.dataset.id));
 }
 
