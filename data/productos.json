@@ -3729,6 +3729,567 @@
           "v": "Estuche original de la marca"
         }
       ]
+    },
+    {
+      "id": 200,
+      "stock": "ok",
+      "k": "ball",
+      "brand": "Sheaffer",
+      "cat": "Portaminas",
+      "name": "Targa Acero",
+      "price": 70,
+      "engr": true,
+      "photos": [
+        "fotos/catalogo/sheaffer-targa-acero-1.jpg",
+        "fotos/catalogo/sheaffer-targa-acero-2.jpg"
+      ],
+      "code": "10076101",
+      "desc": "Portaminas Sheaffer Targa en acero, de perfil delgado y diseño minimalista, con clip y detalles cromados. Ligero y resistente, ideal para uso ejecutivo diario, agendas o como regalo profesional.",
+      "specs": [
+        {
+          "k": "Tipo",
+          "v": "Portaminas"
+        },
+        {
+          "k": "Material",
+          "v": "Acero"
+        },
+        {
+          "k": "Acabado",
+          "v": "Acero con clip y detalles cromados"
+        },
+        {
+          "k": "Mecanismo",
+          "v": "Giratorio"
+        },
+        {
+          "k": "Mina",
+          "v": "0,9 mm"
+        }
+      ]
+    },
+    {
+      "id": 201,
+      "stock": "ok",
+      "k": "ball",
+      "brand": "Sheaffer",
+      "cat": "Bolígrafo",
+      "name": "Targa cincelado",
+      "price": 120,
+      "engr": true,
+      "photos": [
+        "fotos/catalogo/sheaffer-targa-cincelado-1.jpg",
+        "fotos/catalogo/sheaffer-targa-cincelado-2.jpg",
+        "fotos/catalogo/sheaffer-targa-cincelado-3.jpg",
+        "fotos/catalogo/sheaffer-targa-cincelado-4.jpg",
+        "fotos/catalogo/sheaffer-targa-cincelado-5.jpg",
+        "fotos/catalogo/sheaffer-targa-cincelado-6.jpg",
+        "fotos/catalogo/sheaffer-targa-cincelado-7.jpg"
+      ],
+      "code": "10670011001",
+      "desc": "Bolígrafo Sheaffer Targa con grabado cuadriculado, clip con el icónico punto blanco de Sheaffer y textura en relieve que aporta buen agarre. Estética ejecutiva distintiva y escritura suave, ideal para la oficina, colección o un regalo especial.",
+      "specs": [
+        {
+          "k": "Tipo",
+          "v": "Bolígrafo"
+        },
+        {
+          "k": "Material",
+          "v": "Metal grabado"
+        },
+        {
+          "k": "Acabado",
+          "v": "Cuadriculado cincelado con clip dorado o plateado"
+        },
+        {
+          "k": "Mecanismo",
+          "v": "Giratorio"
+        }
+      ]
+    },
+    {
+      "id": 202,
+      "stock": "ok",
+      "k": "ball",
+      "brand": "Sheaffer",
+      "cat": "Portaminas",
+      "name": "Targa chapado en oro",
+      "price": 120,
+      "engr": true,
+      "photos": [
+        "fotos/catalogo/sheaffer-targa-chapado-en-oro-1.jpg"
+      ],
+      "code": "10670011001",
+      "desc": "Portaminas Sheaffer Targa chapado en oro con grabado de líneas y clip dorado, de silueta recta y acabado brillante. Estética ejecutiva atemporal, ideal para escritura diaria, colección o un regalo especial.",
+      "specs": [
+        {
+          "k": "Tipo",
+          "v": "Portaminas"
+        },
+        {
+          "k": "Material",
+          "v": "Metal chapado en oro"
+        },
+        {
+          "k": "Acabado",
+          "v": "Dorado con grabado de líneas"
+        },
+        {
+          "k": "Mecanismo",
+          "v": "Giratorio"
+        }
+      ]
+    },
+    {
+      "id": 203,
+      "stock": "ok",
+      "k": "ball",
+      "brand": "Sheaffer",
+      "cat": "Portaminas",
+      "name": "Targa Oro punteado",
+      "price": 200,
+      "engr": true,
+      "photos": [
+        "fotos/catalogo/sheaffer-targa-oro-punteado-1.jpg"
+      ],
+      "code": "10076103",
+      "desc": "Portaminas Sheaffer Targa chapado en oro con grabado punteado y clip dorado, de silueta recta y acabado brillante. Estética ejecutiva atemporal, cómodo y equilibrado en mano.",
+      "specs": [
+        {
+          "k": "Tipo",
+          "v": "Portaminas"
+        },
+        {
+          "k": "Material",
+          "v": "Metal chapado en oro"
+        },
+        {
+          "k": "Acabado",
+          "v": "Dorado con grabado punteado"
+        },
+        {
+          "k": "Mecanismo",
+          "v": "Giratorio"
+        },
+        {
+          "k": "Mina",
+          "v": "0,9 mm"
+        }
+      ]
+    },
+    {
+      "id": 204,
+      "stock": "ok",
+      "k": "ball",
+      "brand": "Sheaffer",
+      "cat": "Bolígrafo",
+      "name": "VFM Strobe",
+      "price": 50,
+      "engr": true,
+      "photos": [
+        "fotos/catalogo/sheaffer-vfm-strobe-1.jpg",
+        "fotos/catalogo/sheaffer-vfm-strobe-2.jpg"
+      ],
+      "code": "JCC9400",
+      "desc": "Bolígrafo Sheaffer en cromo cepillado con clip y detalles metálicos a juego, de diseño clásico y equilibrado. Construcción metálica resistente y escritura suave, ideal para uso ejecutivo diario o como regalo profesional.",
+      "specs": [
+        {
+          "k": "Tipo",
+          "v": "Bolígrafo"
+        },
+        {
+          "k": "Material",
+          "v": "Metal"
+        },
+        {
+          "k": "Acabado",
+          "v": "Cromo cepillado con adornos cromados"
+        }
+      ]
+    },
+    {
+      "id": 205,
+      "stock": "ok",
+      "k": "roller",
+      "brand": "Sheaffer",
+      "cat": "Roller",
+      "name": "VFM Roller gris",
+      "price": 120,
+      "engr": true,
+      "photos": [
+        "fotos/catalogo/sheaffer-vfm-roller-gris-1.jpg",
+        "fotos/catalogo/sheaffer-vfm-roller-gris-2.jpg"
+      ],
+      "code": "JC201908",
+      "desc": "Roller Sheaffer VFM en gris mate con capuchón a presión y el punto blanco de Sheaffer. Diseño moderno y sobrio con el deslizamiento suave y fluido de la tinta líquida, ideal para la oficina o como regalo ejecutivo.",
+      "specs": [
+        {
+          "k": "Tipo",
+          "v": "Roller"
+        },
+        {
+          "k": "Material",
+          "v": "Metal lacado"
+        },
+        {
+          "k": "Acabado",
+          "v": "Gris mate"
+        },
+        {
+          "k": "Mecanismo",
+          "v": "Capuchón a presión"
+        }
+      ]
+    },
+    {
+      "id": 206,
+      "stock": "ok",
+      "k": "fountain",
+      "brand": "Sheaffer",
+      "cat": "Pluma fuente",
+      "name": "Imperial plata martillada",
+      "price": 250,
+      "engr": true,
+      "photos": [
+        "fotos/catalogo/sheaffer-imperial-plata-martillada-1.jpg"
+      ],
+      "code": "10076104",
+      "desc": "Pluma fuente Sheaffer Imperial con cuerpo plateado de grabado martillado y adornos dorados, con el clásico plumín incrustado de Sheaffer. Una pieza icónica y coleccionable, de escritura fluida y estética ejecutiva atemporal.",
+      "specs": [
+        {
+          "k": "Tipo",
+          "v": "Pluma fuente"
+        },
+        {
+          "k": "Material",
+          "v": "Metal plateado"
+        },
+        {
+          "k": "Acabado",
+          "v": "Grabado martillado con adornos dorados"
+        },
+        {
+          "k": "Mecanismo",
+          "v": "Capuchón"
+        },
+        {
+          "k": "Plumín",
+          "v": "Incrustado (estilo Sheaffer)"
+        },
+        {
+          "k": "Carga",
+          "v": "Cartucho o convertidor Sheaffer"
+        }
+      ]
+    },
+    {
+      "id": 207,
+      "stock": "ok",
+      "k": "statue",
+      "brand": "Escritorio",
+      "cat": "Escritorio",
+      "name": "Portanotas de escritorio con reloj",
+      "price": 50,
+      "photos": [
+        "fotos/catalogo/portanotas-de-escritorio-con-reloj-1.jpg",
+        "fotos/catalogo/portanotas-de-escritorio-con-reloj-2.jpg"
+      ],
+      "code": "1886J",
+      "desc": "Portanotas de escritorio con reloj analógico integrado y figura decorativa dorada sobre placa acrílica, con base negra y detalles cromados. Mantiene las notas siempre a mano en oficinas, recepciones o estudios."
+    },
+    {
+      "id": 208,
+      "stock": "ok",
+      "k": "statue",
+      "brand": "Escritorio",
+      "cat": "Escritorio",
+      "name": "Sujetador de billetes",
+      "price": 30,
+      "photos": [
+        "fotos/catalogo/sujetador-de-billetes-1.jpg",
+        "fotos/catalogo/sujetador-de-billetes-2.jpg"
+      ],
+      "code": "10026765456",
+      "desc": "Sujetador de billetes plateado con medallón redondo, en estuche de presentación. Organiza el efectivo de forma práctica y elegante; ideal para grabar iniciales y regalar."
+    },
+    {
+      "id": 209,
+      "stock": "ok",
+      "k": "statue",
+      "brand": "Escritorio",
+      "cat": "Escritorio",
+      "name": "Gemelos con pisacorbata",
+      "price": 20,
+      "photos": [
+        "fotos/catalogo/gemelos-con-pisacorbata-1.jpg",
+        "fotos/catalogo/gemelos-con-pisacorbata-2.jpg",
+        "fotos/catalogo/gemelos-con-pisacorbata-3.jpg",
+        "fotos/catalogo/gemelos-con-pisacorbata-4.jpg"
+      ],
+      "code": "2516",
+      "desc": "Set de gemelos y pisacorbata en metal plateado brillante, en estuche rígido negro listo para regalar. Ideal para camisas de puño doble en reuniones, bodas o eventos formales. Modelos disponibles: cuadrados, cuadrados curvos y redondos.",
+      "colors": [
+        "Cuadrados",
+        "Cuadrados curvos",
+        "Redondos"
+      ]
+    },
+    {
+      "id": 210,
+      "stock": "ok",
+      "k": "ball",
+      "brand": "Parker",
+      "cat": "Portaminas",
+      "name": "Duofold",
+      "price": 300,
+      "engr": true,
+      "photos": [
+        "fotos/catalogo/parker-duofold-1.jpg",
+        "fotos/catalogo/parker-duofold-2.jpg",
+        "fotos/catalogo/parker-duofold-3.jpg",
+        "fotos/catalogo/parker-duofold-4.jpg",
+        "fotos/catalogo/parker-duofold-5.jpg",
+        "fotos/catalogo/parker-duofold-6.jpg"
+      ],
+      "code": "10165892",
+      "desc": "Portaminas Parker Duofold en resina con herrajes bañados en oro y clip de flecha, inspirado en el diseño clásico de la emblemática línea Duofold. Mecanismo de giro y acabado ejecutivo de gran distinción, ideal para escritura diaria o coleccionistas.",
+      "specs": [
+        {
+          "k": "Tipo",
+          "v": "Portaminas"
+        },
+        {
+          "k": "Material",
+          "v": "Resina"
+        },
+        {
+          "k": "Acabado",
+          "v": "Resina con herrajes bañados en oro"
+        },
+        {
+          "k": "Mecanismo",
+          "v": "Giratorio"
+        }
+      ],
+      "colors": [
+        "Burdeos marmoleado",
+        "Azul marmoleado",
+        "Negro"
+      ]
+    },
+    {
+      "id": 211,
+      "stock": "ok",
+      "k": "ball",
+      "brand": "Parker",
+      "cat": "Portaminas",
+      "name": "Insignia plata martillada",
+      "price": 150,
+      "engr": true,
+      "photos": [
+        "fotos/catalogo/parker-insignia-plata-martillada-1.jpg",
+        "fotos/catalogo/parker-insignia-plata-martillada-2.jpg",
+        "fotos/catalogo/parker-insignia-plata-martillada-3.jpg"
+      ],
+      "code": "10016333",
+      "desc": "Portaminas Parker en plata con acabado cincelado cuadriculado y detalles dorados, de diseño clásico y equilibrado. Ideal para uso ejecutivo diario o colección.",
+      "specs": [
+        {
+          "k": "Tipo",
+          "v": "Portaminas"
+        },
+        {
+          "k": "Material",
+          "v": "Plata"
+        },
+        {
+          "k": "Acabado",
+          "v": "Cincelado cuadriculado con detalles dorados"
+        },
+        {
+          "k": "Mecanismo",
+          "v": "Giratorio"
+        },
+        {
+          "k": "Mina",
+          "v": "0,5 mm"
+        }
+      ]
+    },
+    {
+      "id": 212,
+      "stock": "ok",
+      "k": "ball",
+      "brand": "Parker",
+      "cat": "Portaminas",
+      "name": "Sonnet café marmoleado",
+      "price": 150,
+      "engr": true,
+      "photos": [
+        "fotos/catalogo/parker-sonnet-cafe-marmoleado-1.jpg",
+        "fotos/catalogo/parker-sonnet-cafe-marmoleado-2.jpg"
+      ],
+      "code": "101658960",
+      "desc": "Portaminas Parker Sonnet en laca café marmoleada con detalles dorados (GT), de silueta clásica y acabado elegante para uso ejecutivo o regalo.",
+      "specs": [
+        {
+          "k": "Tipo",
+          "v": "Portaminas"
+        },
+        {
+          "k": "Material",
+          "v": "Latón lacado"
+        },
+        {
+          "k": "Acabado",
+          "v": "Laca café marmoleada con adornos dorados"
+        },
+        {
+          "k": "Mecanismo",
+          "v": "Giratorio"
+        },
+        {
+          "k": "Mina",
+          "v": "0,5 mm"
+        }
+      ]
+    },
+    {
+      "id": 213,
+      "stock": "ok",
+      "k": "ball",
+      "brand": "Parker",
+      "cat": "Portaminas",
+      "name": "Sonnet verde marmoleado",
+      "price": 150,
+      "engr": true,
+      "photos": [
+        "fotos/catalogo/parker-sonnet-verde-marmoleado-1.jpg"
+      ],
+      "code": "101658962",
+      "desc": "Portaminas Parker Sonnet en laca verde marmoleada con clip y detalles dorados (GT), de silueta clásica y equilibrada. Ideal para uso ejecutivo diario, colección o un regalo especial.",
+      "specs": [
+        {
+          "k": "Tipo",
+          "v": "Portaminas"
+        },
+        {
+          "k": "Material",
+          "v": "Latón lacado"
+        },
+        {
+          "k": "Acabado",
+          "v": "Laca verde marmoleada con adornos dorados"
+        },
+        {
+          "k": "Mecanismo",
+          "v": "Giratorio"
+        },
+        {
+          "k": "Mina",
+          "v": "0,5 mm"
+        }
+      ]
+    },
+    {
+      "id": 214,
+      "stock": "ok",
+      "k": "ball",
+      "brand": "Parker",
+      "cat": "Portaminas",
+      "name": "Sonnet negro mate",
+      "price": 250,
+      "engr": true,
+      "photos": [
+        "fotos/catalogo/parker-sonnet-negro-mate-1.jpg"
+      ],
+      "code": "fdj2155532",
+      "desc": "Parker Sonnet negro con capuchón grabado en acabado plateado (CT), de diseño clásico y equilibrado para uso ejecutivo diario o regalo.",
+      "specs": [
+        {
+          "k": "Tipo",
+          "v": "Portaminas"
+        },
+        {
+          "k": "Material",
+          "v": "Latón lacado"
+        },
+        {
+          "k": "Acabado",
+          "v": "Negro con capuchón grabado plateado"
+        },
+        {
+          "k": "Mecanismo",
+          "v": "Giratorio"
+        }
+      ]
+    },
+    {
+      "id": 215,
+      "stock": "ok",
+      "k": "ball",
+      "brand": "Parker",
+      "cat": "Portaminas",
+      "name": "Sonnet acero GT",
+      "price": 150,
+      "engr": true,
+      "photos": [
+        "fotos/catalogo/parker-sonnet-acero-gt-1.jpg"
+      ],
+      "code": "101658961",
+      "desc": "Portaminas Parker Sonnet en acero con detalles dorados (GT), de diseño sobrio y equilibrado. Ligero y cómodo en mano, ideal para la oficina o como regalo.",
+      "specs": [
+        {
+          "k": "Tipo",
+          "v": "Portaminas"
+        },
+        {
+          "k": "Material",
+          "v": "Acero"
+        },
+        {
+          "k": "Acabado",
+          "v": "Acero con adornos dorados"
+        },
+        {
+          "k": "Mecanismo",
+          "v": "Giratorio"
+        },
+        {
+          "k": "Mina",
+          "v": "0,5 mm"
+        }
+      ]
+    },
+    {
+      "id": 216,
+      "stock": "ok",
+      "k": "ball",
+      "brand": "Parker",
+      "cat": "Portaminas",
+      "name": "Sonnet negro mate CT",
+      "price": null,
+      "engr": true,
+      "photos": [
+        "fotos/catalogo/parker-sonnet-negro-mate-ct-1.jpg"
+      ],
+      "desc": "Parker Sonnet en negro mate con adornos cromados.",
+      "visible": false
+    },
+    {
+      "id": 217,
+      "stock": "ok",
+      "k": "ball",
+      "brand": "Parker",
+      "cat": "Portaminas",
+      "name": "Sonnet negro con grabado",
+      "price": null,
+      "engr": true,
+      "photos": [
+        "fotos/catalogo/parker-sonnet-negro-con-grabado-1.jpg"
+      ],
+      "desc": "Parker Sonnet negro con tapa grabada y adornos plateados.",
+      "visible": false
     }
   ]
 }
