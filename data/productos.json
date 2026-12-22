@@ -4290,6 +4290,182 @@
       ],
       "desc": "Parker Sonnet negro con tapa grabada y adornos plateados.",
       "visible": false
+    },
+    {
+      "id": 218,
+      "stock": "ok",
+      "k": "ball",
+      "brand": "Cross",
+      "cat": "Bolígrafo",
+      "name": "Century II Negro mate GT",
+      "price": null,
+      "engr": true,
+      "photos": [
+        "fotos/catalogo/cross-century-ii-negro-mate-gt-1.jpg",
+        "fotos/catalogo/cross-century-ii-negro-mate-gt-2.jpg",
+        "fotos/catalogo/cross-century-ii-negro-mate-gt-3.jpg"
+      ],
+      "desc": "Bolígrafo Cross Century II en negro mate con clip y anillos dorados. Su silueta cónica clásica y su acabado satinado lo hacen sobrio y elegante. Garantía mecánica de por vida Cross.",
+      "specs": [
+        {
+          "k": "Tipo",
+          "v": "Bolígrafo"
+        },
+        {
+          "k": "Material",
+          "v": "Latón lacado"
+        },
+        {
+          "k": "Acabado",
+          "v": "Negro mate con clip y anillos dorados"
+        },
+        {
+          "k": "Mecanismo",
+          "v": "Giro"
+        },
+        {
+          "k": "Marca",
+          "v": "Cross"
+        },
+        {
+          "k": "Grabado",
+          "v": "Grabado de cortesía"
+        }
+      ]
+    },
+    {
+      "id": 219,
+      "stock": "ok",
+      "k": "roller",
+      "brand": "Cross",
+      "cat": "Roller",
+      "name": "Century II Roller Cromo GT",
+      "price": null,
+      "engr": true,
+      "photos": [
+        "fotos/catalogo/cross-century-ii-roller-cromado-gt-1.jpg",
+        "fotos/catalogo/cross-century-ii-roller-cromado-gt-2.jpg",
+        "fotos/catalogo/cross-century-ii-roller-cromado-gt-3.jpg"
+      ],
+      "desc": "Roller Cross Century II en cromo pulido con adornos dorados. Capuchón a presión y escritura fluida con tinta líquida. Garantía mecánica de por vida Cross.",
+      "specs": [
+        {
+          "k": "Tipo",
+          "v": "Roller"
+        },
+        {
+          "k": "Material",
+          "v": "Latón"
+        },
+        {
+          "k": "Acabado",
+          "v": "Cromo pulido con adornos dorados; sección de agarre negra"
+        },
+        {
+          "k": "Mecanismo",
+          "v": "Capuchón a presión"
+        },
+        {
+          "k": "Marca",
+          "v": "Cross"
+        },
+        {
+          "k": "Grabado",
+          "v": "Grabado de cortesía"
+        }
+      ]
+    },
+    {
+      "id": 220,
+      "stock": "ok",
+      "k": "ball",
+      "brand": "Cross",
+      "cat": "Bolígrafo",
+      "name": "Classic Century Dorado",
+      "price": null,
+      "engr": true,
+      "photos": [
+        "fotos/catalogo/cross-classic-century-dorado-1.jpg",
+        "fotos/catalogo/cross-classic-century-dorado-2.jpg",
+        "fotos/catalogo/cross-classic-century-dorado-3.jpg"
+      ],
+      "desc": "Cross Classic Century dorado, el diseño delgado e icónico de Cross desde 1946, con acabado dorado brillante. Ligero y elegante, perfecto para grabar como regalo. Garantía mecánica de por vida Cross.",
+      "specs": [
+        {
+          "k": "Tipo",
+          "v": "Bolígrafo"
+        },
+        {
+          "k": "Material",
+          "v": "Latón"
+        },
+        {
+          "k": "Acabado",
+          "v": "Dorado brillante"
+        },
+        {
+          "k": "Mecanismo",
+          "v": "Giro"
+        },
+        {
+          "k": "Marca",
+          "v": "Cross"
+        },
+        {
+          "k": "Grabado",
+          "v": "Grabado de cortesía"
+        }
+      ]
+    },
+    {
+      "id": 221,
+      "stock": "ok",
+      "k": "fountain",
+      "brand": "Cross",
+      "cat": "Pluma fuente",
+      "name": "Century II Pluma fuente Cromo",
+      "price": null,
+      "engr": true,
+      "photos": [
+        "fotos/catalogo/cross-century-ii-pluma-fuente-cromada-1.jpg",
+        "fotos/catalogo/cross-century-ii-pluma-fuente-cromada-2.jpg",
+        "fotos/catalogo/cross-century-ii-pluma-fuente-cromada-3.jpg"
+      ],
+      "desc": "Pluma fuente Cross Century II en cromo pulido con adornos cromados y sección de agarre negra. Plumín de acero inoxidable y carga por cartucho o convertidor Cross. Garantía mecánica de por vida Cross.",
+      "specs": [
+        {
+          "k": "Tipo",
+          "v": "Pluma fuente"
+        },
+        {
+          "k": "Material",
+          "v": "Latón"
+        },
+        {
+          "k": "Acabado",
+          "v": "Cromo pulido con adornos cromados"
+        },
+        {
+          "k": "Mecanismo",
+          "v": "Capuchón a presión"
+        },
+        {
+          "k": "Plumín",
+          "v": "Acero inoxidable"
+        },
+        {
+          "k": "Carga",
+          "v": "Cartucho o convertidor Cross"
+        },
+        {
+          "k": "Marca",
+          "v": "Cross"
+        },
+        {
+          "k": "Grabado",
+          "v": "Grabado de cortesía"
+        }
+      ]
     }
   ]
 }
